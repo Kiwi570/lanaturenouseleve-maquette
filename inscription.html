@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="fr" data-v="1">
+<html lang="fr" data-v="2">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -35,15 +35,15 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 })();</script>
 <link rel="preload" href="/assets/polices/young-serif.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/polices/figtree.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/css/socle.css?v=1">
-<link rel="stylesheet" href="/assets/css/site.css?v=1">
-<style>@font-face{font-family:'Young Serif';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Figtree';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Young Serif secours';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Figtree secours';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}</style>
-<link rel="modulepreload" href="/assets/js/site.js?v=1">
-<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<link rel="stylesheet" href="/assets/css/socle.css?v=2">
+<link rel="stylesheet" href="/assets/css/site.css?v=2">
+<style>@font-face{font-family:'Young Serif';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Figtree';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Caveat';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Young Serif secours';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Figtree secours';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}</style>
+<link rel="modulepreload" href="/assets/js/site.js?v=2">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=2">
 <script src="/assets/vendor/gsap.min.js" defer></script>
 <script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
 <script src="/assets/vendor/SplitText.min.js" defer></script>
-<script type="module" src="/assets/js/site.js?v=1"></script>
+<script type="module" src="/assets/js/site.js?v=2"></script>
 <meta name="theme-color" content="#FBFBF8">
 <link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
@@ -124,7 +124,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
     <div class="ins-form-zone">
       <h2 data-anime="lignes">Votre demande</h2>
       <p>En quatre étapes : la formule, les enfants, la date, vos coordonnées.</p>
-      <div class="ins-progres" aria-hidden="true"><span data-effet="progres-etapes"></span></div>
+      <div class="ins-progres-zone" aria-hidden="true"><div class="ins-progres"><span data-effet="progres-etapes"></span></div><svg class="envol" viewBox="0 0 80 80" aria-hidden="true" data-effet="envol-feuille"><path d="M40 6 C 64 18, 70 46, 40 74 C 10 46, 16 18, 40 6 Z" fill="#E07A3F"/><path d="M40 12 V 70" stroke="#9C4A22" stroke-width="3"/></svg></div>
       <p class="ins-etape-lue" data-etape-lue aria-live="polite"></p>
       <form class="ins-form" data-formulaire data-etapes novalidate>
         <fieldset class="ins-etape" data-etape="1">
@@ -160,7 +160,6 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
         </div>
         <p class="ins-message" data-message-envoi aria-live="polite"></p>
       </form>
-      <svg class="envol" viewBox="0 0 80 80" aria-hidden="true" data-effet="envol-feuille"><path d="M40 6 C 64 18, 70 46, 40 74 C 10 46, 16 18, 40 6 Z" fill="#E07A3F"/><path d="M40 12 V 70" stroke="#9C4A22" stroke-width="3"/></svg>
     </div>
     <aside class="ins-recap" aria-label="Récapitulatif">
       <h3>Récapitulatif</h3>

@@ -2,20 +2,23 @@
    citations, ce qui arrive bientôt. */
 import { html } from '../../outils/gabarit.mjs';
 
-export const page = { cle: 'qui-suis-je', fichier: 'qui-suis-je', imagePartage: 'qui-ouverture-1280.webp' };
+export const page = { cle: 'qui-suis-je', fichier: 'qui-suis-je', imagePartage: 'qui-portrait-784.webp' };
 
 export default (c) => {
   const img = (nom) => c.donnees.images[nom] || {};
   return html`
 <section class="qui-tete" id="debut" data-page-ouverture>
-  <div class="conteneur qui-tete-haut">
-    <h1 class="qui-titre" data-iris-centre><span class="mot-ouverture qui-mot">${c.t('qui.titre1')}</span> <span class="mot-ouverture qui-mot">${c.t('qui.titre2')}</span></h1>
-    <div class="qui-tete-cote">
-      <p class="masque-ecran-bas">${c.t('qui.texte')}</p>
+  <div class="conteneur qui-tete-grille">
+    <div class="qui-tete-texte">
+      <h1 class="qui-titre"><span class="mot-ouverture qui-mot">${c.t('qui.titre1')}</span> <span class="mot-ouverture qui-mot">${c.t('qui.titre2')}</span></h1>
+      <p class="qui-intro masque-ecran-bas">${c.t('qui.texte')}</p>
       <p class="qui-actions"><a class="bouton" href="mailto:${c.site.contact.email}" data-action-principale>${c.t('qui.action')}</a><span class="qui-info" data-info-cle>${c.t('qui.info')}</span></p>
     </div>
+    <div class="qui-portrait">
+      ${c.media({ nom: 'qui-portrait', alt: c.s('qui.alt'), cadrage: img('qui-portrait').cadrage, priorite: true, sizes: '(max-width: 760px) 80vw, 36vw', ratio: '4 / 5', classe: 'qui-portrait-media', attrs: 'data-iris-centre data-fx="parallaxe"' })}
+      <p class="qui-tampon" aria-hidden="true"><span data-effet="tampon-2024">${c.t('qui.tampon')}</span></p>
+    </div>
   </div>
-  ${c.media({ nom: 'qui-ouverture', alt: c.s('qui.alt'), cadrage: img('qui-ouverture').cadrage, cadrageMobile: img('qui-ouverture').mobile?.cadrage, priorite: true, sizes: '100vw', classe: 'qui-bandeau', attrs: 'data-fx="parallaxe"' })}
 </section>
 
 <section class="qui-parcours conteneur" id="parcours">

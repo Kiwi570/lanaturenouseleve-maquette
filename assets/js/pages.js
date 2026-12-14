@@ -1,6 +1,6 @@
 /* Pages intérieures : ouvertures, petites animations propres à chaque page, filtres et visionneuse des photos,
    demande d'inscription en étapes avec récapitulatif chiffré. Chaque effet propre porte data-effet="nom-du-plan". */
-import { boucle, suivre, lacher } from './socle/index.js?v=1';
+import { boucle, suivre, lacher } from './socle/index.js?v=2';
 
 const gsap = window.gsap;
 const ST = () => window.ScrollTrigger;
@@ -50,6 +50,8 @@ function feuilleTombe() {
 
 /* ===== Ateliers ===== */
 function ateliers() {
+  const icos = $$('[data-effet="ico-formule"]');
+  if (icos.length) gsap.fromTo(icos, { rotate: -12, scale: 0.8 }, { rotate: 0, scale: 1, ease: 'none', stagger: 0.05, scrollTrigger: { trigger: '.at-lignes', start: 'top 90%', end: 'top 40%', scrub: true } });
   const aig = $('[data-effet="boussole"]');
   if (aig) gsap.fromTo(aig, { rotate: -40, transformOrigin: '50% 50%' }, { rotate: 320, transformOrigin: '50% 50%', ease: 'none', scrollTrigger: { trigger: 'body', start: 'top top', end: 'bottom bottom', scrub: true } });
   const coches = $('[data-effet="coches-liste"]');
@@ -68,6 +70,8 @@ function ateliers() {
 
 /* ===== Qui suis-je ===== */
 function qui() {
+  const t24 = $('[data-effet="tampon-2024"]');
+  if (t24) gsap.fromTo(t24, { rotate: -14, y: 0 }, { rotate: -4, y: 0, ease: 'none', scrollTrigger: { trigger: '.qui-tete', start: 'top top', end: 'bottom 40%', scrub: true } });
   const feuilles = $('[data-effet="feuilles-vent"]');
   if (feuilles) $$('.fv', feuilles).forEach((g, i) => gsap.fromTo(g, { x: -60 - i * 20, rotate: -20, transformOrigin: '50% 50%' }, { x: 60 + i * 30, rotate: 40 + i * 15, transformOrigin: '50% 50%', ease: 'none', scrollTrigger: { trigger: feuilles.closest('section'), start: 'top bottom', end: 'bottom top', scrub: true } }));
   const pattes = $('[data-effet="pattes"]');
@@ -155,7 +159,7 @@ function inscription() {
     n = Math.max(0, Math.min(etapes.length - 1, k));
     etapes.forEach((e, i) => e.classList.toggle('active', i === n));
     prec.hidden = n === 0; suiv.hidden = n === etapes.length - 1; envoi.hidden = n !== etapes.length - 1;
-    progres.style.setProperty('--progres', String((n + 1) / etapes.length));
+    progres.closest('.ins-progres-zone').style.setProperty('--progres', String((n + 1) / etapes.length));
     lue.textContent = `Étape ${n + 1} sur ${etapes.length} · ${legendes[n]}`;
     if (gsap) gsap.fromTo(etapes[n], { opacity: 0 }, { opacity: 1, duration: 0.35 });
     if (focus) { const c = $('input, textarea', etapes[n]); c && c.focus({ preventScroll: true }); }
@@ -202,11 +206,12 @@ function inscription() {
   form.addEventListener('submit', () => {
     setTimeout(() => {
       if (!form.querySelector('[aria-invalid="true"]') && feuille && gsap) {
-        gsap.fromTo(feuille, { opacity: 1, x: 0, y: 0, rotate: 0 }, { opacity: 0, x: 220, y: -260, rotate: 160, duration: 1.6, ease: 'power1.in' });
+        feuille.dataset.partie = '1';
+        gsap.fromTo(feuille, { opacity: 1, x: 0, y: 0, rotate: 0 }, { opacity: 0, x: 160, y: -220, rotate: 160, duration: 1.6, ease: 'power1.in' });
       }
     }, 50);
   });
-  if (feuille && gsap) gsap.fromTo(feuille, { opacity: 0.9, y: 20 }, { opacity: 0.9, y: -20, ease: 'none', scrollTrigger: { trigger: zone, start: 'top bottom', end: 'bottom top', scrub: true } });
+  if (feuille && gsap) boucle(feuille, (dt, t) => { if (!feuille.dataset.partie) feuille.style.rotate = `${Math.sin(t * 2.2) * 12}deg`; });
 }
 
 export function initPages() {

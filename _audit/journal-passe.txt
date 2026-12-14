@@ -2,11 +2,13 @@
   fait en 0 s
 … mesures
   15/78
-  41/78
-  63/78
-  fait en 108 s
+  42/78
+  65/78
+  fait en 107 s
 … mesures:balayage
-  fait en 20 s
+  fait en 19 s
+… mouvement
+  fait en 46 s
 
 Échecs : 0 · À regarder : 5 · Non lancé : 0
-Rapport : /home/claude/lanaturenouseleve-maquette/_audit/rapport/rapport.md (passe 20261214-221422-complet-cible-partiel)
+Rapport : /home/claude/lanaturenouseleve-maquette/_audit/rapport/rapport.md (passe 20261215-001300-complet-cible-partiel)

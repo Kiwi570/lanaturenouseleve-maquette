@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="fr" data-v="1">
+<html lang="fr" data-v="2">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -35,15 +35,15 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 })();</script>
 <link rel="preload" href="/assets/polices/young-serif.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/polices/figtree.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/css/socle.css?v=1">
-<link rel="stylesheet" href="/assets/css/site.css?v=1">
-<style>@font-face{font-family:'Young Serif';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Figtree';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Young Serif secours';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Figtree secours';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}</style>
-<link rel="modulepreload" href="/assets/js/site.js?v=1">
-<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<link rel="stylesheet" href="/assets/css/socle.css?v=2">
+<link rel="stylesheet" href="/assets/css/site.css?v=2">
+<style>@font-face{font-family:'Young Serif';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Figtree';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Caveat';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Young Serif secours';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Figtree secours';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}</style>
+<link rel="modulepreload" href="/assets/js/site.js?v=2">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=2">
 <script src="/assets/vendor/gsap.min.js" defer></script>
 <script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
 <script src="/assets/vendor/SplitText.min.js" defer></script>
-<script type="module" src="/assets/js/site.js?v=1"></script>
+<script type="module" src="/assets/js/site.js?v=2"></script>
 <meta name="theme-color" content="#FBFBF8">
 <link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
@@ -107,18 +107,21 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 </div>
 <main id="contenu" tabindex="-1">
 <section class="qui-tete" id="debut" data-page-ouverture>
-  <div class="conteneur qui-tete-haut">
-    <h1 class="qui-titre" data-iris-centre><span class="mot-ouverture qui-mot">Élise</span> <span class="mot-ouverture qui-mot">Leclercq</span></h1>
-    <div class="qui-tete-cote">
-      <p class="masque-ecran-bas">Professeure des écoles, biologiste, maman de quatre enfants, et convaincue que la nature aide à grandir.</p>
+  <div class="conteneur qui-tete-grille">
+    <div class="qui-tete-texte">
+      <h1 class="qui-titre"><span class="mot-ouverture qui-mot">Élise</span> <span class="mot-ouverture qui-mot">Leclercq</span></h1>
+      <p class="qui-intro masque-ecran-bas">Professeure des écoles, biologiste, maman de quatre enfants, et convaincue que la nature aide à grandir.</p>
       <p class="qui-actions"><a class="bouton" href="mailto:contact@lanaturenouseleve.fr" data-action-principale>Lui écrire</a><span class="qui-info" data-info-cle>Ateliers créés en 2024 · vallée de Munster</span></p>
     </div>
-  </div>
-  <figure class="media qui-bandeau" data-prioritaire data-fx="parallaxe" style="--cadrage:50% 50%;--cadrage-mobile:50% 27%">
-  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/qui-ouverture-mobile-640.webp 640w, /assets/images/qui-ouverture-mobile-1080.webp 1080w" sizes="100vw">
-    <img src="/assets/images/qui-ouverture-1280.webp" srcset="/assets/images/qui-ouverture-640.webp 640w, /assets/images/qui-ouverture-1280.webp 1280w, /assets/images/qui-ouverture-1920.webp 1920w" sizes="100vw" alt="Élise Leclercq en doudoune sur un sommet" width="1280" height="720" fetchpriority="high" loading="eager" decoding="sync">
+    <div class="qui-portrait">
+      <figure class="media qui-portrait-media" data-prioritaire data-iris-centre data-fx="parallaxe" style="--cadrage:50% 38%;aspect-ratio:4 / 5">
+  <picture>
+    <img src="/assets/images/qui-portrait-784.webp" srcset="/assets/images/qui-portrait-480.webp 480w, /assets/images/qui-portrait-640.webp 640w, /assets/images/qui-portrait-784.webp 784w" sizes="(max-width: 760px) 80vw, 36vw" alt="Élise Leclercq en doudoune sur un sommet" width="784" height="980" fetchpriority="high" loading="eager" decoding="sync">
   </picture>
 </figure>
+      <p class="qui-tampon" aria-hidden="true"><span data-effet="tampon-2024">Ateliers depuis 2024</span></p>
+    </div>
+  </div>
 </section>
 <section class="qui-parcours conteneur" id="parcours">
   <h2 data-anime="lignes">Un sentier jusqu&#39;à la forêt</h2>

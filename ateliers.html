@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="fr" data-v="1">
+<html lang="fr" data-v="2">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -35,15 +35,15 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 })();</script>
 <link rel="preload" href="/assets/polices/young-serif.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/polices/figtree.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/css/socle.css?v=1">
-<link rel="stylesheet" href="/assets/css/site.css?v=1">
-<style>@font-face{font-family:'Young Serif';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Figtree';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Young Serif secours';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Figtree secours';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}</style>
-<link rel="modulepreload" href="/assets/js/site.js?v=1">
-<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<link rel="stylesheet" href="/assets/css/socle.css?v=2">
+<link rel="stylesheet" href="/assets/css/site.css?v=2">
+<style>@font-face{font-family:'Young Serif';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Figtree';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Caveat';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Young Serif secours';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Figtree secours';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}</style>
+<link rel="modulepreload" href="/assets/js/site.js?v=2">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=2">
 <script src="/assets/vendor/gsap.min.js" defer></script>
 <script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
 <script src="/assets/vendor/SplitText.min.js" defer></script>
-<script type="module" src="/assets/js/site.js?v=1"></script>
+<script type="module" src="/assets/js/site.js?v=2"></script>
 <meta name="theme-color" content="#FBFBF8">
 <link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
@@ -127,22 +127,22 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
     <p class="at-chapo" data-anime="mots">Pour les enfants de 6 à 11 ans, par groupes de 2 à 10. On peut s&#39;inscrire à un seul atelier ou à plusieurs.</p>
     <ul class="at-lignes" data-anime="cascade">
       <li class="at-ligne">
-        <div class="at-ligne-nom"><h3>Après-midi nature</h3><p class="at-duree">4 h · 14 h – 18 h</p></div>
+        <div class="at-ligne-nom"><span class="at-ico" data-effet="ico-formule"><svg class="ico-formule" viewBox="0 0 40 40" aria-hidden="true" focusable="false"><path d="M6 28h28" stroke="currentColor" stroke-width="3" stroke-linecap="round"/><path d="M11 28a9 9 0 0 1 18 0" fill="#E07A3F"/><g stroke="#E07A3F" stroke-width="2.6" stroke-linecap="round"><path d="M20 10v4M9 16l2.8 2.8M31 16l-2.8 2.8"/></g></svg></span><div><h3>Après-midi nature</h3><p class="at-duree">4 h · 14 h – 18 h</p></div></div>
         <p class="at-texte">Explorer, bricoler, jouer en plein air.</p>
         <p class="at-prix" data-prix>25&nbsp;€</p>
         <a href="/inscription?formule=apres-midi" class="bouton bouton--contour" data-libelle="Inscription">Choisir</a>
       </li><li class="at-ligne">
-        <div class="at-ligne-nom"><h3>Journée nature</h3><p class="at-duree">8 h · 10 h – 18 h</p></div>
+        <div class="at-ligne-nom"><span class="at-ico" data-effet="ico-formule"><svg class="ico-formule" viewBox="0 0 40 40" aria-hidden="true" focusable="false"><circle cx="20" cy="20" r="7.5" fill="#E07A3F"/><g stroke="#E07A3F" stroke-width="2.6" stroke-linecap="round"><path d="M20 4v5M20 31v5M4 20h5M31 20h5M8.7 8.7l3.5 3.5M27.8 27.8l3.5 3.5M8.7 31.3l3.5-3.5M27.8 12.2l3.5-3.5"/></g></svg></span><div><h3>Journée nature</h3><p class="at-duree">8 h · 10 h – 18 h</p></div></div>
         <p class="at-texte">Le même esprit, sur une journée entière.</p>
         <p class="at-prix" data-prix>50&nbsp;€</p>
         <a href="/inscription?formule=journee" class="bouton bouton--contour" data-libelle="Inscription">Choisir</a>
       </li><li class="at-ligne">
-        <div class="at-ligne-nom"><h3>Rencontrons-nous</h3><p class="at-duree">30 min</p></div>
+        <div class="at-ligne-nom"><span class="at-ico" data-effet="ico-formule"><svg class="ico-formule" viewBox="0 0 40 40" aria-hidden="true" focusable="false"><path d="M5 9h20a3 3 0 0 1 3 3v8a3 3 0 0 1-3 3H13l-6 5v-5H5a3 3 0 0 1-3-3v-8a3 3 0 0 1 3-3z" fill="currentColor"/><path d="M31 15h3a3 3 0 0 1 3 3v7a3 3 0 0 1-3 3h-1v4l-5-4h-8a3 3 0 0 1-3-3" fill="none" stroke="#E07A3F" stroke-width="2.6" stroke-linejoin="round"/></svg></span><div><h3>Rencontrons-nous</h3><p class="at-duree">30 min</p></div></div>
         <p class="at-texte">Pour faire connaissance et cerner vos besoins.</p>
         <p class="at-prix at-prix--mot" data-prix>gratuit</p>
         <a href="/inscription?formule=rencontre" class="bouton bouton--contour" data-libelle="Inscription">Choisir</a>
       </li><li class="at-ligne">
-        <div class="at-ligne-nom"><h3>Atelier après l&#39;école</h3><p class="at-duree">Marche, jeux, goûter, lecture et travail</p></div>
+        <div class="at-ligne-nom"><span class="at-ico" data-effet="ico-formule"><svg class="ico-formule" viewBox="0 0 40 40" aria-hidden="true" focusable="false"><rect x="9" y="11" width="22" height="25" rx="6" fill="currentColor"/><path d="M15 11V8a5 5 0 0 1 10 0v3" fill="none" stroke="currentColor" stroke-width="2.6"/><rect x="13" y="22" width="14" height="8" rx="2" fill="#E07A3F"/></svg></span><div><h3>Atelier après l&#39;école</h3><p class="at-duree">Marche, jeux, goûter, lecture et travail</p></div></div>
         <p class="at-texte">Un temps dehors après la classe : marche, jeux, goûter, puis lecture et travail. Tarif sur demande.</p>
         <p class="at-prix at-prix--mot" data-prix>sur demande</p>
         <a href="/inscription?formule=apres-ecole" class="bouton bouton--contour" data-libelle="Inscription">Choisir</a>

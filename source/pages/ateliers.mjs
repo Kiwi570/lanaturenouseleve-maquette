@@ -1,6 +1,7 @@
 /* Les ateliers : ouverture scindée (texte et photo, boussole qui tourne au défilement), formules en lignes,
    ce que comprend le prix, derniers ateliers (tampon « Terminé »), écoles, après l'école et cours, FAQ. */
 import { html, brut } from '../../outils/gabarit.mjs';
+import { iconeFormule } from '../gabarits/icones.mjs';
 
 export const page = { cle: 'ateliers', fichier: 'ateliers', imagePartage: 'ateliers-ouverture-1280.webp' };
 
@@ -33,7 +34,7 @@ export default (c) => {
     <p class="at-chapo" data-anime="mots">${c.t('formules.texte')}</p>
     <ul class="at-lignes" data-anime="cascade">
       ${FORMULES.map((f) => html`<li class="at-ligne">
-        <div class="at-ligne-nom"><h3>${c.t(f.t)}</h3><p class="at-duree">${c.t(f.d)}</p></div>
+        <div class="at-ligne-nom"><span class="at-ico" data-effet="ico-formule">${iconeFormule(f.cle)}</span><div><h3>${c.t(f.t)}</h3><p class="at-duree">${c.t(f.d)}</p></div></div>
         <p class="at-texte">${f.x ? c.t(f.x) : c.t('ateliers.apresEcoleTexte')}</p>
         <p class="at-prix${f.prix ? '' : ' at-prix--mot'}" data-prix>${f.prix ? brut(`${f.prix}&nbsp;€`) : c.t(f.mot)}</p>
         ${c.lien('inscription', { params: `formule=${f.cle}`, classe: 'bouton bouton--contour', texte: c.t('formules.choisir') })}

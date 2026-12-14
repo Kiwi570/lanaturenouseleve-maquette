@@ -1,7 +1,7 @@
 /* La Nature Nous Élève : effets propres au client. Le socle gère l'ouverture, le voile, l'en-tête, les mesures et la
    bibliothèque d'effets. Chaque effet propre porte data-effet="nom-du-plan". */
-import { demarrer, boucle, versObjet, quand } from './socle/index.js?v=1';
-import { initPages } from './pages.js?v=1';
+import { demarrer, boucle, versObjet, quand } from './socle/index.js?v=2';
+import { initPages } from './pages.js?v=2';
 
 const gsap = window.gsap;
 const ST = () => window.ScrollTrigger;
@@ -151,6 +151,24 @@ const particules = (() => {
     const vent = ventDe();
     ctx.clearRect(0, 0, w, h);
     ctx.globalAlpha = alpha;
+    if (type === 'soleil') {
+      /* Rayons qui tournent lentement depuis le haut à droite. */
+      const cx = w * 0.82, cy = -h * 0.08, R = Math.hypot(w, h);
+      ctx.save(); ctx.translate(cx, cy); ctx.rotate(t * 0.05);
+      for (let k = 0; k < 9; k++) {
+        ctx.rotate(Math.PI / 9 * 2 / 2);
+        const g = ctx.createLinearGradient(0, 0, 0, R);
+        g.addColorStop(0, 'rgba(255,236,190,0.22)'); g.addColorStop(1, 'rgba(255,236,190,0)');
+        ctx.fillStyle = g; ctx.beginPath(); ctx.moveTo(0, 0); ctx.lineTo(-R * 0.06, R); ctx.lineTo(R * 0.06, R); ctx.closePath(); ctx.fill();
+      }
+      ctx.restore();
+    } else if (type === 'gel') {
+      /* Lueur chaude du feu qui vacille en bas de l'écran. */
+      const f = 0.55 + 0.25 * Math.sin(t * 7) + 0.12 * Math.sin(t * 13.3);
+      const g = ctx.createRadialGradient(w * 0.6, h * 1.05, 0, w * 0.6, h * 1.05, h * 0.9);
+      g.addColorStop(0, `rgba(255,140,50,${0.34 * f})`); g.addColorStop(1, 'rgba(255,140,50,0)');
+      ctx.fillStyle = g; ctx.fillRect(0, 0, w, h);
+    }
     for (let i = 0; i < liste.length; i++) {
       const p = liste[i];
       if (type === 'pluie') {
@@ -195,15 +213,28 @@ function initAccueil() {
   const comprend = document.querySelector('[data-effet="coches"]');
   if (comprend) gsap.fromTo(comprend, { y: 40 }, { y: 0, ease: 'none', scrollTrigger: { trigger: '.formules', start: 'top 85%', end: 'top 25%', scrub: true } });
 
-  const notes = document.querySelector('[data-effet="notes-pincees"]');
-  if (notes) {
-    gsap.fromTo(notes, { y: -36 }, { y: 0, ease: 'none', scrollTrigger: { trigger: '.paroles', start: 'top 90%', end: 'top 30%', scrub: true } });
+  document.querySelectorAll('[data-effet="notes-pincees"]').forEach((notes) => {
+    const fil = notes.closest('.paroles-fil');
+    gsap.fromTo(notes, { y: -36 }, { y: 0, ease: 'none', scrollTrigger: { trigger: fil, start: 'top 95%', end: 'top 35%', scrub: true } });
     let fait = false;
-    ST().create({ trigger: '.paroles', start: 'top 70%', onEnter: () => {
+    const st = ST().create({ trigger: fil, start: 'top 75%', onEnter: () => {
       if (fait) return; fait = true;
       gsap.fromTo(notes.querySelectorAll('.parole'), { rotate: 2 }, { rotate: 0, duration: 1.6, ease: 'elastic.out(1.2, 0.35)', stagger: 0.08 });
     } });
+    if (st.start <= window.scrollY) fait = true;
+  });
+
+  const signature = document.querySelector('[data-effet="signature"]');
+  if (signature) {
+    /* La signature s'écrit une fois, quand le portrait arrive ; déjà passée (rechargement, lien), elle est là tout de suite. */
+    gsap.set(signature, { '--ecrit': 1 });
+    let ecrite = false;
+    const st = ST().create({ trigger: '.elise', start: 'top 55%', onEnter: () => { if (ecrite) return; ecrite = true; gsap.to(signature, { '--ecrit': 0, duration: 1.4, ease: 'power1.inOut' }); } });
+    if (st.start <= window.scrollY) { ecrite = true; gsap.set(signature, { '--ecrit': 0 }); }
   }
+
+  const macaron = document.querySelector('[data-effet="macaron"]');
+  if (macaron) boucle(macaron, (dt, t) => { macaron.style.transform = `rotate(${t * 14}deg)`; });
 
   const carte = document.querySelector('[data-effet="enveloppe"]');
   if (carte) gsap.fromTo(carte, { yPercent: 38 }, { yPercent: 0, ease: 'none', scrollTrigger: { trigger: '.cadeau', start: 'top 85%', end: 'center 50%', scrub: true } });

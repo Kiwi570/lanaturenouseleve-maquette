@@ -148,12 +148,12 @@
       "langue": "fr",
       "fichier": "assets/partage/qui-suis-je-fr.jpg",
       "gabarit": "droite",
-      "image": "qui-ouverture-1280.webp",
-      "poids": 48333,
+      "image": "qui-portrait-784.webp",
+      "poids": 77307,
       "sujet": {
         "x": 600,
         "y": 0,
-        "l": 600,
+        "l": 574,
         "h": 630
       },
       "textes": [

@@ -5125,5 +5125,76 @@
       "grok/gouter-1168.webp": 122780
     },
     "media": "c.media({ nom: 'grok/gouter', alt: \"Une boîte à goûter avec des pommes et du pain sur une souche moussue\", cadrage: '33% 44%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '3 / 2' })"
+  },
+  "qui-portrait": {
+    "nom": "qui-portrait",
+    "source": "recu/suis-je.jpg",
+    "role": "portrait",
+    "alt": "Élise Leclercq en doudoune sur un sommet, sous un ciel d'orage",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "511ee491b5ef4d28",
+    "ratio": "4:5",
+    "largeurs": [
+      480,
+      640,
+      784
+    ],
+    "mobile": null,
+    "cadrage": "50% 38%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 95.7,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.16,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 86,
+      "width": 1418,
+      "height": 1773,
+      "source": [
+        1418,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "qui-portrait-480.webp",
+      "qui-portrait-640.webp",
+      "qui-portrait-784.webp"
+    ],
+    "poids": {
+      "qui-portrait-480.webp": 40876,
+      "qui-portrait-640.webp": 65554,
+      "qui-portrait-784.webp": 90604
+    },
+    "media": "c.media({ nom: 'qui-portrait', alt: \"Élise Leclercq en doudoune sur un sommet, sous un ciel d'orage\", cadrage: '50% 38%', sizes: '(max-width: 760px) 100vw, 40vw', ratio: '4 / 5' })"
   }
 }

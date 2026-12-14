@@ -1,4 +1,4 @@
-# La Nature Nous Élève · maquette v1
+# La Nature Nous Élève · maquette v2
 
 Maquette du site des ateliers nature d'Élise Leclercq (Metzeral, vallée de Munster), faite à partir de www.lanaturenouseleve.fr.
 Adresse prévue : https://lanaturenouseleve-maquette.vercel.app (non indexée par Google).
@@ -37,7 +37,7 @@ Adresse prévue : https://lanaturenouseleve-maquette.vercel.app (non indexée pa
 
 - Photos : La Nature Nous Élève.
 - Trois illustrations générées (outils d'explorateur, carnet d'herbier, boîte à goûter) portent la mention « Illustration générée » : la garder sur le site final.
-- Polices : Young Serif et Figtree (licence SIL Open Font License).
+- Polices : Young Serif, Figtree et Caveat (licence SIL Open Font License).
 - Météo : Open-Meteo (open-meteo.com), données gratuites, attribution à ajouter dans les mentions légales.
 
 ## À la mise en ligne définitive

@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="fr" data-v="1">
+<html lang="fr" data-v="2">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -35,15 +35,15 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 })();</script>
 <link rel="preload" href="/assets/polices/young-serif.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/polices/figtree.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/css/socle.css?v=1">
-<link rel="stylesheet" href="/assets/css/site.css?v=1">
-<style>@font-face{font-family:'Young Serif';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Figtree';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Young Serif secours';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Figtree secours';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}</style>
-<link rel="modulepreload" href="/assets/js/site.js?v=1">
-<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<link rel="stylesheet" href="/assets/css/socle.css?v=2">
+<link rel="stylesheet" href="/assets/css/site.css?v=2">
+<style>@font-face{font-family:'Young Serif';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Figtree';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Caveat';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Young Serif secours';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Figtree secours';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}</style>
+<link rel="modulepreload" href="/assets/js/site.js?v=2">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=2">
 <script src="/assets/vendor/gsap.min.js" defer></script>
 <script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
 <script src="/assets/vendor/SplitText.min.js" defer></script>
-<script type="module" src="/assets/js/site.js?v=1"></script>
+<script type="module" src="/assets/js/site.js?v=2"></script>
 <meta name="theme-color" content="#FBFBF8">
 <link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
@@ -143,17 +143,18 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
     </div>
     <div class="meteo-carte" role="group" aria-label="Météo de Metzeral et programme du jour" data-effet="meteo-carte">
       <p class="meteo-lieu"><span class="meteo-point" aria-hidden="true"></span><span data-meteo-lieu>Metzeral, en ce moment</span></p>
-      <p class="meteo-releve"><b data-meteo-temp></b><span data-meteo-ciel>On regarde le ciel…</span></p>
+      <p class="meteo-releve"><span class="meteo-ico" aria-hidden="true"><span data-ico="soleil"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><g class="ico-rayons" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 2.5v2.6M12 18.9v2.6M2.5 12h2.6M18.9 12h2.6M5.3 5.3l1.8 1.8M16.9 16.9l1.8 1.8M5.3 18.7l1.8-1.8M16.9 7.1l1.8-1.8"/></g><circle cx="12" cy="12" r="4.4" fill="currentColor"/></svg></span><span data-ico="nuages"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path class="ico-nuage" d="M7.5 18.5h9.6a4 4 0 0 0 .4-8 5.6 5.6 0 0 0-10.8 1.6A3.3 3.3 0 0 0 7.5 18.5z" fill="currentColor"/></svg></span><span data-ico="pluie"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7.5 14h9.6a3.6 3.6 0 0 0 .4-7.2 5.2 5.2 0 0 0-10 1.5A2.9 2.9 0 0 0 7.5 14z" fill="currentColor"/><g class="ico-gouttes" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M8.5 17l-1 3M12.5 17l-1 3M16.5 17l-1 3"/></g></svg></span><span data-ico="neige"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7.5 14h9.6a3.6 3.6 0 0 0 .4-7.2 5.2 5.2 0 0 0-10 1.5A2.9 2.9 0 0 0 7.5 14z" fill="currentColor"/><g class="ico-flocons" fill="currentColor"><circle cx="8.5" cy="18.5" r="1.3"/><circle cx="12.5" cy="20.5" r="1.3"/><circle cx="16" cy="18" r="1.3"/></g></svg></span><span data-ico="gel"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path class="ico-flamme" d="M12 2.8c.6 3-2.6 4.6-2.6 8a2.6 2.6 0 0 0 5.2.4c1.5 1.6 2.4 3.4 2.4 5.2A5 5 0 0 1 12 21.4a5 5 0 0 1-5-5c0-5.2 4.9-7.6 5-13.6z" fill="currentColor"/></svg></span></span><b data-meteo-temp></b><span data-meteo-ciel>On regarde le ciel…</span></p>
       <p class="meteo-auj">Cet après-midi, on ferait :</p>
       <p class="meteo-fait" data-meteo-fait aria-live="polite">Sortie en forêt, construction de cabane, bricolage et exploration.</p>
       <p class="meteo-regle masque-ecran-tres-bas">Aucun atelier annulé pour la météo : le programme s&#39;adapte.</p>
       <div class="meteo-choix" role="group" aria-label="Et s&#39;il faisait…">
         <span class="meteo-essayer">Et s&#39;il faisait…</span>
-        <button type="button" class="meteo-bouton" data-meteo-choix="soleil" aria-pressed="false">Soleil</button><button type="button" class="meteo-bouton" data-meteo-choix="nuages" aria-pressed="false">Nuages</button><button type="button" class="meteo-bouton" data-meteo-choix="pluie" aria-pressed="false">Pluie</button><button type="button" class="meteo-bouton" data-meteo-choix="neige" aria-pressed="false">Neige</button><button type="button" class="meteo-bouton" data-meteo-choix="gel" aria-pressed="false">Grand froid</button>
+        <span class="meteo-boutons"><button type="button" class="meteo-bouton" data-meteo-choix="soleil" aria-pressed="false"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><g class="ico-rayons" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 2.5v2.6M12 18.9v2.6M2.5 12h2.6M18.9 12h2.6M5.3 5.3l1.8 1.8M16.9 16.9l1.8 1.8M5.3 18.7l1.8-1.8M16.9 7.1l1.8-1.8"/></g><circle cx="12" cy="12" r="4.4" fill="currentColor"/></svg><span>Soleil</span></button><button type="button" class="meteo-bouton" data-meteo-choix="nuages" aria-pressed="false"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path class="ico-nuage" d="M7.5 18.5h9.6a4 4 0 0 0 .4-8 5.6 5.6 0 0 0-10.8 1.6A3.3 3.3 0 0 0 7.5 18.5z" fill="currentColor"/></svg><span>Nuages</span></button><button type="button" class="meteo-bouton" data-meteo-choix="pluie" aria-pressed="false"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7.5 14h9.6a3.6 3.6 0 0 0 .4-7.2 5.2 5.2 0 0 0-10 1.5A2.9 2.9 0 0 0 7.5 14z" fill="currentColor"/><g class="ico-gouttes" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M8.5 17l-1 3M12.5 17l-1 3M16.5 17l-1 3"/></g></svg><span>Pluie</span></button><button type="button" class="meteo-bouton" data-meteo-choix="neige" aria-pressed="false"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7.5 14h9.6a3.6 3.6 0 0 0 .4-7.2 5.2 5.2 0 0 0-10 1.5A2.9 2.9 0 0 0 7.5 14z" fill="currentColor"/><g class="ico-flocons" fill="currentColor"><circle cx="8.5" cy="18.5" r="1.3"/><circle cx="12.5" cy="20.5" r="1.3"/><circle cx="16" cy="18" r="1.3"/></g></svg><span>Neige</span></button><button type="button" class="meteo-bouton" data-meteo-choix="gel" aria-pressed="false"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path class="ico-flamme" d="M12 2.8c.6 3-2.6 4.6-2.6 8a2.6 2.6 0 0 0 5.2.4c1.5 1.6 2.4 3.4 2.4 5.2A5 5 0 0 1 12 21.4a5 5 0 0 1-5-5c0-5.2 4.9-7.6 5-13.6z" fill="currentColor"/></svg><span>Grand froid</span></button></span>
         <button type="button" class="meteo-bouton meteo-maintenant" data-meteo-maintenant hidden>Maintenant</button>
       </div>
     </div>
   </div>
+  <svg class="meteo-crete" viewBox="0 0 1440 90" preserveAspectRatio="none" aria-hidden="true" data-audit-ignorer><path d="M0 90 L0 52 L110 30 L210 50 L330 18 L460 46 L590 22 L720 52 L860 24 L990 48 L1110 14 L1240 42 L1350 28 L1440 44 L1440 90Z"/></svg>
   <template data-meteo-textes>{"faitSoleil":"Sortie en forêt, construction de cabane, bricolage et exploration.","faitNuages":"Sortie en forêt, découverte du vivant, jeux et bricolage dehors.","faitPluie":"On sort quand même : on construit un abri, ou l'on se replie dans la grange.","faitNeige":"Sortie dans la neige bien couverts, abri à construire, et la grange pour se réchauffer.","faitGel":"Grand froid : le poêle à bois chauffe la grange entre deux sorties.","repli":"Imaginons un après-midi","carteTitre":"Metzeral, en ce moment","soleil":"Soleil","nuages":"Nuages","pluie":"Pluie","neige":"Neige","gel":"Grand froid"}</template>
 </section>
 <section class="gestes conteneur" id="gestes">
@@ -163,86 +164,86 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
     <p data-anime="mots">C&#39;est ainsi que les photos des ateliers sont rangées : par ce que font les enfants.</p>
   </div>
   <ul class="gestes-grille" data-anime="cascade" data-galerie tabindex="0" aria-label="Neuf gestes pour un après-midi">
-    <li class="geste geste--0">
+    <li class="geste">
       <a href="/photos?geste=hauteur" data-libelle="Photos" class="geste-lien">
         <figure class="media geste-media" style="--cadrage:37% 37%;aspect-ratio:4 / 5">
   <picture>
     <img src="/assets/images/geste-hauteur-960.webp" srcset="/assets/images/geste-hauteur-480.webp 480w, /assets/images/geste-hauteur-640.webp 640w, /assets/images/geste-hauteur-960.webp 960w" sizes="(max-width: 760px) 50vw, 30vw" alt="Des enfants grimpent dans un arbre" width="960" height="1200" loading="lazy" decoding="async">
   </picture>
 </figure>
-        <span class="geste-nom">Prendre de la hauteur</span>
+        <span class="geste-pied"><span class="geste-nom">Prendre de la hauteur</span><span class="geste-n">2 photos</span></span>
       </a>
-    </li><li class="geste geste--1">
+    </li><li class="geste">
       <a href="/photos?geste=cabane" data-libelle="Photos" class="geste-lien">
-        <figure class="media geste-media" style="--cadrage:50% 43%;aspect-ratio:4 / 5">
+        <figure class="media geste-media" style="--cadrage:50% 43%;aspect-ratio:1 / 1">
   <picture>
     <img src="/assets/images/geste-cabane-960.webp" srcset="/assets/images/geste-cabane-480.webp 480w, /assets/images/geste-cabane-640.webp 640w, /assets/images/geste-cabane-960.webp 960w" sizes="(max-width: 760px) 50vw, 30vw" alt="Une cabane de branches entre les troncs, des enfants autour" width="960" height="1200" loading="lazy" decoding="async">
   </picture>
 </figure>
-        <span class="geste-nom">Construire une cabane</span>
+        <span class="geste-pied"><span class="geste-nom">Construire une cabane</span><span class="geste-n">8 photos</span></span>
       </a>
-    </li><li class="geste geste--2">
+    </li><li class="geste">
       <a href="/photos?geste=bricoler" data-libelle="Photos" class="geste-lien">
-        <figure class="media geste-media" style="--cadrage:50% 60%;aspect-ratio:4 / 5">
+        <figure class="media geste-media" style="--cadrage:50% 60%;aspect-ratio:3 / 4">
   <picture>
     <img src="/assets/images/geste-bricoler-960.webp" srcset="/assets/images/geste-bricoler-480.webp 480w, /assets/images/geste-bricoler-640.webp 640w, /assets/images/geste-bricoler-960.webp 960w" sizes="(max-width: 760px) 50vw, 30vw" alt="Une fillette assemble un petit chevalet de bois dans l&#39;herbe" width="960" height="1200" loading="lazy" decoding="async">
   </picture>
 </figure>
-        <span class="geste-nom">Bricoler</span>
+        <span class="geste-pied"><span class="geste-nom">Bricoler</span><span class="geste-n">6 photos</span></span>
       </a>
-    </li><li class="geste geste--0">
+    </li><li class="geste">
       <a href="/photos?geste=orienter" data-libelle="Photos" class="geste-lien">
-        <figure class="media geste-media" style="--cadrage:53% 52%;aspect-ratio:4 / 5">
+        <figure class="media geste-media" style="--cadrage:53% 52%;aspect-ratio:1 / 1">
   <picture>
     <img src="/assets/images/geste-orienter-960.webp" srcset="/assets/images/geste-orienter-480.webp 480w, /assets/images/geste-orienter-640.webp 640w, /assets/images/geste-orienter-960.webp 960w" sizes="(max-width: 760px) 50vw, 30vw" alt="Une carte de randonnée tenue à la main" width="960" height="1200" loading="lazy" decoding="async">
   </picture>
 </figure>
-        <span class="geste-nom">S&#39;orienter</span>
+        <span class="geste-pied"><span class="geste-nom">S&#39;orienter</span><span class="geste-n">2 photos</span></span>
       </a>
-    </li><li class="geste geste--1">
+    </li><li class="geste">
       <a href="/photos?geste=marcher" data-libelle="Photos" class="geste-lien">
-        <figure class="media geste-media" style="--cadrage:61% 45%;aspect-ratio:4 / 5">
+        <figure class="media geste-media" style="--cadrage:61% 45%;aspect-ratio:3 / 4">
   <picture>
     <img src="/assets/images/geste-marcher-960.webp" srcset="/assets/images/geste-marcher-480.webp 480w, /assets/images/geste-marcher-640.webp 640w, /assets/images/geste-marcher-960.webp 960w" sizes="(max-width: 760px) 50vw, 30vw" alt="Un enfant en rouge marche sur un sentier de forêt" width="960" height="1200" loading="lazy" decoding="async">
   </picture>
 </figure>
-        <span class="geste-nom">Marcher</span>
+        <span class="geste-pied"><span class="geste-nom">Marcher</span><span class="geste-n">4 photos</span></span>
       </a>
-    </li><li class="geste geste--2">
+    </li><li class="geste">
       <a href="/photos?geste=trouver" data-libelle="Photos" class="geste-lien">
         <figure class="media geste-media" style="--cadrage:48% 50%;aspect-ratio:4 / 5">
   <picture>
     <img src="/assets/images/geste-trouver-960.webp" srcset="/assets/images/geste-trouver-480.webp 480w, /assets/images/geste-trouver-640.webp 640w, /assets/images/geste-trouver-960.webp 960w" sizes="(max-width: 760px) 50vw, 30vw" alt="Un enfant penché sur l&#39;ail des ours, une loupe orange à la main" width="960" height="1200" loading="lazy" decoding="async">
   </picture>
 </figure>
-        <span class="geste-nom">Trouver</span>
+        <span class="geste-pied"><span class="geste-nom">Trouver</span><span class="geste-n">3 photos</span></span>
       </a>
-    </li><li class="geste geste--0">
+    </li><li class="geste">
       <a href="/photos?geste=observer" data-libelle="Photos" class="geste-lien">
-        <figure class="media geste-media" style="--cadrage:50% 50%;aspect-ratio:4 / 5">
+        <figure class="media geste-media" style="--cadrage:50% 50%;aspect-ratio:3 / 4">
   <picture>
     <img src="/assets/images/geste-observer-960.webp" srcset="/assets/images/geste-observer-480.webp 480w, /assets/images/geste-observer-640.webp 640w, /assets/images/geste-observer-960.webp 960w" sizes="(max-width: 760px) 50vw, 30vw" alt="Des enfants accroupis examinent des feuilles d&#39;automne" width="960" height="1200" loading="lazy" decoding="async">
   </picture>
 </figure>
-        <span class="geste-nom">Observer</span>
+        <span class="geste-pied"><span class="geste-nom">Observer</span><span class="geste-n">5 photos</span></span>
       </a>
-    </li><li class="geste geste--1">
+    </li><li class="geste">
       <a href="/photos?geste=jouer" data-libelle="Photos" class="geste-lien">
         <figure class="media geste-media" style="--cadrage:44% 55%;aspect-ratio:4 / 5">
   <picture>
     <img src="/assets/images/geste-jouer-960.webp" srcset="/assets/images/geste-jouer-480.webp 480w, /assets/images/geste-jouer-640.webp 640w, /assets/images/geste-jouer-960.webp 960w" sizes="(max-width: 760px) 50vw, 30vw" alt="Des enfants courent dans un pré au fond de la vallée" width="960" height="1200" loading="lazy" decoding="async">
   </picture>
 </figure>
-        <span class="geste-nom">Jouer</span>
+        <span class="geste-pied"><span class="geste-nom">Jouer</span><span class="geste-n">6 photos</span></span>
       </a>
-    </li><li class="geste geste--2">
+    </li><li class="geste">
       <a href="/photos?geste=feu" data-libelle="Photos" class="geste-lien">
-        <figure class="media geste-media" style="--cadrage:50% 54%;aspect-ratio:4 / 5">
+        <figure class="media geste-media" style="--cadrage:50% 54%;aspect-ratio:1 / 1">
   <picture>
     <img src="/assets/images/geste-feu-960.webp" srcset="/assets/images/geste-feu-480.webp 480w, /assets/images/geste-feu-640.webp 640w, /assets/images/geste-feu-960.webp 960w" sizes="(max-width: 760px) 50vw, 30vw" alt="Un feu de bois sous une marmite, entouré de pierres" width="960" height="1200" loading="lazy" decoding="async">
   </picture>
 </figure>
-        <span class="geste-nom">Faire du feu</span>
+        <span class="geste-pied"><span class="geste-nom">Faire du feu</span><span class="geste-n">2 photos</span></span>
       </a>
     </li>
   </ul>
@@ -293,7 +294,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
     <img src="/assets/images/elise-portrait-784.webp" srcset="/assets/images/elise-portrait-480.webp 480w, /assets/images/elise-portrait-640.webp 640w, /assets/images/elise-portrait-784.webp 784w" sizes="(max-width: 760px) 90vw, 40vw" alt="Élise Leclercq, souriante" width="784" height="980" loading="lazy" decoding="async">
   </picture>
 </figure>
-      <svg class="elise-signature" viewBox="0 0 260 90" aria-hidden="true" data-fx="trace" data-effet="signature"><path d="M14 62 C 30 30, 52 24, 44 46 C 38 62, 20 66, 26 52 C 32 40, 58 46, 70 58 C 78 32, 86 20, 90 22 C 94 26, 82 56, 84 64 C 92 50, 98 46, 104 50 C 106 56, 104 62, 110 62 C 116 50, 124 46, 130 52 C 126 62, 140 64, 146 54 C 150 46, 160 48, 158 58 C 154 66, 170 66, 180 56 C 200 40, 230 44, 250 40" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M38 20 L48 12" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round"/></svg>
+      <p class="elise-signature" aria-hidden="true"><span data-effet="signature">Élise</span></p>
     </div>
     <div class="elise-texte">
       <p class="surtitre">Qui anime ?</p>
@@ -313,8 +314,13 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
   </div>
   <div class="paroles-fil">
     <svg class="paroles-corde" viewBox="0 0 1200 60" preserveAspectRatio="none" aria-hidden="true" data-fx="trace" data-effet="corde"><path d="M0 14 Q 600 70 1200 14" fill="none" stroke="currentColor" stroke-width="3"/></svg>
-    <ul class="paroles-liste" data-galerie data-effet="notes-pincees" tabindex="0" aria-label="Ce que disent les familles">
-      <li class="parole parole--1" style="--i:1"><span class="pince" aria-hidden="true"></span><blockquote><p>Les filles étaient enchantées de leur journée, on ne pouvait plus les arrêter d&#39;en parler hier soir ! …</p></blockquote><p class="parole-signe">Un parent</p></li><li class="parole parole--2" style="--i:2"><span class="pince" aria-hidden="true"></span><blockquote><p>Ils sont vraiment contents de venir chez toi, ça fait plaisir !</p></blockquote><p class="parole-signe">Un parent</p></li><li class="parole parole--0" style="--i:3"><span class="pince" aria-hidden="true"></span><blockquote><p>Tu as le programme des ateliers pour les vacances ? … il me dit qu&#39;il ne veut que aller au club nature !!!</p></blockquote><p class="parole-signe">Un parent</p></li><li class="parole parole--1" style="--i:4"><span class="pince" aria-hidden="true"></span><blockquote><p>Merci Élise pour tous les bons moments que les enfants passent à l&#39;occasion de vos ateliers …</p></blockquote><p class="parole-signe">Un parent</p></li><li class="parole parole--2" style="--i:5"><span class="pince" aria-hidden="true"></span><blockquote><p>Les enfants sont comblés et épanouis après ces belles vacances dans la nature ! …</p></blockquote><p class="parole-signe">Un parent</p></li><li class="parole parole--0" style="--i:6"><span class="pince" aria-hidden="true"></span><blockquote><p>C&#39;était trop bien, j&#39;ai tout aimé !</p></blockquote><p class="parole-signe">Un enfant</p></li>
+    <ul class="paroles-liste" data-galerie data-effet="notes-pincees" tabindex="0" aria-label="Ce que disent les familles 1">
+      <li class="parole parole--1" style="--i:1"><span class="pince" aria-hidden="true"></span><blockquote><p>Les filles étaient enchantées de leur journée, on ne pouvait plus les arrêter d&#39;en parler hier soir ! …</p></blockquote><p class="parole-signe">Un parent</p></li><li class="parole parole--2" style="--i:2"><span class="pince" aria-hidden="true"></span><blockquote><p>Ils sont vraiment contents de venir chez toi, ça fait plaisir !</p></blockquote><p class="parole-signe">Un parent</p></li><li class="parole parole--0" style="--i:3"><span class="pince" aria-hidden="true"></span><blockquote><p>Tu as le programme des ateliers pour les vacances ? … il me dit qu&#39;il ne veut que aller au club nature !!!</p></blockquote><p class="parole-signe">Un parent</p></li>
+    </ul>
+  </div><div class="paroles-fil">
+    <svg class="paroles-corde" viewBox="0 0 1200 60" preserveAspectRatio="none" aria-hidden="true" data-fx="trace" data-effet="corde"><path d="M0 14 Q 600 58 1200 14" fill="none" stroke="currentColor" stroke-width="3"/></svg>
+    <ul class="paroles-liste" data-galerie data-effet="notes-pincees" tabindex="0" aria-label="Ce que disent les familles 2">
+      <li class="parole parole--1" style="--i:4"><span class="pince" aria-hidden="true"></span><blockquote><p>Merci Élise pour tous les bons moments que les enfants passent à l&#39;occasion de vos ateliers …</p></blockquote><p class="parole-signe">Un parent</p></li><li class="parole parole--2" style="--i:5"><span class="pince" aria-hidden="true"></span><blockquote><p>Les enfants sont comblés et épanouis après ces belles vacances dans la nature ! …</p></blockquote><p class="parole-signe">Un parent</p></li><li class="parole parole--0" style="--i:6"><span class="pince" aria-hidden="true"></span><blockquote><p>C&#39;était trop bien, j&#39;ai tout aimé !</p></blockquote><p class="parole-signe">Un enfant</p></li>
     </ul>
   </div>
 </section>
@@ -374,15 +380,20 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
   </figure>
 </section>
 <section class="fin fond-nuit" id="fin">
-  <figure class="media fin-media" data-fx="parallaxe" style="--cadrage:47% 36%;--cadrage-mobile:50% 44%">
-  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/groupe-chiens-mobile-640.webp 640w, /assets/images/groupe-chiens-mobile-1080.webp 1080w" sizes="100vw">
-    <img src="/assets/images/groupe-chiens-1280.webp" srcset="/assets/images/groupe-chiens-640.webp 640w, /assets/images/groupe-chiens-1280.webp 1280w, /assets/images/groupe-chiens-1920.webp 1920w" sizes="100vw" alt="Le groupe d&#39;enfants et d&#39;adultes pose avec trois chiens devant les montagnes" width="1280" height="720" loading="lazy" decoding="async">
+  <div class="conteneur fin-grille">
+    <div class="fin-photo">
+      <figure class="media fin-media" data-fx="parallaxe" style="--cadrage:47% 36%;aspect-ratio:4 / 3">
+  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/groupe-chiens-mobile-640.webp 640w, /assets/images/groupe-chiens-mobile-1080.webp 1080w" sizes="(max-width: 760px) 100vw, 55vw">
+    <img src="/assets/images/groupe-chiens-1280.webp" srcset="/assets/images/groupe-chiens-640.webp 640w, /assets/images/groupe-chiens-1280.webp 1280w, /assets/images/groupe-chiens-1920.webp 1920w" sizes="(max-width: 760px) 100vw, 55vw" alt="Le groupe d&#39;enfants et d&#39;adultes pose avec trois chiens devant les montagnes" width="1280" height="720" loading="lazy" decoding="async">
   </picture>
 </figure>
-  <div class="conteneur fin-panneau">
-    <h2 data-anime="lignes">Faisons connaissance</h2>
-    <p>Trente minutes, gratuites, pour parler de votre enfant et de ce qu&#39;il aime.</p>
-    <p class="fin-actions"><a href="/inscription?formule=rencontre" class="bouton" data-libelle="Inscription">Prendre rendez-vous</a><a class="bouton bouton--contour" href="mailto:contact@lanaturenouseleve.fr">Écrire à Élise</a></p>
+      <span class="macaron" aria-hidden="true"><svg viewBox="0 0 120 120"><defs><path id="macaron-cercle" d="M60 60 m-44 0 a44 44 0 1 1 88 0 a44 44 0 1 1 -88 0"/></defs><g class="macaron-texte" data-effet="macaron"><text><textPath href="#macaron-cercle">Faisons connaissance · 30 min · </textPath></text></g></svg><b>30 min</b></span>
+    </div>
+    <div class="fin-texte">
+      <h2 data-anime="lignes">Faisons connaissance</h2>
+      <p data-anime="mots">Trente minutes, gratuites, pour parler de votre enfant et de ce qu&#39;il aime.</p>
+      <p class="fin-actions"><a href="/inscription?formule=rencontre" class="bouton" data-libelle="Inscription">Prendre rendez-vous</a><a class="bouton bouton--contour" href="mailto:contact@lanaturenouseleve.fr">Écrire à Élise</a></p>
+    </div>
   </div>
 </section>
 </main>

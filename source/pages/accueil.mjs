@@ -1,10 +1,12 @@
 /* Accueil de La Nature Nous Élève. Le moment (data-moment) est l'ouverture même : la météo réelle de Metzeral
    tombe sur la vraie photo du temps qu'il fait, et la carte dit ce que feraient les enfants cet après-midi. */
 import { html, brut } from '../../outils/gabarit.mjs';
+import { icone } from '../gabarits/icones.mjs';
 
 export const page = { cle: 'accueil', fichier: 'index', imagePartage: 'meteo-neige-1280.webp' };
 
 const TEMPS = ['soleil', 'nuages', 'pluie', 'neige', 'gel'];
+const RATIOS = ['4 / 5', '1 / 1', '3 / 4', '1 / 1', '3 / 4', '4 / 5', '3 / 4', '4 / 5', '1 / 1'];
 const GESTES = [
   ['hauteur', 'geste-hauteur'], ['cabane', 'geste-cabane'], ['bricoler', 'geste-bricoler'],
   ['orienter', 'geste-orienter'], ['marcher', 'geste-marcher'], ['trouver', 'geste-trouver'],
@@ -13,6 +15,7 @@ const GESTES = [
 
 export default (c) => {
   const img = (nom) => c.donnees.images[nom] || {};
+  const compte = (g) => Object.values(c.donnees.gestes || {}).filter((x) => x === g).length;
   return html`
 <section class="meteo ecran fond-nuit" id="debut" data-moment data-meteo data-temps="soleil" aria-labelledby="meteo-titre">
   <div class="meteo-photos" data-effet="meteo-respire">
@@ -31,17 +34,18 @@ export default (c) => {
     </div>
     <div class="meteo-carte" role="group" aria-label="${c.s('meteo.region')}" data-effet="meteo-carte">
       <p class="meteo-lieu"><span class="meteo-point" aria-hidden="true"></span><span data-meteo-lieu>${c.t('meteo.carteTitre')}</span></p>
-      <p class="meteo-releve"><b data-meteo-temp></b><span data-meteo-ciel>${c.t('meteo.attente')}</span></p>
+      <p class="meteo-releve"><span class="meteo-ico" aria-hidden="true">${TEMPS.map((t) => html`<span data-ico="${t}">${icone(t)}</span>`)}</span><b data-meteo-temp></b><span data-meteo-ciel>${c.t('meteo.attente')}</span></p>
       <p class="meteo-auj">${c.t('meteo.aujourdhui')}</p>
       <p class="meteo-fait" data-meteo-fait aria-live="polite">${c.t('meteo.faitSoleil')}</p>
       <p class="meteo-regle masque-ecran-tres-bas">${c.t('meteo.regle')}</p>
       <div class="meteo-choix" role="group" aria-label="${c.s('meteo.essayer')}">
         <span class="meteo-essayer">${c.t('meteo.essayer')}</span>
-        ${TEMPS.map((t) => html`<button type="button" class="meteo-bouton" data-meteo-choix="${t}" aria-pressed="false">${c.t(`meteo.${t}`)}</button>`)}
+        <span class="meteo-boutons">${TEMPS.map((t) => html`<button type="button" class="meteo-bouton" data-meteo-choix="${t}" aria-pressed="false">${icone(t)}<span>${c.t(`meteo.${t}`)}</span></button>`)}</span>
         <button type="button" class="meteo-bouton meteo-maintenant" data-meteo-maintenant hidden>${c.t('meteo.maintenant')}</button>
       </div>
     </div>
   </div>
+  <svg class="meteo-crete" viewBox="0 0 1440 90" preserveAspectRatio="none" aria-hidden="true" data-audit-ignorer><path d="M0 90 L0 52 L110 30 L210 50 L330 18 L460 46 L590 22 L720 52 L860 24 L990 48 L1110 14 L1240 42 L1350 28 L1440 44 L1440 90Z"/></svg>
   <template data-meteo-textes>${brut(JSON.stringify(Object.fromEntries(['faitSoleil', 'faitNuages', 'faitPluie', 'faitNeige', 'faitGel', 'repli', 'carteTitre', 'soleil', 'nuages', 'pluie', 'neige', 'gel'].map((k) => [k, c.s(`meteo.${k}`)]))).replace(/</g, '\\u003c'))}</template>
 </section>
 
@@ -52,10 +56,10 @@ export default (c) => {
     <p data-anime="mots">${c.t('gestes.texte')}</p>
   </div>
   <ul class="gestes-grille" data-anime="cascade" data-galerie tabindex="0" aria-label="${c.s('gestes.titre')}">
-    ${GESTES.map(([g, nom], i) => html`<li class="geste geste--${i % 3}">
+    ${GESTES.map(([g, nom], i) => html`<li class="geste">
       <a href="${c.url('photos', '', `geste=${g}`)}" data-libelle="${c.libelle('photos')}" class="geste-lien">
-        ${c.media({ nom, alt: img(nom).alt, cadrage: img(nom).cadrage, sizes: '(max-width: 760px) 50vw, 30vw', ratio: '4 / 5', classe: 'geste-media' })}
-        <span class="geste-nom">${c.t(`gestes.${g}`)}</span>
+        ${c.media({ nom, alt: img(nom).alt, cadrage: img(nom).cadrage, sizes: '(max-width: 760px) 50vw, 30vw', ratio: RATIOS[i], classe: 'geste-media' })}
+        <span class="geste-pied"><span class="geste-nom">${c.t(`gestes.${g}`)}</span><span class="geste-n">${compte(g)} ${c.t('gestes.photos')}</span></span>
       </a>
     </li>`)}
   </ul>
@@ -104,7 +108,7 @@ export default (c) => {
   <div class="conteneur elise-grille">
     <div class="elise-photo">
       ${c.media({ nom: 'elise-portrait', alt: c.s('elise.alt'), cadrage: img('elise-portrait').cadrage, sizes: '(max-width: 760px) 90vw, 40vw', ratio: '4 / 5', attrs: 'data-anime="rideau"' })}
-      <svg class="elise-signature" viewBox="0 0 260 90" aria-hidden="true" data-fx="trace" data-effet="signature"><path d="M14 62 C 30 30, 52 24, 44 46 C 38 62, 20 66, 26 52 C 32 40, 58 46, 70 58 C 78 32, 86 20, 90 22 C 94 26, 82 56, 84 64 C 92 50, 98 46, 104 50 C 106 56, 104 62, 110 62 C 116 50, 124 46, 130 52 C 126 62, 140 64, 146 54 C 150 46, 160 48, 158 58 C 154 66, 170 66, 180 56 C 200 40, 230 44, 250 40" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M38 20 L48 12" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round"/></svg>
+      <p class="elise-signature" aria-hidden="true"><span data-effet="signature">Élise</span></p>
     </div>
     <div class="elise-texte">
       <p class="surtitre">${c.t('elise.surtitre')}</p>
@@ -123,12 +127,12 @@ export default (c) => {
     <h2 data-anime="lignes">${c.t('paroles.titre')}</h2>
     <p data-anime="mots">${c.t('paroles.texte')}</p>
   </div>
-  <div class="paroles-fil">
-    <svg class="paroles-corde" viewBox="0 0 1200 60" preserveAspectRatio="none" aria-hidden="true" data-fx="trace" data-effet="corde"><path d="M0 14 Q 600 70 1200 14" fill="none" stroke="currentColor" stroke-width="3"/></svg>
-    <ul class="paroles-liste" data-galerie data-effet="notes-pincees" tabindex="0" aria-label="${c.s('paroles.titre')}">
-      ${[1, 2, 3, 4, 5, 6].map((i) => html`<li class="parole parole--${i % 3}" style="--i:${i}"><span class="pince" aria-hidden="true"></span><blockquote><p>${c.t(`paroles.p${i}`)}</p></blockquote><p class="parole-signe">${c.t(i === 6 ? 'paroles.signeEnfant' : 'paroles.signe')}</p></li>`)}
+  ${[[1, 2, 3], [4, 5, 6]].map((rang, r) => html`<div class="paroles-fil">
+    <svg class="paroles-corde" viewBox="0 0 1200 60" preserveAspectRatio="none" aria-hidden="true" data-fx="trace" data-effet="corde"><path d="M0 14 Q 600 ${r ? 58 : 70} 1200 14" fill="none" stroke="currentColor" stroke-width="3"/></svg>
+    <ul class="paroles-liste" data-galerie data-effet="notes-pincees" tabindex="0" aria-label="${c.s('paroles.titre')} ${r + 1}">
+      ${rang.map((i) => html`<li class="parole parole--${i % 3}" style="--i:${i}"><span class="pince" aria-hidden="true"></span><blockquote><p>${c.t(`paroles.p${i}`)}</p></blockquote><p class="parole-signe">${c.t(i === 6 ? 'paroles.signeEnfant' : 'paroles.signe')}</p></li>`)}
     </ul>
-  </div>
+  </div>`)}
 </section>
 
 <section class="ecoles" id="ecoles">
@@ -182,11 +186,16 @@ export default (c) => {
 </section>
 
 <section class="fin fond-nuit" id="fin">
-  ${c.media({ nom: 'groupe-chiens', alt: c.s('fin.alt'), cadrage: img('groupe-chiens').cadrage, cadrageMobile: img('groupe-chiens').mobile?.cadrage, sizes: '100vw', classe: 'fin-media', attrs: 'data-fx="parallaxe"' })}
-  <div class="conteneur fin-panneau">
-    <h2 data-anime="lignes">${c.t('fin.titre')}</h2>
-    <p>${c.t('fin.texte')}</p>
-    <p class="fin-actions">${c.lien('inscription', { params: 'formule=rencontre', classe: 'bouton', texte: c.t('fin.action') })}<a class="bouton bouton--contour" href="mailto:${c.site.contact.email}">${c.t('fin.action2')}</a></p>
+  <div class="conteneur fin-grille">
+    <div class="fin-photo">
+      ${c.media({ nom: 'groupe-chiens', alt: c.s('fin.alt'), cadrage: img('groupe-chiens').cadrage, sizes: '(max-width: 760px) 100vw, 55vw', ratio: '4 / 3', classe: 'fin-media', attrs: 'data-fx="parallaxe"' })}
+      <span class="macaron" aria-hidden="true"><svg viewBox="0 0 120 120"><defs><path id="macaron-cercle" d="M60 60 m-44 0 a44 44 0 1 1 88 0 a44 44 0 1 1 -88 0"/></defs><g class="macaron-texte" data-effet="macaron"><text><textPath href="#macaron-cercle">${c.t('fin.macaron')}</textPath></text></g></svg><b>${c.t('fin.macaronCentre')}</b></span>
+    </div>
+    <div class="fin-texte">
+      <h2 data-anime="lignes">${c.t('fin.titre')}</h2>
+      <p data-anime="mots">${c.t('fin.texte')}</p>
+      <p class="fin-actions">${c.lien('inscription', { params: 'formule=rencontre', classe: 'bouton', texte: c.t('fin.action') })}<a class="bouton bouton--contour" href="mailto:${c.site.contact.email}">${c.t('fin.action2')}</a></p>
+    </div>
   </div>
 </section>
 `;

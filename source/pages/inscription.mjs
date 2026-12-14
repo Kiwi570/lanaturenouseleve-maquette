@@ -27,7 +27,7 @@ export default (c) => {
     <div class="ins-form-zone">
       <h2 data-anime="lignes">${c.t('inscription.formTitre')}</h2>
       <p>${c.t('inscription.etapes')}</p>
-      <div class="ins-progres" aria-hidden="true"><span data-effet="progres-etapes"></span></div>
+      <div class="ins-progres-zone" aria-hidden="true"><div class="ins-progres"><span data-effet="progres-etapes"></span></div><svg class="envol" viewBox="0 0 80 80" aria-hidden="true" data-effet="envol-feuille"><path d="M40 6 C 64 18, 70 46, 40 74 C 10 46, 16 18, 40 6 Z" fill="#E07A3F"/><path d="M40 12 V 70" stroke="#9C4A22" stroke-width="3"/></svg></div>
       <p class="ins-etape-lue" data-etape-lue aria-live="polite"></p>
       <form class="ins-form" data-formulaire data-etapes novalidate>
         <fieldset class="ins-etape" data-etape="1">
@@ -63,7 +63,6 @@ export default (c) => {
         </div>
         <p class="ins-message" data-message-envoi aria-live="polite"></p>
       </form>
-      <svg class="envol" viewBox="0 0 80 80" aria-hidden="true" data-effet="envol-feuille"><path d="M40 6 C 64 18, 70 46, 40 74 C 10 46, 16 18, 40 6 Z" fill="#E07A3F"/><path d="M40 12 V 70" stroke="#9C4A22" stroke-width="3"/></svg>
     </div>
     <aside class="ins-recap" aria-label="${c.s('inscription.recap')}">
       <h3>${c.t('inscription.recap')}</h3>

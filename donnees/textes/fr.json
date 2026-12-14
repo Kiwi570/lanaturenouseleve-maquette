@@ -101,7 +101,8 @@
     "trouver": "Trouver",
     "observer": "Observer",
     "jouer": "Jouer",
-    "feu": "Faire du feu"
+    "feu": "Faire du feu",
+    "photos": "photos"
   },
   "formules": {
     "titre": "Un après-midi ou une journée",
@@ -196,7 +197,9 @@
     "texte": "Trente minutes, gratuites, pour parler de votre enfant et de ce qu'il aime.",
     "action": "Prendre rendez-vous",
     "action2": "Écrire à Élise",
-    "alt": "Le groupe d'enfants et d'adultes pose avec trois chiens devant les montagnes"
+    "alt": "Le groupe d'enfants et d'adultes pose avec trois chiens devant les montagnes",
+    "macaron": "Faisons connaissance · 30 min · ",
+    "macaronCentre": "30 min"
   },
   "ateliers": {
     "titre1": "Les ateliers",
@@ -300,7 +303,8 @@
     "c3a": "Antoine de Saint-Exupéry",
     "finTitre": "Une question pour Élise ?",
     "finTexte": "Elle répond par e-mail, et propose un premier rendez-vous de 30 minutes, gratuit.",
-    "finAction": "Prendre rendez-vous"
+    "finAction": "Prendre rendez-vous",
+    "tampon": "Ateliers depuis 2024"
   },
   "photos": {
     "titre1": "Neuf gestes,",

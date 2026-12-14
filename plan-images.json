@@ -629,5 +629,18 @@
   "alt": "Une boîte à goûter avec des pommes et du pain sur une souche moussue",
   "consigne_scene": "a small enamel tin box opened on a mossy stump with two apples, a slice of country bread and a few hazelnuts, a steel thermos beside it, no people, no hands",
   "beaute": 4
+ },
+ {
+  "source": "recu/suis-je.jpg",
+  "nom": "qui-portrait",
+  "role": "portrait",
+  "ratio": "4:5",
+  "cadrage": [
+   50,
+   38
+  ],
+  "beaute": 4,
+  "alt": "Élise Leclercq en doudoune sur un sommet, sous un ciel d'orage",
+  "page": "Qui suis-je"
  }
 ]

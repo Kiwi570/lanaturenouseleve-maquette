@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="fr" data-v="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Inscrire son enfant ou prendre rendez-vous · La Nature Nous Élève</title>
+<meta name="description" content="Demande d&#39;inscription à un atelier nature, rendez-vous gratuit de 30 minutes, carte cadeau : contact@lanaturenouseleve.fr, Metzeral.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://lanaturenouseleve-maquette.vercel.app/inscription">
+<style>:root{--fond:#FBFBF8;--texte:#1B2620;--voile-fond:#1E3A2F;--ouverture-fond:#1E3A2F;--menu-fond:#1E3A2F}:root { --entete-h: 72px; --barres-h: 0px; } html { background: var(--fond); color: var(--texte); scrollbar-gutter: stable; } body { margin: 0; background: var(--fond); } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime] { opacity: 0; } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime].vu { opacity: 1; } [data-voile] { position: fixed; inset: 0; z-index: 900; background: var(--voile-fond); transform: translateY(100%); visibility: hidden; pointer-events: none; } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) [data-voile] { transform: none; visibility: visible; } html.secours [data-voile] { visibility: hidden !important; } .ouverture-panneau { position: fixed; inset: 0; z-index: 850; display: none; place-content: center; justify-items: center; background: var(--ouverture-fond, var(--voile-fond)); color: var(--fond); text-align: center; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) .ouverture-panneau { display: grid; } html.defilement-bloque, html.defilement-bloque body, html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie), html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) body, html[data-arrivee="voile"]:not(.voile-leve):not(.secours), html[data-arrivee="voile"]:not(.voile-leve):not(.secours) body { overflow: hidden; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) { background-color: var(--ouverture-fond, var(--voile-fond)); } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) { background-color: var(--voile-fond); }</style>
+<script>(function () {
+var d = document.documentElement, ss = null, ls = null;
+try { ss = window.sessionStorage; ls = window.localStorage; } catch (e) {}
+d.classList.add('js');
+var nav = performance.getEntriesByType ? performance.getEntriesByType('navigation')[0] : null;
+var type = nav ? nav.type : 'navigate';
+var depart = null;
+try { depart = JSON.parse(ss.getItem('socle:depart') || 'null'); ss.removeItem('socle:depart'); } catch (e) {}
+if (depart && !(Date.now() - depart.t < 15000)) depart = null;
+var mode = type === 'back_forward' ? 'retour' : type === 'reload' ? 'intro' : depart ? 'voile' : 'intro';
+d.setAttribute('data-arrivee', mode);
+if (mode === 'voile' && depart.couleur) d.style.setProperty('--voile-fond', depart.couleur);
+if (type === 'reload' && 'scrollRestoration' in history) {
+history.scrollRestoration = 'manual';
+}
+try {
+var choisie = ls && ls.getItem('socle:langue');
+var langue = (d.lang || '').slice(0, 2);
+if (choisie && choisie !== langue && type === 'navigate' && !depart) {
+var alt = document.querySelector('link[rel="alternate"][hreflang="' + choisie + '"]');
+if (alt) location.replace(new URL(alt.href).pathname + location.search + location.hash);
+}
+} catch (e) {}
+setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('secours'); }, 2000);
+})();</script>
+<link rel="preload" href="/assets/polices/young-serif.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/polices/figtree.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/socle.css?v=1">
+<link rel="stylesheet" href="/assets/css/site.css?v=1">
+<style>@font-face{font-family:'Young Serif';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Figtree';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Young Serif secours';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Figtree secours';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}</style>
+<link rel="modulepreload" href="/assets/js/site.js?v=1">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<script src="/assets/vendor/gsap.min.js" defer></script>
+<script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
+<script src="/assets/vendor/SplitText.min.js" defer></script>
+<script type="module" src="/assets/js/site.js?v=1"></script>
+<meta name="theme-color" content="#FBFBF8">
+<link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="La Nature Nous Élève">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Inscrire son enfant ou prendre rendez-vous · La Nature Nous Élève">
+<meta property="og:description" content="Demande d&#39;inscription à un atelier nature, rendez-vous gratuit de 30 minutes, carte cadeau : contact@lanaturenouseleve.fr, Metzeral.">
+<meta property="og:url" content="https://lanaturenouseleve-maquette.vercel.app/inscription">
+<meta property="og:image" content="https://lanaturenouseleve-maquette.vercel.app/assets/partage/inscription-fr.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Une fillette assemble un chevalet de bois">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"LocalBusiness","name":"La Nature Nous Élève","url":"https://lanaturenouseleve-maquette.vercel.app/","email":"contact@lanaturenouseleve.fr","founder":{"@type":"Person","name":"Élise Leclercq"},"address":{"@type":"PostalAddress","addressLocality":"Metzeral","postalCode":"68380","addressCountry":"FR"},"description":"Ateliers nature en forêt pour les enfants de 6 à 11 ans à Metzeral, avec Élise Leclercq, professeure des écoles.","sameAs":["https://www.instagram.com/lanaturenouseleve","https://www.linkedin.com/in/elise-leclercq68"]}</script>
+</head>
+<body id="haut">
+<div data-voile data-forme="rideau" aria-hidden="true"><div class="voile-contenu"><img src="/assets/images/logo-clair.svg" alt="" width="56" height="56"><span data-voile-libelle>Inscription</span></div></div>
+<div class="ouverture-panneau" data-ouverture aria-hidden="true">
+  <img class="ouverture-logo" src="/assets/images/logo-clair.svg" alt="" width="64" height="64" data-ouverture-objet>
+  <p class="ouverture-nom">La Nature Nous Élève</p>
+  <span class="ouverture-trait"></span>
+  <p class="ouverture-ligne">Jouer et apprendre, naturellement</p>
+</div>
+<a class="evitement" href="#contenu">Aller au contenu</a>
+<header data-entete>
+  <div class="entete-rangee">
+    <a class="entete-logo" href="/" aria-label="La Nature Nous Élève" data-libelle="Accueil">
+      <img src="/assets/images/logo.svg" alt="" width="36" height="36"><span>La Nature Nous Élève</span>
+    </a>
+    <nav data-nav aria-label="Navigation principale">
+      <ul><li><a href="/ateliers" data-libelle="Les ateliers">Les ateliers</a></li><li><a href="/qui-suis-je" data-libelle="Qui suis-je ?">Qui suis-je ?</a></li><li><a href="/photos" data-libelle="Photos">Photos</a></li><li><a href="/inscription" data-libelle="Inscription" aria-current="page">Inscription</a></li></ul>
+    </nav>
+    <div class="entete-actions">
+      <a class="bouton" href="/inscription" data-libelle="Inscription">Inscrire mon enfant</a>
+      <button type="button" data-menu-bouton aria-controls="menu" aria-expanded="false" data-libelle-ouvrir="Menu" data-libelle-fermer="Fermer"><span data-libelle-bouton>Menu</span></button>
+      <a class="menu-sansjs" href="#menu" data-menu-lien>Menu</a>
+    </div>
+  </div>
+</header>
+<script>/* Avant le premier affichage : rangées de la navigation (même règle que ajusterNav dans assets/js/socle/entete.js)
+   et hauteur réelle de l'en-tête, pour que rien ne saute quand le JavaScript du site prend la main. */
+(function () {
+  var h = document.documentElement, u = document.querySelector('[data-nav] ul'), e = document.querySelector('[data-entete]');
+  if (u) {
+    var deborde = function () { return u.scrollWidth > u.clientWidth + 1; }, c = deborde();
+    if (c && window.matchMedia('(min-width: 900px)').matches) {
+      h.classList.add('nav-deux-rangees'); c = deborde();
+      if (c) { h.classList.add('nav-deux-lignes'); var a = u.querySelector('a'); c = !a || u.getBoundingClientRect().height > a.getBoundingClientRect().height * 2.5; }
+      if (c) h.classList.remove('nav-deux-rangees', 'nav-deux-lignes');
+    }
+    if (c) h.classList.add('nav-compacte');
+  }
+  if (e) h.style.setProperty('--entete-h', Math.round(e.getBoundingClientRect().height) + 'px');
+})();</script>
+<span id="menu-ferme" aria-hidden="true"></span>
+<div id="menu" data-menu role="dialog" aria-modal="true" aria-label="Menu">
+  <p class="menu-sansjs-fermer"><a href="#menu-ferme">Fermer</a></p>
+  <ul><li style="--i:0"><a href="/" class="menu-lien" data-libelle="Accueil">Accueil</a></li><li style="--i:1"><a href="/ateliers" class="menu-lien" data-libelle="Les ateliers">Les ateliers</a></li><li style="--i:2"><a href="/qui-suis-je" class="menu-lien" data-libelle="Qui suis-je ?">Qui suis-je ?</a></li><li style="--i:3"><a href="/photos" class="menu-lien" data-libelle="Photos">Photos</a></li><li style="--i:4"><a href="/inscription" class="menu-lien" data-libelle="Inscription" aria-current="page">Inscription</a></li></ul>
+  <p class="menu-contact"><a class="bouton" href="/inscription" data-libelle="Inscription">Inscrire mon enfant</a><a class="menu-mail" href="mailto:contact@lanaturenouseleve.fr">contact@lanaturenouseleve.fr</a></p>
+</div>
+<main id="contenu" tabindex="-1">
+<section class="ins-tete" id="debut" data-page-ouverture>
+  <figure class="media ins-media" data-prioritaire data-iris-centre data-fx="parallaxe" style="--cadrage:43% 50%;--cadrage-mobile:50% 60%">
+  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/inscription-ouverture-mobile-640.webp 640w, /assets/images/inscription-ouverture-mobile-1080.webp 1080w" sizes="(max-width: 760px) 100vw, 45vw">
+    <img src="/assets/images/inscription-ouverture-1280.webp" srcset="/assets/images/inscription-ouverture-640.webp 640w, /assets/images/inscription-ouverture-1280.webp 1280w, /assets/images/inscription-ouverture-1920.webp 1920w" sizes="(max-width: 760px) 100vw, 45vw" alt="Une fillette assemble un chevalet de bois dans l&#39;herbe" width="1280" height="720" fetchpriority="high" loading="eager" decoding="sync">
+  </picture>
+</figure>
+  <div class="ins-tete-texte">
+    <h1 class="ins-titre"><span class="mot-ouverture ins-mot">Inscrire</span> <span class="mot-ouverture ins-mot">votre enfant</span></h1>
+    <p class="masque-ecran-bas">Choisissez la formule, dites-nous qui vient : Élise vous répond par e-mail pour confirmer.</p>
+    <p class="ins-actions"><a class="bouton" href="#demande" data-action-principale>Remplir la demande</a></p>
+    <p class="ins-info" data-info-cle>Après-midi 25 € · journée 50 € · 10 % de moins dès 3 enfants</p>
+  </div>
+</section>
+<section class="ins-demande" id="demande">
+  <div class="conteneur ins-grille">
+    <div class="ins-form-zone">
+      <h2 data-anime="lignes">Votre demande</h2>
+      <p>En quatre étapes : la formule, les enfants, la date, vos coordonnées.</p>
+      <div class="ins-progres" aria-hidden="true"><span data-effet="progres-etapes"></span></div>
+      <p class="ins-etape-lue" data-etape-lue aria-live="polite"></p>
+      <form class="ins-form" data-formulaire data-etapes novalidate>
+        <fieldset class="ins-etape" data-etape="1">
+          <legend>La formule</legend>
+          <div class="ins-choix">
+            <label class="ins-option"><input type="radio" name="formule" value="apres-midi" data-prix="25" data-type="enfant" required checked><span>Après-midi nature · 4 h</span></label><label class="ins-option"><input type="radio" name="formule" value="journee" data-prix="50" data-type="enfant" required><span>Journée nature · 8 h</span></label><label class="ins-option"><input type="radio" name="formule" value="rencontre" data-prix="0" data-type="gratuit" required><span>Rencontrons-nous · 30 min</span></label><label class="ins-option"><input type="radio" name="formule" value="apres-ecole" data-prix="" data-type="demande" required><span>Atelier après l&#39;école</span></label><label class="ins-option"><input type="radio" name="formule" value="carte-cadeau" data-prix="25" data-type="carte" required><span>Carte cadeau · un atelier de 4 h</span></label><label class="ins-option"><input type="radio" name="formule" value="ecole-dehors" data-prix="150" data-type="classe" required><span>École dehors · 3 h</span></label><label class="ins-option"><input type="radio" name="formule" value="classe-foret" data-prix="290" data-type="classe" required><span>Classe en forêt · 6 h</span></label><label class="ins-option"><input type="radio" name="formule" value="cours" data-prix="" data-type="demande" required><span>Cours particuliers à domicile</span></label>
+          </div>
+        </fieldset>
+        <fieldset class="ins-etape" data-etape="2">
+          <legend>Les enfants</legend>
+          <div class="champ"><label for="nombre">Nombre d&#39;enfants</label><input id="nombre" name="nombre" type="number" min="1" max="10" value="1" inputmode="numeric" required></div>
+          <div class="champ"><label for="ages">Âge des enfants</label><input id="ages" name="ages" type="text" placeholder="Par exemple : 7 et 9 ans"></div>
+        </fieldset>
+        <fieldset class="ins-etape" data-etape="3">
+          <legend>La date</legend>
+          <div class="champ"><label for="date">Date souhaitée</label><input id="date" name="date" type="date"><p class="champ-aide">Élise vous confirme les prochaines dates disponibles.</p></div>
+          <div class="champ"><label for="message">Un mot pour Élise (facultatif)</label><textarea id="message" name="message" rows="3"></textarea></div>
+        </fieldset>
+        <fieldset class="ins-etape" data-etape="4">
+          <legend>Vos coordonnées</legend>
+          <div class="champs-2">
+            <div class="champ"><label for="prenom">Prénom</label><input id="prenom" name="prenom" autocomplete="given-name" required></div>
+            <div class="champ"><label for="nomfamille">Nom</label><input id="nomfamille" name="nomfamille" autocomplete="family-name" required></div>
+          </div>
+          <div class="champ"><label for="email">E-mail</label><input id="email" name="email" type="email" autocomplete="email" required></div>
+          <div class="champ"><label for="telephone">Téléphone (facultatif)</label><input id="telephone" name="telephone" type="tel" autocomplete="tel"></div>
+          <p class="ins-rgpd">Vos coordonnées servent seulement à répondre à votre demande. Politique de confidentialité : à compléter.</p>
+        </fieldset>
+        <div class="ins-nav">
+          <button type="button" class="bouton bouton--contour" data-etape-prec hidden>Retour</button>
+          <button type="button" class="bouton" data-etape-suiv hidden>Continuer</button>
+          <button type="submit" class="bouton" data-etape-envoi>Envoyer la demande</button>
+        </div>
+        <p class="ins-message" data-message-envoi aria-live="polite"></p>
+      </form>
+      <svg class="envol" viewBox="0 0 80 80" aria-hidden="true" data-effet="envol-feuille"><path d="M40 6 C 64 18, 70 46, 40 74 C 10 46, 16 18, 40 6 Z" fill="#E07A3F"/><path d="M40 12 V 70" stroke="#9C4A22" stroke-width="3"/></svg>
+    </div>
+    <aside class="ins-recap" aria-label="Récapitulatif">
+      <h3>Récapitulatif</h3>
+      <p class="ins-recap-formule" data-recap-formule>Après-midi nature · 4 h</p>
+      <p class="ins-recap-detail" data-recap-detail>1 × 25 €</p>
+      <p class="ins-recap-reduc" data-recap-reduc hidden>Réduction 3 enfants et plus : −10 %</p>
+      <p class="ins-total"><span>Total estimé</span><b data-recap-total data-prix>25 €</b></p>
+      <p class="ins-simule">Maquette : rien n&#39;a été envoyé. Sur le site final, Élise recevra votre demande par e-mail.</p>
+      <template data-recap-textes>{"gratuit":"Gratuit","demande":"Tarif sur demande","reduction":"Réduction 3 enfants et plus"}</template>
+    </aside>
+  </div>
+</section>
+<section class="ins-contact" id="contact">
+  <div class="conteneur ins-contact-grille">
+    <div>
+      <h2 data-anime="lignes">Écrire directement</h2>
+      <p>Pour une question, une classe ou une carte cadeau, Élise répond par e-mail.</p>
+      <p class="ins-mail"><a href="mailto:contact@lanaturenouseleve.fr">contact@<wbr>lanaturenouseleve.fr</a></p>
+      <h3>Metzeral, vallée de Munster</h3>
+      <p>Le lieu exact du rendez-vous est donné à l&#39;inscription.</p>
+      <p class="ins-reseaux"><span>Suivre les ateliers</span><a href="https://www.instagram.com/lanaturenouseleve" target="_blank" rel="noopener">Instagram</a><a href="https://www.linkedin.com/in/elise-leclercq68" target="_blank" rel="noopener">LinkedIn</a></p>
+    </div>
+    <figure class="vallee" data-visuel>
+      <svg viewBox="0 0 600 420" role="img" aria-label="Croquis de la vallée de Munster avec Metzeral">
+        <path class="vallee-fond" d="M0 420 V250 L70 170 L130 210 L200 120 L270 180 L340 90 L420 160 L490 110 L600 190 V420Z"/>
+        <path class="vallee-milieu" d="M0 420 V300 L90 240 L170 280 L250 220 L330 270 L410 230 L500 270 L600 240 V420Z"/>
+        <path class="vallee-riviere" d="M40 400 C 140 360, 200 380, 280 340 S 420 300, 560 290" fill="none"/>
+        <g class="vallee-sapins"><path d="M60 330 l12 -30 l12 30z"/><path d="M110 350 l12 -30 l12 30z"/><path d="M470 320 l12 -30 l12 30z"/><path d="M520 340 l12 -30 l12 30z"/><path d="M560 316 l12 -30 l12 30z"/><path d="M150 312 l12 -30 l12 30z"/></g>
+        <g class="vallee-ondes" transform="translate(250 335)"><circle class="onde onde-1" r="14" data-effet="onde-carte"/><circle class="onde onde-2" r="14"/><circle class="vallee-point" r="8"/></g>
+        <g transform="translate(250 335)"><text class="vallee-nom" x="16" y="-14">Metzeral</text></g>
+        <g transform="translate(520 300)"><circle class="vallee-ville" r="5"/><text class="vallee-nom vallee-nom--petit" x="-12" y="-12" text-anchor="end">Munster</text></g>
+      </svg>
+    </figure>
+  </div>
+</section>
+</main>
+<footer class="pied" id="pied">
+  <div class="conteneur pied-grille">
+    <div class="pied-marque">
+      <p class="pied-nom"><img src="/assets/images/logo-clair.svg" alt="" width="40" height="40"><strong>La Nature Nous Élève</strong></p>
+      <p>Ateliers nature en forêt pour les enfants de 6 à 11 ans, à Metzeral, avec Élise Leclercq.</p>
+    </div>
+    <div>
+      <p><strong>Contact</strong></p>
+      <p>68380 Metzeral, vallée de Munster<br><a href="mailto:contact@lanaturenouseleve.fr">contact@lanaturenouseleve.fr</a></p>
+      <p class="pied-reseaux"><a href="https://www.instagram.com/lanaturenouseleve" target="_blank" rel="noopener">Instagram</a><a href="https://www.linkedin.com/in/elise-leclercq68" target="_blank" rel="noopener">LinkedIn</a></p>
+    </div>
+    <nav aria-label="Sommaire">
+      <p><strong>Sommaire</strong></p>
+      <ul><li><a href="/" data-libelle="Accueil">Accueil</a></li><li><a href="/ateliers" data-libelle="Les ateliers">Les ateliers</a></li><li><a href="/qui-suis-je" data-libelle="Qui suis-je ?">Qui suis-je ?</a></li><li><a href="/photos" data-libelle="Photos">Photos</a></li><li><a href="/inscription" data-libelle="Inscription" aria-current="page">Inscription</a></li><li><a href="#haut" data-sans-transition>Retour en haut</a></li></ul>
+    </nav>
+  </div>
+  <div class="conteneur pied-bas"><p>Mentions légales : à compléter · Politique de confidentialité : à compléter</p><p>Maquette : inscriptions et paiements simulés, rien n&#39;est envoyé.</p><p>© 2026 La Nature Nous Élève</p></div>
+</footer>
+<div data-barre-fixe>
+  <a class="bouton bouton--contour" href="mailto:contact@lanaturenouseleve.fr">Écrire</a>
+  <a class="bouton" href="/inscription" data-libelle="Inscription">Inscrire mon enfant</a>
+</div>
+</body>
+</html>

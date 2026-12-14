@@ -1,0 +1,15 @@
+{
+  "nom": "La Nature Nous Élève",
+  "adresse": "https://lanaturenouseleve-maquette.vercel.app",
+  "siteActuel": "www.lanaturenouseleve.fr",
+  "version": 1,
+  "langues": ["fr"],
+  "navigation": ["accueil", "ateliers", "qui-suis-je", "photos", "inscription"],
+  "actionEntete": { "page": "inscription", "ancre": "" },
+  "couleurs": { "fond": "#FBFBF8", "texte": "#1B2620", "voile": "#1E3A2F", "theme": "#FBFBF8", "ouverture": "#1E3A2F", "menu": "#1E3A2F" },
+  "formeVoile": "rideau",
+  "contact": { "email": "contact@lanaturenouseleve.fr", "adresse": "68380 Metzeral, vallée de Munster", "instagram": "https://www.instagram.com/lanaturenouseleve", "linkedin": "https://www.linkedin.com/in/elise-leclercq68" },
+  "polices": ["/assets/polices/young-serif.woff2", "/assets/polices/figtree.woff2"],
+  "imagePartage": "meteo-neige-1280.webp",
+  "curseur": false
+}

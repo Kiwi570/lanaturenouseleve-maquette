@@ -1,0 +1,19 @@
+Aperçu de / · dossier /home/claude/lanaturenouseleve-maquette/_audit/apercu
+  ordinateur : intro 2.8 s, défilement 15.8 s, voile vers /ateliers · accueil-ordinateur.mp4 (3975 Ko)
+  telephone : intro 2.7 s, défilement 20 s, voile vers /ateliers · accueil-telephone.mp4 (1251 Ko)
+  planche.jpg
+  ordinateur : premier écran, 1 % bouge seul en 2 s, 7 % réagit à la souris : A REGARDER, rien ne bouge seul après l’intro (une petite boucle discrète tirée du métier est attendue)
+  telephone : premier écran, 17 % bouge seul en 2 s
+  ordinateur : au milieu du moment, 10 % de l’écran change tout seul en 2 s, 85 % au geste (3 bouton(s) touché(s), un balayage), 9 % après 4 s sans bouger (il bouge déjà seul : le chiffre « au geste » ne dit pas ce que la main ajoute, regarder le film)
+  ordinateur : le moment occupe 99 % de l’écran, scène de 1 écran(s)
+  téléphone : au milieu du moment, 19 % de l’écran change tout seul en 2 s, 82 % au geste (3 bouton(s) touché(s), un balayage), 12 % après 4 s sans bouger (il bouge déjà seul : le chiffre « au geste » ne dit pas ce que la main ajoute, regarder le film)
+  téléphone : le moment occupe 100 % de l’écran, scène de 1,4 écran(s)
+  petit téléphone (320×568) : au milieu du moment, 12 % de l’écran change tout seul en 2 s, 74 % au geste (3 bouton(s) touché(s), un balayage), 11 % après 4 s sans bouger (il bouge déjà seul : le chiffre « au geste » ne dit pas ce que la main ajoute, regarder le film)
+  petit téléphone (320×568) : le moment occupe 100 % de l’écran, scène de 1,7 écran(s), défile avec la page
+  ordinateur : accueil de 10.9 écrans de défilement, scènes épinglées comprises : A REGARDER, long (10 au plus ici ; chaque écran doit valoir son défilement) · aucun écran presque vide sur 20
+  telephone : accueil de 10.9 écrans de défilement, scènes épinglées comprises · aucun écran presque vide sur 19
+  images-ordinateur.jpg, images-telephone.jpg (le film en mosaïque), vides.json, moment.json
+  ordinateur : sur le moment, le film s’arrête, balaie au pointeur, touche 3 bouton(s) (Pluie · Soleil · Grand froid), puis attend 4 s
+  telephone : sur le moment, le film s’arrête, balaie au doigt, touche 3 bouton(s) (Pluie · Soleil · Grand froid), puis attend 4 s
+  Les trois questions du moment, à vérifier sur le film du TÉLÉPHONE : occupe-t-il l’écran ? avance-t-il comme la direction l’annonce (au défilement, à la main ou tout seul) ? la phrase « Le visiteur voit ou essaie… Il comprend… Il peut ensuite… » est-elle vraie ?
+  À regarder soi-même avant de l’envoyer, à côté de la planche des favorites (_suivi/favoris.jpg) : l’accueil est-il à leur niveau, sans leur ressembler ?

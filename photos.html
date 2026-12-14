@@ -1,0 +1,477 @@
+<!doctype html>
+<html lang="fr" data-v="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Les photos des ateliers · La Nature Nous Élève</title>
+<meta name="description" content="Grimper, construire des cabanes, bricoler, s&#39;orienter, marcher, trouver, observer, jouer, faire du feu : les ateliers en photos.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://lanaturenouseleve-maquette.vercel.app/photos">
+<style>:root{--fond:#FBFBF8;--texte:#1B2620;--voile-fond:#1E3A2F;--ouverture-fond:#1E3A2F;--menu-fond:#1E3A2F}:root { --entete-h: 72px; --barres-h: 0px; } html { background: var(--fond); color: var(--texte); scrollbar-gutter: stable; } body { margin: 0; background: var(--fond); } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime] { opacity: 0; } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime].vu { opacity: 1; } [data-voile] { position: fixed; inset: 0; z-index: 900; background: var(--voile-fond); transform: translateY(100%); visibility: hidden; pointer-events: none; } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) [data-voile] { transform: none; visibility: visible; } html.secours [data-voile] { visibility: hidden !important; } .ouverture-panneau { position: fixed; inset: 0; z-index: 850; display: none; place-content: center; justify-items: center; background: var(--ouverture-fond, var(--voile-fond)); color: var(--fond); text-align: center; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) .ouverture-panneau { display: grid; } html.defilement-bloque, html.defilement-bloque body, html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie), html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) body, html[data-arrivee="voile"]:not(.voile-leve):not(.secours), html[data-arrivee="voile"]:not(.voile-leve):not(.secours) body { overflow: hidden; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) { background-color: var(--ouverture-fond, var(--voile-fond)); } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) { background-color: var(--voile-fond); }</style>
+<script>(function () {
+var d = document.documentElement, ss = null, ls = null;
+try { ss = window.sessionStorage; ls = window.localStorage; } catch (e) {}
+d.classList.add('js');
+var nav = performance.getEntriesByType ? performance.getEntriesByType('navigation')[0] : null;
+var type = nav ? nav.type : 'navigate';
+var depart = null;
+try { depart = JSON.parse(ss.getItem('socle:depart') || 'null'); ss.removeItem('socle:depart'); } catch (e) {}
+if (depart && !(Date.now() - depart.t < 15000)) depart = null;
+var mode = type === 'back_forward' ? 'retour' : type === 'reload' ? 'intro' : depart ? 'voile' : 'intro';
+d.setAttribute('data-arrivee', mode);
+if (mode === 'voile' && depart.couleur) d.style.setProperty('--voile-fond', depart.couleur);
+if (type === 'reload' && 'scrollRestoration' in history) {
+history.scrollRestoration = 'manual';
+}
+try {
+var choisie = ls && ls.getItem('socle:langue');
+var langue = (d.lang || '').slice(0, 2);
+if (choisie && choisie !== langue && type === 'navigate' && !depart) {
+var alt = document.querySelector('link[rel="alternate"][hreflang="' + choisie + '"]');
+if (alt) location.replace(new URL(alt.href).pathname + location.search + location.hash);
+}
+} catch (e) {}
+setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('secours'); }, 2000);
+})();</script>
+<link rel="preload" href="/assets/polices/young-serif.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/polices/figtree.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/socle.css?v=1">
+<link rel="stylesheet" href="/assets/css/site.css?v=1">
+<style>@font-face{font-family:'Young Serif';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Figtree';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Young Serif secours';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Figtree secours';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}</style>
+<link rel="modulepreload" href="/assets/js/site.js?v=1">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<script src="/assets/vendor/gsap.min.js" defer></script>
+<script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
+<script src="/assets/vendor/SplitText.min.js" defer></script>
+<script type="module" src="/assets/js/site.js?v=1"></script>
+<meta name="theme-color" content="#FBFBF8">
+<link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="La Nature Nous Élève">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Les photos des ateliers · La Nature Nous Élève">
+<meta property="og:description" content="Grimper, construire des cabanes, bricoler, s&#39;orienter, marcher, trouver, observer, jouer, faire du feu : les ateliers en photos.">
+<meta property="og:url" content="https://lanaturenouseleve-maquette.vercel.app/photos">
+<meta property="og:image" content="https://lanaturenouseleve-maquette.vercel.app/assets/partage/photos-fr.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Des enfants sur un banc face aux montagnes">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"LocalBusiness","name":"La Nature Nous Élève","url":"https://lanaturenouseleve-maquette.vercel.app/","email":"contact@lanaturenouseleve.fr","founder":{"@type":"Person","name":"Élise Leclercq"},"address":{"@type":"PostalAddress","addressLocality":"Metzeral","postalCode":"68380","addressCountry":"FR"},"description":"Ateliers nature en forêt pour les enfants de 6 à 11 ans à Metzeral, avec Élise Leclercq, professeure des écoles.","sameAs":["https://www.instagram.com/lanaturenouseleve","https://www.linkedin.com/in/elise-leclercq68"]}</script>
+</head>
+<body id="haut">
+<div data-voile data-forme="rideau" aria-hidden="true"><div class="voile-contenu"><img src="/assets/images/logo-clair.svg" alt="" width="56" height="56"><span data-voile-libelle>Photos</span></div></div>
+<div class="ouverture-panneau" data-ouverture aria-hidden="true">
+  <img class="ouverture-logo" src="/assets/images/logo-clair.svg" alt="" width="64" height="64" data-ouverture-objet>
+  <p class="ouverture-nom">La Nature Nous Élève</p>
+  <span class="ouverture-trait"></span>
+  <p class="ouverture-ligne">Jouer et apprendre, naturellement</p>
+</div>
+<a class="evitement" href="#contenu">Aller au contenu</a>
+<header data-entete>
+  <div class="entete-rangee">
+    <a class="entete-logo" href="/" aria-label="La Nature Nous Élève" data-libelle="Accueil">
+      <img src="/assets/images/logo.svg" alt="" width="36" height="36"><span>La Nature Nous Élève</span>
+    </a>
+    <nav data-nav aria-label="Navigation principale">
+      <ul><li><a href="/ateliers" data-libelle="Les ateliers">Les ateliers</a></li><li><a href="/qui-suis-je" data-libelle="Qui suis-je ?">Qui suis-je ?</a></li><li><a href="/photos" data-libelle="Photos" aria-current="page">Photos</a></li><li><a href="/inscription" data-libelle="Inscription">Inscription</a></li></ul>
+    </nav>
+    <div class="entete-actions">
+      <a class="bouton" href="/inscription" data-libelle="Inscription">Inscrire mon enfant</a>
+      <button type="button" data-menu-bouton aria-controls="menu" aria-expanded="false" data-libelle-ouvrir="Menu" data-libelle-fermer="Fermer"><span data-libelle-bouton>Menu</span></button>
+      <a class="menu-sansjs" href="#menu" data-menu-lien>Menu</a>
+    </div>
+  </div>
+</header>
+<script>/* Avant le premier affichage : rangées de la navigation (même règle que ajusterNav dans assets/js/socle/entete.js)
+   et hauteur réelle de l'en-tête, pour que rien ne saute quand le JavaScript du site prend la main. */
+(function () {
+  var h = document.documentElement, u = document.querySelector('[data-nav] ul'), e = document.querySelector('[data-entete]');
+  if (u) {
+    var deborde = function () { return u.scrollWidth > u.clientWidth + 1; }, c = deborde();
+    if (c && window.matchMedia('(min-width: 900px)').matches) {
+      h.classList.add('nav-deux-rangees'); c = deborde();
+      if (c) { h.classList.add('nav-deux-lignes'); var a = u.querySelector('a'); c = !a || u.getBoundingClientRect().height > a.getBoundingClientRect().height * 2.5; }
+      if (c) h.classList.remove('nav-deux-rangees', 'nav-deux-lignes');
+    }
+    if (c) h.classList.add('nav-compacte');
+  }
+  if (e) h.style.setProperty('--entete-h', Math.round(e.getBoundingClientRect().height) + 'px');
+})();</script>
+<span id="menu-ferme" aria-hidden="true"></span>
+<div id="menu" data-menu role="dialog" aria-modal="true" aria-label="Menu">
+  <p class="menu-sansjs-fermer"><a href="#menu-ferme">Fermer</a></p>
+  <ul><li style="--i:0"><a href="/" class="menu-lien" data-libelle="Accueil">Accueil</a></li><li style="--i:1"><a href="/ateliers" class="menu-lien" data-libelle="Les ateliers">Les ateliers</a></li><li style="--i:2"><a href="/qui-suis-je" class="menu-lien" data-libelle="Qui suis-je ?">Qui suis-je ?</a></li><li style="--i:3"><a href="/photos" class="menu-lien" data-libelle="Photos" aria-current="page">Photos</a></li><li style="--i:4"><a href="/inscription" class="menu-lien" data-libelle="Inscription">Inscription</a></li></ul>
+  <p class="menu-contact"><a class="bouton" href="/inscription" data-libelle="Inscription">Inscrire mon enfant</a><a class="menu-mail" href="mailto:contact@lanaturenouseleve.fr">contact@lanaturenouseleve.fr</a></p>
+</div>
+<main id="contenu" tabindex="-1">
+<section class="ph-tete fond-nuit" id="debut" data-page-ouverture>
+  <figure class="media ph-media" data-prioritaire data-fx="parallaxe" style="--cadrage:50% 48%;--cadrage-mobile:50% 61%">
+  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/photos-ouverture-mobile-640.webp 640w, /assets/images/photos-ouverture-mobile-1080.webp 1080w" sizes="100vw">
+    <img src="/assets/images/photos-ouverture-1280.webp" srcset="/assets/images/photos-ouverture-640.webp 640w, /assets/images/photos-ouverture-1280.webp 1280w, /assets/images/photos-ouverture-1920.webp 1920w" sizes="100vw" alt="Des enfants sur un banc face aux montagnes" width="1280" height="720" fetchpriority="high" loading="eager" decoding="sync">
+  </picture>
+</figure>
+  <div class="ph-panneau" data-iris-centre>
+    <h1 class="ph-titre"><span class="mot-ouverture ph-mot">Neuf gestes,</span> <span class="mot-ouverture ph-mot">en photos</span></h1>
+    <p class="masque-ecran-bas">Les photos des ateliers, rangées par ce que font les enfants. Touchez une photo pour l&#39;agrandir.</p>
+    <p class="ph-actions"><a class="bouton" href="#galerie" data-action-principale>Voir les photos</a><span class="ph-info" data-info-cle>38 photos</span></p>
+  </div>
+</section>
+<section class="ph-galerie" id="galerie">
+  <div class="conteneur">
+    <div class="ph-filtres" role="group" aria-label="Filtrer par geste">
+      <button type="button" class="ph-filtre" data-filtre="tout" aria-pressed="true">Tout<span class="ph-n">38</span></button>
+      <button type="button" class="ph-filtre" data-filtre="hauteur" aria-pressed="false">Prendre de la hauteur<span class="ph-n">2</span></button><button type="button" class="ph-filtre" data-filtre="cabane" aria-pressed="false">Construire une cabane<span class="ph-n">8</span></button><button type="button" class="ph-filtre" data-filtre="bricoler" aria-pressed="false">Bricoler<span class="ph-n">6</span></button><button type="button" class="ph-filtre" data-filtre="orienter" aria-pressed="false">S&#39;orienter<span class="ph-n">2</span></button><button type="button" class="ph-filtre" data-filtre="marcher" aria-pressed="false">Marcher<span class="ph-n">4</span></button><button type="button" class="ph-filtre" data-filtre="trouver" aria-pressed="false">Trouver<span class="ph-n">3</span></button><button type="button" class="ph-filtre" data-filtre="observer" aria-pressed="false">Observer<span class="ph-n">5</span></button><button type="button" class="ph-filtre" data-filtre="jouer" aria-pressed="false">Jouer<span class="ph-n">6</span></button><button type="button" class="ph-filtre" data-filtre="feu" aria-pressed="false">Faire du feu<span class="ph-n">2</span></button>
+    </div>
+    <p class="ph-compte" aria-live="polite"><span data-effet="compte-photos" data-compte>38</span> photos</p>
+    <ul class="ph-mur" data-anime="cascade">
+      <li class="ph-item" data-geste="marcher" id="photo-1">
+        <button type="button" class="ph-ouvrir" data-visionneuse="0" aria-label="Agrandir : Le groupe monte un pré en file, les montagnes derrière">
+          <figure class="media " style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/galerie-01-960.webp" srcset="/assets/images/galerie-01-480.webp 480w, /assets/images/galerie-01-640.webp 640w, /assets/images/galerie-01-960.webp 960w" sizes="(max-width: 560px) 50vw, (max-width: 1000px) 33vw, 25vw" alt="Le groupe monte un pré en file, les montagnes derrière" width="960" height="1280" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        </button>
+      </li><li class="ph-item" data-geste="observer" id="photo-2">
+        <button type="button" class="ph-ouvrir" data-visionneuse="1" aria-label="Agrandir : Un enfant debout sur un rocher au bord d&#39;une rivière">
+          <figure class="media " style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/galerie-02-960.webp" srcset="/assets/images/galerie-02-480.webp 480w, /assets/images/galerie-02-640.webp 640w, /assets/images/galerie-02-960.webp 960w" sizes="(max-width: 560px) 50vw, (max-width: 1000px) 33vw, 25vw" alt="Un enfant debout sur un rocher au bord d&#39;une rivière" width="960" height="1280" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        </button>
+      </li><li class="ph-item" data-geste="trouver" id="photo-3">
+        <button type="button" class="ph-ouvrir" data-visionneuse="2" aria-label="Agrandir : Un enfant accroupi dans le sous-bois">
+          <figure class="media " style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/galerie-03-960.webp" srcset="/assets/images/galerie-03-480.webp 480w, /assets/images/galerie-03-640.webp 640w, /assets/images/galerie-03-960.webp 960w" sizes="(max-width: 560px) 50vw, (max-width: 1000px) 33vw, 25vw" alt="Un enfant accroupi dans le sous-bois" width="960" height="1280" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        </button>
+      </li><li class="ph-item" data-geste="marcher" id="photo-4">
+        <button type="button" class="ph-ouvrir" data-visionneuse="3" aria-label="Agrandir : Une fillette en rose marche sur un chemin enneigé">
+          <figure class="media " style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/galerie-04-960.webp" srcset="/assets/images/galerie-04-480.webp 480w, /assets/images/galerie-04-640.webp 640w, /assets/images/galerie-04-960.webp 960w" sizes="(max-width: 560px) 50vw, (max-width: 1000px) 33vw, 25vw" alt="Une fillette en rose marche sur un chemin enneigé" width="960" height="1280" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        </button>
+      </li><li class="ph-item" data-geste="jouer" id="photo-5">
+        <button type="button" class="ph-ouvrir" data-visionneuse="4" aria-label="Agrandir : Des pieds nus dans un ruisseau, entre les herbes">
+          <figure class="media " style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/galerie-05-960.webp" srcset="/assets/images/galerie-05-480.webp 480w, /assets/images/galerie-05-640.webp 640w, /assets/images/galerie-05-960.webp 960w" sizes="(max-width: 560px) 50vw, (max-width: 1000px) 33vw, 25vw" alt="Des pieds nus dans un ruisseau, entre les herbes" width="960" height="1280" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        </button>
+      </li><li class="ph-item" data-geste="marcher" id="photo-6">
+        <button type="button" class="ph-ouvrir" data-visionneuse="5" aria-label="Agrandir : Des enfants avec leur sac à dos sur un sentier">
+          <figure class="media " style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/galerie-06-960.webp" srcset="/assets/images/galerie-06-480.webp 480w, /assets/images/galerie-06-640.webp 640w, /assets/images/galerie-06-960.webp 960w" sizes="(max-width: 560px) 50vw, (max-width: 1000px) 33vw, 25vw" alt="Des enfants avec leur sac à dos sur un sentier" width="960" height="1280" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        </button>
+      </li><li class="ph-item" data-geste="hauteur" id="photo-7">
+        <button type="button" class="ph-ouvrir" data-visionneuse="6" aria-label="Agrandir : Des enfants grimpent dans un arbre">
+          <figure class="media " style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/galerie-07-960.webp" srcset="/assets/images/galerie-07-480.webp 480w, /assets/images/galerie-07-640.webp 640w, /assets/images/galerie-07-960.webp 960w" sizes="(max-width: 560px) 50vw, (max-width: 1000px) 33vw, 25vw" alt="Des enfants grimpent dans un arbre" width="960" height="1280" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        </button>
+      </li><li class="ph-item" data-geste="orienter" id="photo-8">
+        <button type="button" class="ph-ouvrir" data-visionneuse="7" aria-label="Agrandir : Un pré en pente, un panneau de bois et le groupe au loin">
+          <figure class="media " style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/galerie-08-960.webp" srcset="/assets/images/galerie-08-480.webp 480w, /assets/images/galerie-08-640.webp 640w, /assets/images/galerie-08-960.webp 960w" sizes="(max-width: 560px) 50vw, (max-width: 1000px) 33vw, 25vw" alt="Un pré en pente, un panneau de bois et le groupe au loin" width="960" height="720" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        </button>
+      </li><li class="ph-item" data-geste="orienter" id="photo-9">
+        <button type="button" class="ph-ouvrir" data-visionneuse="8" aria-label="Agrandir : Une carte de randonnée tenue à la main">
+          <figure class="media " style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/galerie-09-960.webp" srcset="/assets/images/galerie-09-480.webp 480w, /assets/images/galerie-09-640.webp 640w, /assets/images/galerie-09-960.webp 960w" sizes="(max-width: 560px) 50vw, (max-width: 1000px) 33vw, 25vw" alt="Une carte de randonnée tenue à la main" width="960" height="1280" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        </button>
+      </li><li class="ph-item" data-geste="jouer" id="photo-10">
+        <button type="button" class="ph-ouvrir" data-visionneuse="9" aria-label="Agrandir : Un sous-bois de sapins, un hamac entre deux troncs">
+          <figure class="media " style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/galerie-10-960.webp" srcset="/assets/images/galerie-10-480.webp 480w, /assets/images/galerie-10-640.webp 640w, /assets/images/galerie-10-960.webp 960w" sizes="(max-width: 560px) 50vw, (max-width: 1000px) 33vw, 25vw" alt="Un sous-bois de sapins, un hamac entre deux troncs" width="960" height="707" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        </button>
+      </li><li class="ph-item" data-geste="hauteur" id="photo-11">
+        <button type="button" class="ph-ouvrir" data-visionneuse="10" aria-label="Agrandir : Des enfants grimpent sur des branches">
+          <figure class="media " style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/galerie-11-960.webp" srcset="/assets/images/galerie-11-480.webp 480w, /assets/images/galerie-11-640.webp 640w, /assets/images/galerie-11-960.webp 960w" sizes="(max-width: 560px) 50vw, (max-width: 1000px) 33vw, 25vw" alt="Des enfants grimpent sur des branches" width="960" height="1280" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        </button>
+      </li><li class="ph-item" data-geste="cabane" id="photo-12">
+        <button type="button" class="ph-ouvrir" data-visionneuse="11" aria-label="Agrandir : Une cabane de branches entre les troncs">
+          <figure class="media " style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/galerie-12-960.webp" srcset="/assets/images/galerie-12-480.webp 480w, /assets/images/galerie-12-640.webp 640w, /assets/images/galerie-12-960.webp 960w" sizes="(max-width: 560px) 50vw, (max-width: 1000px) 33vw, 25vw" alt="Une cabane de branches entre les troncs" width="960" height="540" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        </button>
+      </li><li class="ph-item" data-geste="cabane" id="photo-13">
+        <button type="button" class="ph-ouvrir" data-visionneuse="12" aria-label="Agrandir : Une cabane de branches dressée contre un arbre">
+          <figure class="media " style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/galerie-13-960.webp" srcset="/assets/images/galerie-13-480.webp 480w, /assets/images/galerie-13-640.webp 640w, /assets/images/galerie-13-960.webp 960w" sizes="(max-width: 560px) 50vw, (max-width: 1000px) 33vw, 25vw" alt="Une cabane de branches dressée contre un arbre" width="960" height="1280" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        </button>
+      </li><li class="ph-item" data-geste="cabane" id="photo-14">
+        <button type="button" class="ph-ouvrir" data-visionneuse="13" aria-label="Agrandir : Les murs d&#39;une cabane faits de branches serrées">
+          <figure class="media " style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/galerie-14-960.webp" srcset="/assets/images/galerie-14-480.webp 480w, /assets/images/galerie-14-640.webp 640w, /assets/images/galerie-14-960.webp 960w" sizes="(max-width: 560px) 50vw, (max-width: 1000px) 33vw, 25vw" alt="Les murs d&#39;une cabane faits de branches serrées" width="960" height="1280" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        </button>
+      </li><li class="ph-item" data-geste="cabane" id="photo-15">
+        <button type="button" class="ph-ouvrir" data-visionneuse="14" aria-label="Agrandir : Une cabane de branches sous les sapins">
+          <figure class="media " style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/galerie-15-960.webp" srcset="/assets/images/galerie-15-480.webp 480w, /assets/images/galerie-15-640.webp 640w, /assets/images/galerie-15-960.webp 960w" sizes="(max-width: 560px) 50vw, (max-width: 1000px) 33vw, 25vw" alt="Une cabane de branches sous les sapins" width="960" height="1280" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        </button>
+      </li><li class="ph-item" data-geste="cabane" id="photo-16">
+        <button type="button" class="ph-ouvrir" data-visionneuse="15" aria-label="Agrandir : Une paroi de cabane en branches au-dessus d&#39;un rocher moussu">
+          <figure class="media " style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/galerie-16-960.webp" srcset="/assets/images/galerie-16-480.webp 480w, /assets/images/galerie-16-640.webp 640w, /assets/images/galerie-16-960.webp 960w" sizes="(max-width: 560px) 50vw, (max-width: 1000px) 33vw, 25vw" alt="Une paroi de cabane en branches au-dessus d&#39;un rocher moussu" width="960" height="1280" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        </button>
+      </li><li class="ph-item" data-geste="cabane" id="photo-17">
+        <button type="button" class="ph-ouvrir" data-visionneuse="16" aria-label="Agrandir : Une cabane avec un manteau suspendu et un chien couché">
+          <figure class="media " style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/galerie-17-960.webp" srcset="/assets/images/galerie-17-480.webp 480w, /assets/images/galerie-17-640.webp 640w, /assets/images/galerie-17-960.webp 960w" sizes="(max-width: 560px) 50vw, (max-width: 1000px) 33vw, 25vw" alt="Une cabane avec un manteau suspendu et un chien couché" width="960" height="720" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        </button>
+      </li><li class="ph-item" data-geste="cabane" id="photo-18">
+        <button type="button" class="ph-ouvrir" data-visionneuse="17" aria-label="Agrandir : Une grande cabane de branches et de feuillage">
+          <figure class="media " style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/galerie-18-960.webp" srcset="/assets/images/galerie-18-480.webp 480w, /assets/images/galerie-18-640.webp 640w, /assets/images/galerie-18-960.webp 960w" sizes="(max-width: 560px) 50vw, (max-width: 1000px) 33vw, 25vw" alt="Une grande cabane de branches et de feuillage" width="960" height="720" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        </button>
+      </li><li class="ph-item" data-geste="cabane" id="photo-19">
+        <button type="button" class="ph-ouvrir" data-visionneuse="18" aria-label="Agrandir : Des enfants rient à la fenêtre de leur cabane">
+          <figure class="media " style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/galerie-19-960.webp" srcset="/assets/images/galerie-19-480.webp 480w, /assets/images/galerie-19-640.webp 640w, /assets/images/galerie-19-960.webp 960w" sizes="(max-width: 560px) 50vw, (max-width: 1000px) 33vw, 25vw" alt="Des enfants rient à la fenêtre de leur cabane" width="960" height="1280" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        </button>
+      </li><li class="ph-item" data-geste="bricoler" id="photo-20">
+        <button type="button" class="ph-ouvrir" data-visionneuse="19" aria-label="Agrandir : Un enfant marche dans le sous-bois, un chien sur le sentier">
+          <figure class="media " style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/galerie-20-960.webp" srcset="/assets/images/galerie-20-480.webp 480w, /assets/images/galerie-20-640.webp 640w, /assets/images/galerie-20-960.webp 960w" sizes="(max-width: 560px) 50vw, (max-width: 1000px) 33vw, 25vw" alt="Un enfant marche dans le sous-bois, un chien sur le sentier" width="960" height="1280" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        </button>
+      </li><li class="ph-item" data-geste="bricoler" id="photo-21">
+        <button type="button" class="ph-ouvrir" data-visionneuse="20" aria-label="Agrandir : Des enfants rassemblent des branches">
+          <figure class="media " style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/galerie-21-960.webp" srcset="/assets/images/galerie-21-480.webp 480w, /assets/images/galerie-21-640.webp 640w, /assets/images/galerie-21-960.webp 960w" sizes="(max-width: 560px) 50vw, (max-width: 1000px) 33vw, 25vw" alt="Des enfants rassemblent des branches" width="960" height="720" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        </button>
+      </li><li class="ph-item" data-geste="bricoler" id="photo-22">
+        <button type="button" class="ph-ouvrir" data-visionneuse="21" aria-label="Agrandir : Une fillette assemble un chevalet de bois">
+          <figure class="media " style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/galerie-22-960.webp" srcset="/assets/images/galerie-22-480.webp 480w, /assets/images/galerie-22-640.webp 640w, /assets/images/galerie-22-960.webp 960w" sizes="(max-width: 560px) 50vw, (max-width: 1000px) 33vw, 25vw" alt="Une fillette assemble un chevalet de bois" width="960" height="720" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        </button>
+      </li><li class="ph-item" data-geste="bricoler" id="photo-23">
+        <button type="button" class="ph-ouvrir" data-visionneuse="22" aria-label="Agrandir : Deux enfants travaillent des bâtons au sol">
+          <figure class="media " style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/galerie-23-960.webp" srcset="/assets/images/galerie-23-480.webp 480w, /assets/images/galerie-23-640.webp 640w, /assets/images/galerie-23-960.webp 960w" sizes="(max-width: 560px) 50vw, (max-width: 1000px) 33vw, 25vw" alt="Deux enfants travaillent des bâtons au sol" width="960" height="1280" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        </button>
+      </li><li class="ph-item" data-geste="bricoler" id="photo-24">
+        <button type="button" class="ph-ouvrir" data-visionneuse="23" aria-label="Agrandir : Un enfant dans une forêt de rochers moussus">
+          <figure class="media " style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/galerie-24-960.webp" srcset="/assets/images/galerie-24-480.webp 480w, /assets/images/galerie-24-640.webp 640w, /assets/images/galerie-24-960.webp 960w" sizes="(max-width: 560px) 50vw, (max-width: 1000px) 33vw, 25vw" alt="Un enfant dans une forêt de rochers moussus" width="960" height="1280" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        </button>
+      </li><li class="ph-item" data-geste="bricoler" id="photo-25">
+        <button type="button" class="ph-ouvrir" data-visionneuse="24" aria-label="Agrandir : Deux enfants en bonnet penchés sur un ouvrage">
+          <figure class="media " style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/galerie-25-960.webp" srcset="/assets/images/galerie-25-480.webp 480w, /assets/images/galerie-25-640.webp 640w, /assets/images/galerie-25-960.webp 960w" sizes="(max-width: 560px) 50vw, (max-width: 1000px) 33vw, 25vw" alt="Deux enfants en bonnet penchés sur un ouvrage" width="960" height="1280" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        </button>
+      </li><li class="ph-item" data-geste="marcher" id="photo-26">
+        <button type="button" class="ph-ouvrir" data-visionneuse="25" aria-label="Agrandir : Des enfants marchent sur un chemin enneigé">
+          <figure class="media " style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/galerie-26-960.webp" srcset="/assets/images/galerie-26-480.webp 480w, /assets/images/galerie-26-640.webp 640w, /assets/images/galerie-26-960.webp 960w" sizes="(max-width: 560px) 50vw, (max-width: 1000px) 33vw, 25vw" alt="Des enfants marchent sur un chemin enneigé" width="960" height="720" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        </button>
+      </li><li class="ph-item" data-geste="trouver" id="photo-27">
+        <button type="button" class="ph-ouvrir" data-visionneuse="26" aria-label="Agrandir : Un enfant cherche avec une loupe dans l&#39;ail des ours">
+          <figure class="media " style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/galerie-27-960.webp" srcset="/assets/images/galerie-27-480.webp 480w, /assets/images/galerie-27-640.webp 640w, /assets/images/galerie-27-960.webp 960w" sizes="(max-width: 560px) 50vw, (max-width: 1000px) 33vw, 25vw" alt="Un enfant cherche avec une loupe dans l&#39;ail des ours" width="960" height="1280" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        </button>
+      </li><li class="ph-item" data-geste="trouver" id="photo-28">
+        <button type="button" class="ph-ouvrir" data-visionneuse="27" aria-label="Agrandir : Élise et des enfants explorent l&#39;herbe haute">
+          <figure class="media " style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/galerie-28-960.webp" srcset="/assets/images/galerie-28-480.webp 480w, /assets/images/galerie-28-640.webp 640w, /assets/images/galerie-28-960.webp 960w" sizes="(max-width: 560px) 50vw, (max-width: 1000px) 33vw, 25vw" alt="Élise et des enfants explorent l&#39;herbe haute" width="960" height="720" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        </button>
+      </li><li class="ph-item" data-geste="jouer" id="photo-29">
+        <button type="button" class="ph-ouvrir" data-visionneuse="28" aria-label="Agrandir : Un jeu de société sur la nature posé sur une table en bois">
+          <figure class="media " style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/galerie-29-960.webp" srcset="/assets/images/galerie-29-480.webp 480w, /assets/images/galerie-29-640.webp 640w, /assets/images/galerie-29-960.webp 960w" sizes="(max-width: 560px) 50vw, (max-width: 1000px) 33vw, 25vw" alt="Un jeu de société sur la nature posé sur une table en bois" width="960" height="1280" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        </button>
+      </li><li class="ph-item" data-geste="observer" id="photo-30">
+        <button type="button" class="ph-ouvrir" data-visionneuse="29" aria-label="Agrandir : Un enfant en rouge sur un sentier">
+          <figure class="media " style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/galerie-30-960.webp" srcset="/assets/images/galerie-30-480.webp 480w, /assets/images/galerie-30-640.webp 640w, /assets/images/galerie-30-960.webp 960w" sizes="(max-width: 560px) 50vw, (max-width: 1000px) 33vw, 25vw" alt="Un enfant en rouge sur un sentier" width="960" height="1280" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        </button>
+      </li><li class="ph-item" data-geste="observer" id="photo-31">
+        <button type="button" class="ph-ouvrir" data-visionneuse="30" aria-label="Agrandir : Un enfant assis dans l&#39;herbe avec un livret">
+          <figure class="media " style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/galerie-31-960.webp" srcset="/assets/images/galerie-31-480.webp 480w, /assets/images/galerie-31-640.webp 640w, /assets/images/galerie-31-960.webp 960w" sizes="(max-width: 560px) 50vw, (max-width: 1000px) 33vw, 25vw" alt="Un enfant assis dans l&#39;herbe avec un livret" width="960" height="1280" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        </button>
+      </li><li class="ph-item" data-geste="jouer" id="photo-32">
+        <button type="button" class="ph-ouvrir" data-visionneuse="31" aria-label="Agrandir : Des enfants courent dans un pré">
+          <figure class="media " style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/galerie-32-960.webp" srcset="/assets/images/galerie-32-480.webp 480w, /assets/images/galerie-32-640.webp 640w, /assets/images/galerie-32-960.webp 960w" sizes="(max-width: 560px) 50vw, (max-width: 1000px) 33vw, 25vw" alt="Des enfants courent dans un pré" width="960" height="1280" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        </button>
+      </li><li class="ph-item" data-geste="observer" id="photo-33">
+        <button type="button" class="ph-ouvrir" data-visionneuse="32" aria-label="Agrandir : Des enfants examinent des feuilles d&#39;automne">
+          <figure class="media " style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/galerie-33-960.webp" srcset="/assets/images/galerie-33-480.webp 480w, /assets/images/galerie-33-640.webp 640w, /assets/images/galerie-33-960.webp 960w" sizes="(max-width: 560px) 50vw, (max-width: 1000px) 33vw, 25vw" alt="Des enfants examinent des feuilles d&#39;automne" width="960" height="720" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        </button>
+      </li><li class="ph-item" data-geste="feu" id="photo-34">
+        <button type="button" class="ph-ouvrir" data-visionneuse="33" aria-label="Agrandir : Un feu de bois sous une marmite">
+          <figure class="media " style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/galerie-34-960.webp" srcset="/assets/images/galerie-34-480.webp 480w, /assets/images/galerie-34-640.webp 640w, /assets/images/galerie-34-960.webp 960w" sizes="(max-width: 560px) 50vw, (max-width: 1000px) 33vw, 25vw" alt="Un feu de bois sous une marmite" width="960" height="720" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        </button>
+      </li><li class="ph-item" data-geste="feu" id="photo-35">
+        <button type="button" class="ph-ouvrir" data-visionneuse="34" aria-label="Agrandir : Les enfants autour du feu devant la grange">
+          <figure class="media " style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/galerie-35-960.webp" srcset="/assets/images/galerie-35-480.webp 480w, /assets/images/galerie-35-640.webp 640w, /assets/images/galerie-35-960.webp 960w" sizes="(max-width: 560px) 50vw, (max-width: 1000px) 33vw, 25vw" alt="Les enfants autour du feu devant la grange" width="960" height="782" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        </button>
+      </li><li class="ph-item" data-geste="jouer" id="photo-36">
+        <button type="button" class="ph-ouvrir" data-visionneuse="35" aria-label="Agrandir : Des enfants jouent dans un pré sous les arbres">
+          <figure class="media " style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/galerie-36-960.webp" srcset="/assets/images/galerie-36-480.webp 480w, /assets/images/galerie-36-640.webp 640w, /assets/images/galerie-36-960.webp 960w" sizes="(max-width: 560px) 50vw, (max-width: 1000px) 33vw, 25vw" alt="Des enfants jouent dans un pré sous les arbres" width="960" height="1280" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        </button>
+      </li><li class="ph-item" data-geste="observer" id="photo-37">
+        <button type="button" class="ph-ouvrir" data-visionneuse="36" aria-label="Agrandir : Un enfant tient une feuille au-dessus des fougères">
+          <figure class="media " style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/galerie-37-960.webp" srcset="/assets/images/galerie-37-480.webp 480w, /assets/images/galerie-37-640.webp 640w, /assets/images/galerie-37-960.webp 960w" sizes="(max-width: 560px) 50vw, (max-width: 1000px) 33vw, 25vw" alt="Un enfant tient une feuille au-dessus des fougères" width="960" height="1280" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        </button>
+      </li><li class="ph-item" data-geste="jouer" id="photo-38">
+        <button type="button" class="ph-ouvrir" data-visionneuse="37" aria-label="Agrandir : Des enfants jouent aux cartes">
+          <figure class="media " style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/galerie-38-960.webp" srcset="/assets/images/galerie-38-480.webp 480w, /assets/images/galerie-38-640.webp 640w, /assets/images/galerie-38-960.webp 960w" sizes="(max-width: 560px) 50vw, (max-width: 1000px) 33vw, 25vw" alt="Des enfants jouent aux cartes" width="960" height="720" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        </button>
+      </li>
+    </ul>
+  </div>
+</section>
+<div class="visionneuse" data-visionneuse-fenetre data-recouvrement role="dialog" aria-modal="true" aria-label="Visionneuse de photos" hidden>
+  <figure class="vis-cadre"><figcaption data-vis-legende></figcaption></figure>
+  <button type="button" class="vis-bouton vis-prec" data-vis-prec aria-label="Photo précédente">←</button>
+  <button type="button" class="vis-bouton vis-suiv" data-vis-suiv aria-label="Photo suivante">→</button>
+  <button type="button" class="vis-bouton vis-fermer" data-vis-fermer>Fermer</button>
+</div>
+<template data-galerie-sources>[{"src":"/assets/images/galerie-01-960.webp","alt":"Le groupe monte un pré en file, les montagnes derrière"},{"src":"/assets/images/galerie-02-960.webp","alt":"Un enfant debout sur un rocher au bord d'une rivière"},{"src":"/assets/images/galerie-03-960.webp","alt":"Un enfant accroupi dans le sous-bois"},{"src":"/assets/images/galerie-04-960.webp","alt":"Une fillette en rose marche sur un chemin enneigé"},{"src":"/assets/images/galerie-05-960.webp","alt":"Des pieds nus dans un ruisseau, entre les herbes"},{"src":"/assets/images/galerie-06-960.webp","alt":"Des enfants avec leur sac à dos sur un sentier"},{"src":"/assets/images/galerie-07-960.webp","alt":"Des enfants grimpent dans un arbre"},{"src":"/assets/images/galerie-08-960.webp","alt":"Un pré en pente, un panneau de bois et le groupe au loin"},{"src":"/assets/images/galerie-09-960.webp","alt":"Une carte de randonnée tenue à la main"},{"src":"/assets/images/galerie-10-960.webp","alt":"Un sous-bois de sapins, un hamac entre deux troncs"},{"src":"/assets/images/galerie-11-960.webp","alt":"Des enfants grimpent sur des branches"},{"src":"/assets/images/galerie-12-960.webp","alt":"Une cabane de branches entre les troncs"},{"src":"/assets/images/galerie-13-960.webp","alt":"Une cabane de branches dressée contre un arbre"},{"src":"/assets/images/galerie-14-960.webp","alt":"Les murs d'une cabane faits de branches serrées"},{"src":"/assets/images/galerie-15-960.webp","alt":"Une cabane de branches sous les sapins"},{"src":"/assets/images/galerie-16-960.webp","alt":"Une paroi de cabane en branches au-dessus d'un rocher moussu"},{"src":"/assets/images/galerie-17-960.webp","alt":"Une cabane avec un manteau suspendu et un chien couché"},{"src":"/assets/images/galerie-18-960.webp","alt":"Une grande cabane de branches et de feuillage"},{"src":"/assets/images/galerie-19-960.webp","alt":"Des enfants rient à la fenêtre de leur cabane"},{"src":"/assets/images/galerie-20-960.webp","alt":"Un enfant marche dans le sous-bois, un chien sur le sentier"},{"src":"/assets/images/galerie-21-960.webp","alt":"Des enfants rassemblent des branches"},{"src":"/assets/images/galerie-22-960.webp","alt":"Une fillette assemble un chevalet de bois"},{"src":"/assets/images/galerie-23-960.webp","alt":"Deux enfants travaillent des bâtons au sol"},{"src":"/assets/images/galerie-24-960.webp","alt":"Un enfant dans une forêt de rochers moussus"},{"src":"/assets/images/galerie-25-960.webp","alt":"Deux enfants en bonnet penchés sur un ouvrage"},{"src":"/assets/images/galerie-26-960.webp","alt":"Des enfants marchent sur un chemin enneigé"},{"src":"/assets/images/galerie-27-960.webp","alt":"Un enfant cherche avec une loupe dans l'ail des ours"},{"src":"/assets/images/galerie-28-960.webp","alt":"Élise et des enfants explorent l'herbe haute"},{"src":"/assets/images/galerie-29-960.webp","alt":"Un jeu de société sur la nature posé sur une table en bois"},{"src":"/assets/images/galerie-30-960.webp","alt":"Un enfant en rouge sur un sentier"},{"src":"/assets/images/galerie-31-960.webp","alt":"Un enfant assis dans l'herbe avec un livret"},{"src":"/assets/images/galerie-32-960.webp","alt":"Des enfants courent dans un pré"},{"src":"/assets/images/galerie-33-960.webp","alt":"Des enfants examinent des feuilles d'automne"},{"src":"/assets/images/galerie-34-960.webp","alt":"Un feu de bois sous une marmite"},{"src":"/assets/images/galerie-35-960.webp","alt":"Les enfants autour du feu devant la grange"},{"src":"/assets/images/galerie-36-960.webp","alt":"Des enfants jouent dans un pré sous les arbres"},{"src":"/assets/images/galerie-37-960.webp","alt":"Un enfant tient une feuille au-dessus des fougères"},{"src":"/assets/images/galerie-38-960.webp","alt":"Des enfants jouent aux cartes"}]</template>
+<section class="ph-fin" id="fin">
+  <div class="conteneur ph-fin-carte">
+    <svg class="ph-fin-feuille" viewBox="0 0 80 80" aria-hidden="true" data-effet="feuille-tombe"><path d="M40 6 C 64 18, 70 46, 40 74 C 10 46, 16 18, 40 6 Z" fill="#E07A3F"/><path d="M40 12 V 70" stroke="#9C4A22" stroke-width="3"/></svg>
+    <h2 data-anime="lignes">Envie d&#39;y être ?</h2>
+    <p class="ph-fin-prix"><span>Après-midi, 14 h – 18 h</span><b data-prix>25&nbsp;€</b></p>
+    <p>Par groupes de 2 à 10 enfants de 6 à 11 ans.</p>
+    <p><a href="/inscription?formule=apres-midi" class="bouton" data-libelle="Inscription">Inscrire mon enfant</a></p>
+  </div>
+</section>
+</main>
+<footer class="pied" id="pied">
+  <div class="conteneur pied-grille">
+    <div class="pied-marque">
+      <p class="pied-nom"><img src="/assets/images/logo-clair.svg" alt="" width="40" height="40"><strong>La Nature Nous Élève</strong></p>
+      <p>Ateliers nature en forêt pour les enfants de 6 à 11 ans, à Metzeral, avec Élise Leclercq.</p>
+    </div>
+    <div>
+      <p><strong>Contact</strong></p>
+      <p>68380 Metzeral, vallée de Munster<br><a href="mailto:contact@lanaturenouseleve.fr">contact@lanaturenouseleve.fr</a></p>
+      <p class="pied-reseaux"><a href="https://www.instagram.com/lanaturenouseleve" target="_blank" rel="noopener">Instagram</a><a href="https://www.linkedin.com/in/elise-leclercq68" target="_blank" rel="noopener">LinkedIn</a></p>
+    </div>
+    <nav aria-label="Sommaire">
+      <p><strong>Sommaire</strong></p>
+      <ul><li><a href="/" data-libelle="Accueil">Accueil</a></li><li><a href="/ateliers" data-libelle="Les ateliers">Les ateliers</a></li><li><a href="/qui-suis-je" data-libelle="Qui suis-je ?">Qui suis-je ?</a></li><li><a href="/photos" data-libelle="Photos" aria-current="page">Photos</a></li><li><a href="/inscription" data-libelle="Inscription">Inscription</a></li><li><a href="#haut" data-sans-transition>Retour en haut</a></li></ul>
+    </nav>
+  </div>
+  <div class="conteneur pied-bas"><p>Mentions légales : à compléter · Politique de confidentialité : à compléter</p><p>Maquette : inscriptions et paiements simulés, rien n&#39;est envoyé.</p><p>© 2026 La Nature Nous Élève</p></div>
+</footer>
+<div data-barre-fixe>
+  <a class="bouton bouton--contour" href="mailto:contact@lanaturenouseleve.fr">Écrire</a>
+  <a class="bouton" href="/inscription" data-libelle="Inscription">Inscrire mon enfant</a>
+</div>
+</body>
+</html>

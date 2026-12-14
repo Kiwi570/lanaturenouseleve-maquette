@@ -1,0 +1,490 @@
+{
+ "explication": "Maquettes favorites de l'utilisateur : le niveau et le style visés, sur l'accueil ET les pages intérieures, avec le moment de chaque accueil (ce que le visiteur y voit ou y essaie). Jamais à copier (ni leur idée, ni leur mise en page) : même harmonie, même fluidité, même soin, et un moment à soi.",
+ "activite": [
+  "formation"
+ ],
+ "metier": "ateliers nature enfants forêt",
+ "besoin": [],
+ "ton": [
+  "ludique"
+ ],
+ "univers": [],
+ "ambiance": [],
+ "concept": [],
+ "depot": "lanaturenouseleve-maquette",
+ "favorites_dans_la_bibliotheque": 22,
+ "favorites": [
+  {
+   "rang": 1,
+   "maquette": "laure-polin-maquette",
+   "client": "sculptrice (ardoise taillée, bronze, pneu recyclé), atelier à Bagnolet, vente d'œuvres",
+   "metier": "sculptrice",
+   "pourquoi": "Sculptrice : sombre et minimal, œuvres en grand, Cormorant Garamond.",
+   "proche": [
+    "même métier"
+   ],
+   "lumiere": "sombre",
+   "note_maquette": 90,
+   "en_ligne": "https://laure-polin-maquette.vercel.app",
+   "moment": {
+    "nom": "L'œuvre qui se rassemble",
+    "famille": "matiere-vivante",
+    "famille_2": null,
+    "forme": "seul",
+    "voit": "Le visiteur voit chaque sculpture se rassembler depuis un nuage de poussière d'ardoise, sur un mur dont le relief suit son pointeur.",
+    "comprend": "Il comprend que la matière est le sujet de la sculptrice, avant de lire un mot.",
+    "ensuite": "Il peut ensuite ouvrir l'œuvre affichée depuis son cartel.",
+    "mecanique": "particules WebGL (OGL) qui se rassemblent en image puis laissent la vraie photo, mur d'ardoise en lumière rasante",
+    "images": [
+     "moments/laure-polin-maquette/hero-1.jpg",
+     "moments/laure-polin-maquette/hero-2.jpg"
+    ],
+    "fiche": "sections/laure-polin-maquette/hero.json",
+    "video": "medias/laure-polin-maquette/hero-p720.mp4"
+   },
+   "vues": [
+    {
+     "page": "accueil",
+     "role": "ouverture",
+     "id": "laure-polin-maquette/hero",
+     "note_section": 5,
+     "titre": "Œuvres recomposées en poussière d'ardoise",
+     "capture": "medias/laure-polin-maquette/hero-p1440.jpg",
+     "video": "medias/laure-polin-maquette/hero-p720.mp4",
+     "fiche": "sections/laure-polin-maquette/hero.json",
+     "en_ligne": "https://laure-polin-maquette.vercel.app"
+    },
+    {
+     "page": "accueil",
+     "role": "manifeste",
+     "id": "laure-polin-maquette/manifeste",
+     "note_section": 4,
+     "titre": "Manifeste au portrait collant",
+     "capture": "medias/laure-polin-maquette/manifeste-p1440.jpg",
+     "video": "medias/laure-polin-maquette/manifeste-p720.mp4",
+     "fiche": "sections/laure-polin-maquette/manifeste.json",
+     "en_ligne": "https://laure-polin-maquette.vercel.app"
+    },
+    {
+     "page": "oeuvre",
+     "role": "ouverture",
+     "id": "laure-polin-maquette/oeuvre-fiche-entree",
+     "note_section": 3,
+     "titre": "Entrée de la fiche d'œuvre",
+     "capture": "medias/laure-polin-maquette/oeuvre-fiche-entree-p1440.jpg",
+     "video": null,
+     "fiche": "sections/laure-polin-maquette/oeuvre-fiche-entree.json",
+     "en_ligne": "https://laure-polin-maquette.vercel.app/oeuvre"
+    },
+    {
+     "page": "salle",
+     "role": "galerie",
+     "id": "laure-polin-maquette/salle-salle-zone",
+     "note_section": 4,
+     "titre": "Salle horizontale à l'échelle",
+     "capture": "medias/laure-polin-maquette/salle-salle-zone-p1440.jpg",
+     "video": "medias/laure-polin-maquette/salle-salle-zone-p720.mp4",
+     "fiche": "sections/laure-polin-maquette/salle-salle-zone.json",
+     "en_ligne": "https://laure-polin-maquette.vercel.app/salle"
+    }
+   ],
+   "cases": [
+    {
+     "page": "accueil",
+     "role": "manifeste",
+     "id": "laure-polin-maquette/manifeste",
+     "note_section": 4,
+     "titre": "Manifeste au portrait collant",
+     "capture": "medias/laure-polin-maquette/manifeste-p1440.jpg",
+     "video": "medias/laure-polin-maquette/manifeste-p720.mp4",
+     "fiche": "sections/laure-polin-maquette/manifeste.json",
+     "en_ligne": "https://laure-polin-maquette.vercel.app"
+    },
+    {
+     "moment": true,
+     "capture": "moments/laure-polin-maquette/hero-1.jpg",
+     "legende": "le moment · 1/2"
+    },
+    {
+     "moment": true,
+     "capture": "moments/laure-polin-maquette/hero-2.jpg",
+     "legende": "le moment · 2/2"
+    },
+    {
+     "page": "oeuvre",
+     "role": "ouverture",
+     "id": "laure-polin-maquette/oeuvre-fiche-entree",
+     "note_section": 3,
+     "titre": "Entrée de la fiche d'œuvre",
+     "capture": "medias/laure-polin-maquette/oeuvre-fiche-entree-p1440.jpg",
+     "video": null,
+     "fiche": "sections/laure-polin-maquette/oeuvre-fiche-entree.json",
+     "en_ligne": "https://laure-polin-maquette.vercel.app/oeuvre"
+    },
+    {
+     "page": "salle",
+     "role": "galerie",
+     "id": "laure-polin-maquette/salle-salle-zone",
+     "note_section": 4,
+     "titre": "Salle horizontale à l'échelle",
+     "capture": "medias/laure-polin-maquette/salle-salle-zone-p1440.jpg",
+     "video": "medias/laure-polin-maquette/salle-salle-zone-p720.mp4",
+     "fiche": "sections/laure-polin-maquette/salle-salle-zone.json",
+     "en_ligne": "https://laure-polin-maquette.vercel.app/salle"
+    }
+   ]
+  },
+  {
+   "rang": 2,
+   "maquette": "ice-attitude-maquette",
+   "client": "association de team building survie douce, stages de survie, anniversaires et EVG en forêt, à Marly-le-Roi et partout en France",
+   "metier": "stages de survie en forêt",
+   "pourquoi": "Survie en forêt : nuit de forêt et braise orange, feu WebGL qu'on attise, journée où le soleil tourne, équipe autour du feu.",
+   "proche": [
+    "même métier"
+   ],
+   "lumiere": "sombre",
+   "note_maquette": 87,
+   "en_ligne": "https://ice-attitude-maquette.vercel.app",
+   "moment": {
+    "nom": "Le feu à attiser",
+    "famille": "matiere-vivante",
+    "famille_2": null,
+    "forme": "main",
+    "voit": "Le visiteur maintient le clic pour attiser un feu de camp dans la forêt de nuit ; des braises suivent son pointeur.",
+    "comprend": "Il comprend que le stage commence par là : faire du feu, revenir à l'essentiel.",
+    "ensuite": "Il peut ensuite descendre vers les formules ; le titre se consume en quittant l'écran.",
+    "mecanique": "feu WebGL dans la photo, braises au pointeur, titre qui se consume au défilement",
+    "images": [
+     "moments/ice-attitude-maquette/ouverture-1.jpg",
+     "moments/ice-attitude-maquette/ouverture-2.jpg"
+    ],
+    "fiche": "sections/ice-attitude-maquette/ouverture.json",
+    "video": "medias/ice-attitude-maquette/ouverture-p720.mp4"
+   },
+   "vues": [
+    {
+     "page": "accueil",
+     "role": "ouverture",
+     "id": "ice-attitude-maquette/ouverture",
+     "note_section": 5,
+     "titre": "ICE Attitude, ICE Attitude",
+     "capture": "medias/ice-attitude-maquette/ouverture-p1440.jpg",
+     "video": "medias/ice-attitude-maquette/ouverture-p720.mp4",
+     "fiche": "sections/ice-attitude-maquette/ouverture.json",
+     "en_ligne": "https://ice-attitude-maquette.vercel.app"
+    },
+    {
+     "page": "accueil",
+     "role": "étapes",
+     "id": "ice-attitude-maquette/journee",
+     "note_section": 5,
+     "titre": "Une journée en forêt",
+     "capture": "medias/ice-attitude-maquette/journee-p1440.jpg",
+     "video": "medias/ice-attitude-maquette/journee-p720.mp4",
+     "fiche": "sections/ice-attitude-maquette/journee.json",
+     "en_ligne": "https://ice-attitude-maquette.vercel.app"
+    },
+    {
+     "page": "stage-survie",
+     "role": "ouverture",
+     "id": "ice-attitude-maquette/stage-survie-ouverture",
+     "note_section": 4,
+     "titre": "Les bases de la survie",
+     "capture": "medias/ice-attitude-maquette/stage-survie-ouverture-p1440.jpg",
+     "video": "medias/ice-attitude-maquette/stage-survie-ouverture-p720.mp4",
+     "fiche": "sections/ice-attitude-maquette/stage-survie-ouverture.json",
+     "en_ligne": "https://ice-attitude-maquette.vercel.app/stage-survie"
+    },
+    {
+     "page": "team-building",
+     "role": "manifeste",
+     "id": "ice-attitude-maquette/team-building-objectifs",
+     "note_section": 4,
+     "titre": "Ce que vos équipes y gagnent",
+     "capture": "medias/ice-attitude-maquette/team-building-objectifs-p1440.jpg",
+     "video": "medias/ice-attitude-maquette/team-building-objectifs-p720.mp4",
+     "fiche": "sections/ice-attitude-maquette/team-building-objectifs.json",
+     "en_ligne": "https://ice-attitude-maquette.vercel.app/team-building"
+    }
+   ],
+   "cases": [
+    {
+     "page": "accueil",
+     "role": "étapes",
+     "id": "ice-attitude-maquette/journee",
+     "note_section": 5,
+     "titre": "Une journée en forêt",
+     "capture": "medias/ice-attitude-maquette/journee-p1440.jpg",
+     "video": "medias/ice-attitude-maquette/journee-p720.mp4",
+     "fiche": "sections/ice-attitude-maquette/journee.json",
+     "en_ligne": "https://ice-attitude-maquette.vercel.app"
+    },
+    {
+     "moment": true,
+     "capture": "moments/ice-attitude-maquette/ouverture-1.jpg",
+     "legende": "le moment · 1/2"
+    },
+    {
+     "moment": true,
+     "capture": "moments/ice-attitude-maquette/ouverture-2.jpg",
+     "legende": "le moment · 2/2"
+    },
+    {
+     "page": "stage-survie",
+     "role": "ouverture",
+     "id": "ice-attitude-maquette/stage-survie-ouverture",
+     "note_section": 4,
+     "titre": "Les bases de la survie",
+     "capture": "medias/ice-attitude-maquette/stage-survie-ouverture-p1440.jpg",
+     "video": "medias/ice-attitude-maquette/stage-survie-ouverture-p720.mp4",
+     "fiche": "sections/ice-attitude-maquette/stage-survie-ouverture.json",
+     "en_ligne": "https://ice-attitude-maquette.vercel.app/stage-survie"
+    },
+    {
+     "page": "team-building",
+     "role": "manifeste",
+     "id": "ice-attitude-maquette/team-building-objectifs",
+     "note_section": 4,
+     "titre": "Ce que vos équipes y gagnent",
+     "capture": "medias/ice-attitude-maquette/team-building-objectifs-p1440.jpg",
+     "video": "medias/ice-attitude-maquette/team-building-objectifs-p720.mp4",
+     "fiche": "sections/ice-attitude-maquette/team-building-objectifs.json",
+     "en_ligne": "https://ice-attitude-maquette.vercel.app/team-building"
+    }
+   ]
+  },
+  {
+   "rang": 3,
+   "maquette": "coolcanyoning-maquette",
+   "client": "guide de canyoning, via ferrata et escalade diplômé d'État (Yann) dans le Verdon, l'arrière-pays de Nice et le Haut-Var",
+   "metier": "guide de canyoning",
+   "pourquoi": "Canyoning : illustration plate, titres géants en capitales, altimètre discret dans la marge, outils pour choisir son canyon.",
+   "proche": [],
+   "lumiere": "mixte",
+   "note_maquette": 92,
+   "en_ligne": "https://coolcanyoning-maquette.vercel.app",
+   "moment": {
+    "nom": "La descente en cinq obstacles",
+    "famille": "trajet",
+    "famille_2": null,
+    "forme": "defilement",
+    "voit": "Le visiteur fait descendre le personnage le long de la coupe du canyon, une étape par écran.",
+    "comprend": "Il comprend les cinq obstacles d'une descente et leur hauteur réelle (saut de 6 m, toboggan, rappel de 45 m, vasque).",
+    "ensuite": "Il peut ensuite choisir son canyon.",
+    "mecanique": "coupe SVG dans une section collante, position du personnage calculée sur le tracé de l'eau (une quarantaine de lignes, sans bibliothèque), altimètre dans la marge",
+    "images": [
+     "moments/coolcanyoning-maquette/coupe-1.jpg",
+     "moments/coolcanyoning-maquette/coupe-2.jpg"
+    ],
+    "fiche": "sections/coolcanyoning-maquette/coupe.json",
+    "video": "medias/coolcanyoning-maquette/coupe-p720.mp4"
+   },
+   "vues": [
+    {
+     "page": "accueil",
+     "role": "ouverture",
+     "id": "coolcanyoning-maquette/heros",
+     "note_section": 4,
+     "titre": "Sauter.Glisser.Descendre.",
+     "capture": "medias/coolcanyoning-maquette/heros-p1440.jpg",
+     "video": "medias/coolcanyoning-maquette/heros-p720.mp4",
+     "fiche": "sections/coolcanyoning-maquette/heros.json",
+     "en_ligne": "https://coolcanyoning-maquette.vercel.app"
+    },
+    {
+     "page": "accueil",
+     "role": "manifeste",
+     "id": "coolcanyoning-maquette/le-principe",
+     "note_section": 4,
+     "titre": "La descente · −12 m",
+     "capture": "medias/coolcanyoning-maquette/le-principe-p1440.jpg",
+     "video": null,
+     "fiche": "sections/coolcanyoning-maquette/le-principe.json",
+     "en_ligne": "https://coolcanyoning-maquette.vercel.app"
+    },
+    {
+     "page": "blog-canyon-cramassouri-tempete-alex",
+     "role": "ouverture",
+     "id": "coolcanyoning-maquette/blog-canyon-cramassouri-tempete-alex-ph",
+     "note_section": 3,
+     "titre": "Ouverture d'article",
+     "capture": "medias/coolcanyoning-maquette/blog-canyon-cramassouri-tempete-alex-ph-p1440.jpg",
+     "video": null,
+     "fiche": "sections/coolcanyoning-maquette/blog-canyon-cramassouri-tempete-alex-ph.json",
+     "en_ligne": "https://coolcanyoning-maquette.vercel.app/blog-canyon-cramassouri-tempete-alex"
+    },
+    {
+     "page": "blog",
+     "role": "articles",
+     "id": "coolcanyoning-maquette/blog-les-articles",
+     "note_section": 4,
+     "titre": "Les articles",
+     "capture": "medias/coolcanyoning-maquette/blog-les-articles-p1440.jpg",
+     "video": null,
+     "fiche": "sections/coolcanyoning-maquette/blog-les-articles.json",
+     "en_ligne": "https://coolcanyoning-maquette.vercel.app/blog"
+    }
+   ],
+   "cases": [
+    {
+     "page": "accueil",
+     "role": "ouverture",
+     "id": "coolcanyoning-maquette/heros",
+     "note_section": 4,
+     "titre": "Sauter.Glisser.Descendre.",
+     "capture": "medias/coolcanyoning-maquette/heros-p1440.jpg",
+     "video": "medias/coolcanyoning-maquette/heros-p720.mp4",
+     "fiche": "sections/coolcanyoning-maquette/heros.json",
+     "en_ligne": "https://coolcanyoning-maquette.vercel.app"
+    },
+    {
+     "moment": true,
+     "capture": "moments/coolcanyoning-maquette/coupe-1.jpg",
+     "legende": "le moment · 1/2"
+    },
+    {
+     "moment": true,
+     "capture": "moments/coolcanyoning-maquette/coupe-2.jpg",
+     "legende": "le moment · 2/2"
+    },
+    {
+     "page": "blog-canyon-cramassouri-tempete-alex",
+     "role": "ouverture",
+     "id": "coolcanyoning-maquette/blog-canyon-cramassouri-tempete-alex-ph",
+     "note_section": 3,
+     "titre": "Ouverture d'article",
+     "capture": "medias/coolcanyoning-maquette/blog-canyon-cramassouri-tempete-alex-ph-p1440.jpg",
+     "video": null,
+     "fiche": "sections/coolcanyoning-maquette/blog-canyon-cramassouri-tempete-alex-ph.json",
+     "en_ligne": "https://coolcanyoning-maquette.vercel.app/blog-canyon-cramassouri-tempete-alex"
+    },
+    {
+     "page": "blog",
+     "role": "articles",
+     "id": "coolcanyoning-maquette/blog-les-articles",
+     "note_section": 4,
+     "titre": "Les articles",
+     "capture": "medias/coolcanyoning-maquette/blog-les-articles-p1440.jpg",
+     "video": null,
+     "fiche": "sections/coolcanyoning-maquette/blog-les-articles.json",
+     "en_ligne": "https://coolcanyoning-maquette.vercel.app/blog"
+    }
+   ]
+  },
+  {
+   "rang": 4,
+   "maquette": "fit-tri-maquette",
+   "client": "coach de triathlon diplômé (Michael Lecuivre, « Coach Mika ») : plans d'entraînement à distance, coaching 1-to-1, stages dans les Pyrénées, club FIT-TRI-TEAM, outils gratuits et blog",
+   "metier": "coach de triathlon",
+   "pourquoi": "Coach de triathlon : gris clair, bleu nuit et vert citron, capitales condensées, un seul système sur les douze pages, outils utiles.",
+   "proche": [
+    "même activité"
+   ],
+   "lumiere": "mixte",
+   "note_maquette": 82,
+   "en_ligne": "https://fit-tri-maquette.vercel.app",
+   "moment": {
+    "nom": "Le curseur du volume",
+    "famille": "outil-utile",
+    "famille_2": null,
+    "forme": "main",
+    "voit": "Le visiteur règle le nombre d'heures d'entraînement qu'il vise par semaine.",
+    "comprend": "Il comprend laquelle des trois formules lui convient (Team, Squad, 1-to-1), avec son prix.",
+    "ensuite": "Il peut ensuite choisir cette formule.",
+    "mecanique": "curseur qui allume la carte de prix conseillée, sans scène",
+    "images": [
+     "moments/fit-tri-maquette/band-nuit-1.jpg"
+    ],
+    "fiche": "sections/fit-tri-maquette/band-nuit.json",
+    "video": null
+   },
+   "vues": [
+    {
+     "page": "accueil",
+     "role": "ouverture",
+     "id": "fit-tri-maquette/hero",
+     "note_section": 4,
+     "titre": "Des plans fondés sur la science, un coach qui vous connaît",
+     "capture": "medias/fit-tri-maquette/hero-p1440.jpg",
+     "video": "medias/fit-tri-maquette/hero-p720.mp4",
+     "fiche": "sections/fit-tri-maquette/hero.json",
+     "en_ligne": "https://fit-tri-maquette.vercel.app"
+    },
+    {
+     "page": "accueil",
+     "role": "tarifs",
+     "id": "fit-tri-maquette/band-nuit",
+     "note_section": 4,
+     "titre": "Les formulesTrois niveaux d’accompagnement, un même sérieux",
+     "capture": "medias/fit-tri-maquette/band-nuit-p1440.jpg",
+     "video": null,
+     "fiche": "sections/fit-tri-maquette/band-nuit.json",
+     "en_ligne": "https://fit-tri-maquette.vercel.app"
+    },
+    {
+     "page": "club",
+     "role": "ouverture",
+     "id": "fit-tri-maquette/club-page-intro",
+     "note_section": 4,
+     "titre": "Faites partie d’une équipe",
+     "capture": "medias/fit-tri-maquette/club-page-intro-p1440.jpg",
+     "video": "medias/fit-tri-maquette/club-page-intro-p720.mp4",
+     "fiche": "sections/fit-tri-maquette/club-page-intro.json",
+     "en_ligne": "https://fit-tri-maquette.vercel.app/club"
+    },
+    {
+     "page": "coaching",
+     "role": "tarifs",
+     "id": "fit-tri-maquette/coaching-section-2",
+     "note_section": 4,
+     "titre": "Les trois formulesChoisissez votre rythme",
+     "capture": "medias/fit-tri-maquette/coaching-section-2-p1440.jpg",
+     "video": null,
+     "fiche": "sections/fit-tri-maquette/coaching-section-2.json",
+     "en_ligne": "https://fit-tri-maquette.vercel.app/coaching"
+    }
+   ],
+   "cases": [
+    {
+     "page": "accueil",
+     "role": "ouverture",
+     "id": "fit-tri-maquette/hero",
+     "note_section": 4,
+     "titre": "Des plans fondés sur la science, un coach qui vous connaît",
+     "capture": "medias/fit-tri-maquette/hero-p1440.jpg",
+     "video": "medias/fit-tri-maquette/hero-p720.mp4",
+     "fiche": "sections/fit-tri-maquette/hero.json",
+     "en_ligne": "https://fit-tri-maquette.vercel.app"
+    },
+    {
+     "moment": true,
+     "capture": "moments/fit-tri-maquette/band-nuit-1.jpg",
+     "legende": "le moment · 1/1"
+    },
+    {
+     "page": "club",
+     "role": "ouverture",
+     "id": "fit-tri-maquette/club-page-intro",
+     "note_section": 4,
+     "titre": "Faites partie d’une équipe",
+     "capture": "medias/fit-tri-maquette/club-page-intro-p1440.jpg",
+     "video": "medias/fit-tri-maquette/club-page-intro-p720.mp4",
+     "fiche": "sections/fit-tri-maquette/club-page-intro.json",
+     "en_ligne": "https://fit-tri-maquette.vercel.app/club"
+    },
+    {
+     "page": "coaching",
+     "role": "tarifs",
+     "id": "fit-tri-maquette/coaching-section-2",
+     "note_section": 4,
+     "titre": "Les trois formulesChoisissez votre rythme",
+     "capture": "medias/fit-tri-maquette/coaching-section-2-p1440.jpg",
+     "video": null,
+     "fiche": "sections/fit-tri-maquette/coaching-section-2.json",
+     "en_ligne": "https://fit-tri-maquette.vercel.app/coaching"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,297 @@
+<!doctype html>
+<html lang="fr" data-v="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Les ateliers nature : formules et tarifs · La Nature Nous Élève</title>
+<meta name="description" content="Après-midi nature 25 €, journée nature 50 €, atelier après l&#39;école, cours particuliers, école dehors et classe en forêt. Ce que comprend le prix, la météo, les questions pratiques.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://lanaturenouseleve-maquette.vercel.app/ateliers">
+<style>:root{--fond:#FBFBF8;--texte:#1B2620;--voile-fond:#1E3A2F;--ouverture-fond:#1E3A2F;--menu-fond:#1E3A2F}:root { --entete-h: 72px; --barres-h: 0px; } html { background: var(--fond); color: var(--texte); scrollbar-gutter: stable; } body { margin: 0; background: var(--fond); } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime] { opacity: 0; } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime].vu { opacity: 1; } [data-voile] { position: fixed; inset: 0; z-index: 900; background: var(--voile-fond); transform: translateY(100%); visibility: hidden; pointer-events: none; } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) [data-voile] { transform: none; visibility: visible; } html.secours [data-voile] { visibility: hidden !important; } .ouverture-panneau { position: fixed; inset: 0; z-index: 850; display: none; place-content: center; justify-items: center; background: var(--ouverture-fond, var(--voile-fond)); color: var(--fond); text-align: center; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) .ouverture-panneau { display: grid; } html.defilement-bloque, html.defilement-bloque body, html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie), html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) body, html[data-arrivee="voile"]:not(.voile-leve):not(.secours), html[data-arrivee="voile"]:not(.voile-leve):not(.secours) body { overflow: hidden; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) { background-color: var(--ouverture-fond, var(--voile-fond)); } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) { background-color: var(--voile-fond); }</style>
+<script>(function () {
+var d = document.documentElement, ss = null, ls = null;
+try { ss = window.sessionStorage; ls = window.localStorage; } catch (e) {}
+d.classList.add('js');
+var nav = performance.getEntriesByType ? performance.getEntriesByType('navigation')[0] : null;
+var type = nav ? nav.type : 'navigate';
+var depart = null;
+try { depart = JSON.parse(ss.getItem('socle:depart') || 'null'); ss.removeItem('socle:depart'); } catch (e) {}
+if (depart && !(Date.now() - depart.t < 15000)) depart = null;
+var mode = type === 'back_forward' ? 'retour' : type === 'reload' ? 'intro' : depart ? 'voile' : 'intro';
+d.setAttribute('data-arrivee', mode);
+if (mode === 'voile' && depart.couleur) d.style.setProperty('--voile-fond', depart.couleur);
+if (type === 'reload' && 'scrollRestoration' in history) {
+history.scrollRestoration = 'manual';
+}
+try {
+var choisie = ls && ls.getItem('socle:langue');
+var langue = (d.lang || '').slice(0, 2);
+if (choisie && choisie !== langue && type === 'navigate' && !depart) {
+var alt = document.querySelector('link[rel="alternate"][hreflang="' + choisie + '"]');
+if (alt) location.replace(new URL(alt.href).pathname + location.search + location.hash);
+}
+} catch (e) {}
+setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('secours'); }, 2000);
+})();</script>
+<link rel="preload" href="/assets/polices/young-serif.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/polices/figtree.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/socle.css?v=1">
+<link rel="stylesheet" href="/assets/css/site.css?v=1">
+<style>@font-face{font-family:'Young Serif';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Figtree';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Young Serif secours';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Figtree secours';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}</style>
+<link rel="modulepreload" href="/assets/js/site.js?v=1">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<script src="/assets/vendor/gsap.min.js" defer></script>
+<script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
+<script src="/assets/vendor/SplitText.min.js" defer></script>
+<script type="module" src="/assets/js/site.js?v=1"></script>
+<meta name="theme-color" content="#FBFBF8">
+<link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="La Nature Nous Élève">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Les ateliers nature : formules et tarifs · La Nature Nous Élève">
+<meta property="og:description" content="Après-midi nature 25 €, journée nature 50 €, atelier après l&#39;école, cours particuliers, école dehors et classe en forêt. Ce que comprend le prix, la météo, les questions pratiques.">
+<meta property="og:url" content="https://lanaturenouseleve-maquette.vercel.app/ateliers">
+<meta property="og:image" content="https://lanaturenouseleve-maquette.vercel.app/assets/partage/ateliers-fr.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Élise et des enfants explorent l&#39;herbe haute">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"LocalBusiness","name":"La Nature Nous Élève","url":"https://lanaturenouseleve-maquette.vercel.app/","email":"contact@lanaturenouseleve.fr","founder":{"@type":"Person","name":"Élise Leclercq"},"address":{"@type":"PostalAddress","addressLocality":"Metzeral","postalCode":"68380","addressCountry":"FR"},"description":"Ateliers nature en forêt pour les enfants de 6 à 11 ans à Metzeral, avec Élise Leclercq, professeure des écoles.","sameAs":["https://www.instagram.com/lanaturenouseleve","https://www.linkedin.com/in/elise-leclercq68"]}</script>
+</head>
+<body id="haut">
+<div data-voile data-forme="rideau" aria-hidden="true"><div class="voile-contenu"><img src="/assets/images/logo-clair.svg" alt="" width="56" height="56"><span data-voile-libelle>Les ateliers</span></div></div>
+<div class="ouverture-panneau" data-ouverture aria-hidden="true">
+  <img class="ouverture-logo" src="/assets/images/logo-clair.svg" alt="" width="64" height="64" data-ouverture-objet>
+  <p class="ouverture-nom">La Nature Nous Élève</p>
+  <span class="ouverture-trait"></span>
+  <p class="ouverture-ligne">Jouer et apprendre, naturellement</p>
+</div>
+<a class="evitement" href="#contenu">Aller au contenu</a>
+<header data-entete>
+  <div class="entete-rangee">
+    <a class="entete-logo" href="/" aria-label="La Nature Nous Élève" data-libelle="Accueil">
+      <img src="/assets/images/logo.svg" alt="" width="36" height="36"><span>La Nature Nous Élève</span>
+    </a>
+    <nav data-nav aria-label="Navigation principale">
+      <ul><li><a href="/ateliers" data-libelle="Les ateliers" aria-current="page">Les ateliers</a></li><li><a href="/qui-suis-je" data-libelle="Qui suis-je ?">Qui suis-je ?</a></li><li><a href="/photos" data-libelle="Photos">Photos</a></li><li><a href="/inscription" data-libelle="Inscription">Inscription</a></li></ul>
+    </nav>
+    <div class="entete-actions">
+      <a class="bouton" href="/inscription" data-libelle="Inscription">Inscrire mon enfant</a>
+      <button type="button" data-menu-bouton aria-controls="menu" aria-expanded="false" data-libelle-ouvrir="Menu" data-libelle-fermer="Fermer"><span data-libelle-bouton>Menu</span></button>
+      <a class="menu-sansjs" href="#menu" data-menu-lien>Menu</a>
+    </div>
+  </div>
+</header>
+<script>/* Avant le premier affichage : rangées de la navigation (même règle que ajusterNav dans assets/js/socle/entete.js)
+   et hauteur réelle de l'en-tête, pour que rien ne saute quand le JavaScript du site prend la main. */
+(function () {
+  var h = document.documentElement, u = document.querySelector('[data-nav] ul'), e = document.querySelector('[data-entete]');
+  if (u) {
+    var deborde = function () { return u.scrollWidth > u.clientWidth + 1; }, c = deborde();
+    if (c && window.matchMedia('(min-width: 900px)').matches) {
+      h.classList.add('nav-deux-rangees'); c = deborde();
+      if (c) { h.classList.add('nav-deux-lignes'); var a = u.querySelector('a'); c = !a || u.getBoundingClientRect().height > a.getBoundingClientRect().height * 2.5; }
+      if (c) h.classList.remove('nav-deux-rangees', 'nav-deux-lignes');
+    }
+    if (c) h.classList.add('nav-compacte');
+  }
+  if (e) h.style.setProperty('--entete-h', Math.round(e.getBoundingClientRect().height) + 'px');
+})();</script>
+<span id="menu-ferme" aria-hidden="true"></span>
+<div id="menu" data-menu role="dialog" aria-modal="true" aria-label="Menu">
+  <p class="menu-sansjs-fermer"><a href="#menu-ferme">Fermer</a></p>
+  <ul><li style="--i:0"><a href="/" class="menu-lien" data-libelle="Accueil">Accueil</a></li><li style="--i:1"><a href="/ateliers" class="menu-lien" data-libelle="Les ateliers" aria-current="page">Les ateliers</a></li><li style="--i:2"><a href="/qui-suis-je" class="menu-lien" data-libelle="Qui suis-je ?">Qui suis-je ?</a></li><li style="--i:3"><a href="/photos" class="menu-lien" data-libelle="Photos">Photos</a></li><li style="--i:4"><a href="/inscription" class="menu-lien" data-libelle="Inscription">Inscription</a></li></ul>
+  <p class="menu-contact"><a class="bouton" href="/inscription" data-libelle="Inscription">Inscrire mon enfant</a><a class="menu-mail" href="mailto:contact@lanaturenouseleve.fr">contact@lanaturenouseleve.fr</a></p>
+</div>
+<main id="contenu" tabindex="-1">
+<section class="at-tete" id="debut" data-page-ouverture>
+  <div class="at-tete-texte">
+    <h1 class="at-titre"><span class="mot-ouverture at-mot">Les ateliers</span> <span class="mot-ouverture at-mot at-titre-2">nature</span></h1>
+    <p class="at-intro masque-ecran-bas">Explorer, bricoler, jouer en plein air : des après-midi et des journées en forêt, toute l&#39;année, par tous les temps.</p>
+    <p class="at-actions"><a href="/inscription?formule=apres-midi" class="bouton" data-libelle="Inscription" data-action-principale>Inscrire mon enfant</a><span class="at-info" data-info-cle>6 – 11 ans · groupes de 2 à 10 · dès 25 €</span></p>
+  </div>
+  <div class="at-tete-photo">
+    <figure class="media at-media" data-prioritaire data-iris-centre style="--cadrage:52% 50%;--cadrage-mobile:50% 43%">
+  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/ateliers-ouverture-mobile-640.webp 640w, /assets/images/ateliers-ouverture-mobile-1080.webp 1080w" sizes="(max-width: 760px) 100vw, 55vw">
+    <img src="/assets/images/ateliers-ouverture-1280.webp" srcset="/assets/images/ateliers-ouverture-640.webp 640w, /assets/images/ateliers-ouverture-1280.webp 1280w, /assets/images/ateliers-ouverture-1920.webp 1920w" sizes="(max-width: 760px) 100vw, 55vw" alt="Élise et des enfants explorent l&#39;herbe haute" width="1280" height="720" fetchpriority="high" loading="eager" decoding="sync">
+  </picture>
+</figure>
+    <svg class="boussole" viewBox="0 0 120 120" aria-hidden="true"><circle cx="60" cy="60" r="56" fill="#FBFBF8" stroke="#1E3A2F" stroke-width="4"/><g stroke="#1E3A2F" stroke-width="3" stroke-linecap="round"><line x1="60" y1="10" x2="60" y2="20"/><line x1="60" y1="100" x2="60" y2="110"/><line x1="10" y1="60" x2="20" y2="60"/><line x1="100" y1="60" x2="110" y2="60"/></g><g><g class="boussole-aiguille" data-effet="boussole"><path d="M60 22 L70 60 L60 66 L50 60 Z" fill="#B5431A"/><path d="M60 98 L70 60 L60 54 L50 60 Z" fill="#1E3A2F"/></g></g><circle cx="60" cy="60" r="5" fill="#FBFBF8" stroke="#1E3A2F" stroke-width="2"/></svg>
+  </div>
+</section>
+<section class="at-formules" id="formules">
+  <div class="conteneur">
+    <h2 data-anime="lignes">Les formules</h2>
+    <p class="at-chapo" data-anime="mots">Pour les enfants de 6 à 11 ans, par groupes de 2 à 10. On peut s&#39;inscrire à un seul atelier ou à plusieurs.</p>
+    <ul class="at-lignes" data-anime="cascade">
+      <li class="at-ligne">
+        <div class="at-ligne-nom"><h3>Après-midi nature</h3><p class="at-duree">4 h · 14 h – 18 h</p></div>
+        <p class="at-texte">Explorer, bricoler, jouer en plein air.</p>
+        <p class="at-prix" data-prix>25&nbsp;€</p>
+        <a href="/inscription?formule=apres-midi" class="bouton bouton--contour" data-libelle="Inscription">Choisir</a>
+      </li><li class="at-ligne">
+        <div class="at-ligne-nom"><h3>Journée nature</h3><p class="at-duree">8 h · 10 h – 18 h</p></div>
+        <p class="at-texte">Le même esprit, sur une journée entière.</p>
+        <p class="at-prix" data-prix>50&nbsp;€</p>
+        <a href="/inscription?formule=journee" class="bouton bouton--contour" data-libelle="Inscription">Choisir</a>
+      </li><li class="at-ligne">
+        <div class="at-ligne-nom"><h3>Rencontrons-nous</h3><p class="at-duree">30 min</p></div>
+        <p class="at-texte">Pour faire connaissance et cerner vos besoins.</p>
+        <p class="at-prix at-prix--mot" data-prix>gratuit</p>
+        <a href="/inscription?formule=rencontre" class="bouton bouton--contour" data-libelle="Inscription">Choisir</a>
+      </li><li class="at-ligne">
+        <div class="at-ligne-nom"><h3>Atelier après l&#39;école</h3><p class="at-duree">Marche, jeux, goûter, lecture et travail</p></div>
+        <p class="at-texte">Un temps dehors après la classe : marche, jeux, goûter, puis lecture et travail. Tarif sur demande.</p>
+        <p class="at-prix at-prix--mot" data-prix>sur demande</p>
+        <a href="/inscription?formule=apres-ecole" class="bouton bouton--contour" data-libelle="Inscription">Choisir</a>
+      </li>
+    </ul>
+    <p class="at-reduc">10 % de réduction à partir de 3 enfants inscrits.</p>
+  </div>
+</section>
+<section class="at-comprend fond-sapin" id="prix">
+  <div class="conteneur at-comprend-grille">
+    <figure class="media at-comprend-media" data-grok data-anime="rideau" style="--cadrage:50% 50%;aspect-ratio:3 / 2">
+  <picture>
+    <img src="/assets/images/grok/outils-explorateur-1168.webp" srcset="/assets/images/grok/outils-explorateur-480.webp 480w, /assets/images/grok/outils-explorateur-640.webp 640w, /assets/images/grok/outils-explorateur-1168.webp 1168w" sizes="(max-width: 760px) 100vw, 50vw" alt="Loupe, boussole, ficelle et petite scie posées sur du bois" width="1168" height="779" loading="lazy" decoding="async">
+  </picture><figcaption class="mention-ia">Illustration générée</figcaption>
+</figure>
+    <div>
+      <h2 data-anime="lignes">Le prix comprend</h2>
+      <ul class="at-coches" data-effet="coches-liste">
+        <li style="--i:1"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 13 L10 19 L20 5" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" pathLength="1"/></svg><span>La préparation pédagogique</span></li><li style="--i:2"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 13 L10 19 L20 5" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" pathLength="1"/></svg><span>Le matériel</span></li><li style="--i:3"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 13 L10 19 L20 5" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" pathLength="1"/></svg><span>L&#39;assurance</span></li><li style="--i:4"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 13 L10 19 L20 5" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" pathLength="1"/></svg><span>L&#39;organisation</span></li><li style="--i:5"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 13 L10 19 L20 5" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" pathLength="1"/></svg><span>Un goûter bio</span></li><li style="--i:6"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 13 L10 19 L20 5" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" pathLength="1"/></svg><span>La TVA à 20 %</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+<section class="at-derniers conteneur" id="programme">
+  <div class="at-derniers-tete">
+    <h2 data-anime="lignes">Les derniers ateliers</h2>
+    <p data-anime="mots">Le programme des vacances de la Toussaint 2026, pour donner une idée. Le prochain programme sera annoncé ici.</p>
+    <details class="at-affiche">
+      <summary class="bouton bouton--contour">Voir l&#39;affiche</summary>
+      <figure class="media at-affiche-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/programme-toussaint-1280.webp" srcset="/assets/images/programme-toussaint-480.webp 480w, /assets/images/programme-toussaint-640.webp 640w, /assets/images/programme-toussaint-1280.webp 1280w" sizes="(max-width: 760px) 90vw, 30vw" alt="Affiche du programme des ateliers du 27 au 30 octobre 2026" width="1280" height="1810" loading="lazy" decoding="async">
+  </picture>
+</figure>
+    </details>
+  </div>
+  <ol class="at-tickets" data-anime="cascade">
+    <li class="ticket">
+      <p class="ticket-date">Mardi 27 octobre<span>10 h – 18 h</span></p>
+      <h3>Journée cabanes</h3>
+      <p>Couteau, ficelle, scie…</p>
+      <span class="tampon" data-effet="tampon">Terminé</span>
+    </li><li class="ticket">
+      <p class="ticket-date">Mercredi 28 octobre<span>14 h – 18 h</span></p>
+      <h3>Création artistique</h3>
+      <p>Land art et bricolage d&#39;automne.</p>
+      <span class="tampon" data-effet="tampon">Terminé</span>
+    </li><li class="ticket">
+      <p class="ticket-date">Jeudi 29 octobre<span>10 h – 18 h</span></p>
+      <h3>La nature en automne</h3>
+      <p>Chasse aux trésors et autres surprises…</p>
+      <span class="tampon" data-effet="tampon">Terminé</span>
+    </li><li class="ticket">
+      <p class="ticket-date">Vendredi 30 octobre<span>14 h – 18 h</span></p>
+      <h3>Bergers australiens</h3>
+      <p>Avec Ozanna, Praline, Tana et la petite Baya (3 mois).</p>
+      <span class="tampon" data-effet="tampon">Terminé</span>
+    </li>
+  </ol>
+</section>
+<section class="at-ecoles" id="ecoles">
+  <div class="conteneur at-ecoles-grille">
+    <div class="at-ecoles-texte">
+      <h2 data-anime="lignes">Pour les écoles</h2>
+      <p data-anime="mots">Une demi-journée ou une journée dehors avec la classe, préparée avec l&#39;enseignant.</p>
+      <dl class="at-ecoles-offres" data-anime="cascade">
+        <div><dt>École dehors <span>3 h</span></dt><dd data-prix>150&nbsp;€</dd></div>
+        <div><dt>Classe en forêt <span>6 h</span></dt><dd data-prix>290&nbsp;€</dd></div>
+      </dl>
+      <p><a href="/inscription?formule=ecole-dehors" class="bouton" data-libelle="Inscription">Demander</a></p>
+    </div>
+    <figure class="media at-ecoles-media" data-fx="zoom" style="--cadrage:36% 21%;aspect-ratio:4 / 5">
+  <picture>
+    <img src="/assets/images/ecole-dehors-1168.webp" srcset="/assets/images/ecole-dehors-480.webp 480w, /assets/images/ecole-dehors-640.webp 640w, /assets/images/ecole-dehors-1168.webp 1168w" sizes="(max-width: 760px) 100vw, 40vw" alt="Des enfants jouent dans un pré sous de grands arbres" width="1168" height="1460" loading="lazy" decoding="async">
+  </picture>
+</figure>
+  </div>
+</section>
+<section class="at-maison conteneur" id="maison">
+  <h2 data-anime="lignes">Après l&#39;école et à la maison</h2>
+  <div class="at-maison-grille" data-anime="cascade">
+    <article class="at-carte">
+      <figure class="media " style="--cadrage:51% 50%;aspect-ratio:3 / 2">
+  <picture>
+    <img src="/assets/images/apres-ecole-1168.webp" srcset="/assets/images/apres-ecole-480.webp 480w, /assets/images/apres-ecole-640.webp 640w, /assets/images/apres-ecole-1168.webp 1168w" sizes="(max-width: 760px) 100vw, 45vw" alt="Des enfants jouent aux cartes sur une table en bois" width="1168" height="778" loading="lazy" decoding="async">
+  </picture>
+</figure>
+      <h3>Atelier après l&#39;école</h3>
+      <p>Un temps dehors après la classe : marche, jeux, goûter, puis lecture et travail. Tarif sur demande.</p>
+      <a href="/inscription?formule=apres-ecole" class="lien-fleche" data-libelle="Inscription">Demander</a>
+    </article>
+    <article class="at-carte">
+      <figure class="media " style="--cadrage:40% 52%;aspect-ratio:3 / 2">
+  <picture>
+    <img src="/assets/images/cours-particuliers-1168.webp" srcset="/assets/images/cours-particuliers-480.webp 480w, /assets/images/cours-particuliers-640.webp 640w, /assets/images/cours-particuliers-1168.webp 1168w" sizes="(max-width: 760px) 100vw, 45vw" alt="Un enfant tient une feuille au-dessus des fougères" width="1168" height="779" loading="lazy" decoding="async">
+  </picture>
+</figure>
+      <h3>Cours particuliers à domicile</h3>
+      <p>Des cours particuliers chez vous, d&#39;une heure à une heure trente, à partir de 25 €. C&#39;est un service à la personne : l&#39;avance immédiate du crédit d&#39;impôt de 50 % s&#39;applique.</p>
+      <a href="/inscription?formule=cours" class="lien-fleche" data-libelle="Inscription">Demander</a>
+    </article>
+  </div>
+  <p class="at-coop">Élise travaille au sein de deux coopératives d&#39;emploi : ANTIGONE pour les ateliers nature et après l&#39;école, COOPENATES pour les cours à domicile.</p>
+</section>
+<section class="at-questions" id="questions">
+  <div class="conteneur at-questions-grille">
+    <div>
+      <h2 data-anime="lignes">Les questions des parents</h2>
+      <details class="faq-item" open><summary>Et s&#39;il pleut ?</summary><p>Le programme s&#39;adapte à la météo, sans annulation de dernière minute. Sous la pluie : sorties, abri à construire ou repli dans la grange. Par grand froid, le poêle à bois chauffe la grange.</p></details><details class="faq-item"><summary>Mon enfant peut-il arriver plus tôt ?</summary><p>Oui, dès 13 h 30, sur demande préalable.</p></details><details class="faq-item"><summary>Faut-il s&#39;inscrire à tous les ateliers ?</summary><p>Non : on peut s&#39;inscrire à un seul atelier ou à plusieurs.</p></details><details class="faq-item"><summary>Combien d&#39;enfants par groupe ?</summary><p>De 2 à 10 enfants. L&#39;atelier est confirmé à partir de 2 inscrits.</p></details><details class="faq-item"><summary>Comment payer ?</summary><p>Sur place par chèque ou espèces, ou par virement sur facture. 10 % de réduction à partir de 3 enfants inscrits.</p></details><details class="faq-item"><summary>Y a-t-il un règlement ?</summary><p>Oui, Élise le transmet avec la confirmation d&#39;inscription.</p></details>
+    </div>
+    <div class="at-gouter">
+      <figure class="media " data-grok data-fx="parallaxe" style="--cadrage:50% 50%;aspect-ratio:3 / 2">
+  <picture>
+    <img src="/assets/images/grok/gouter-1168.webp" srcset="/assets/images/grok/gouter-480.webp 480w, /assets/images/grok/gouter-640.webp 640w, /assets/images/grok/gouter-1168.webp 1168w" sizes="(max-width: 760px) 100vw, 40vw" alt="Une boîte à goûter avec des pommes et du pain" width="1168" height="779" loading="lazy" decoding="async">
+  </picture><figcaption class="mention-ia">Illustration générée</figcaption>
+</figure>
+      <p class="at-gouter-legende">La préparation pédagogique, le matériel, l&#39;assurance, l&#39;organisation, un goûter bio et la TVA à 20 %.</p>
+    </div>
+  </div>
+</section>
+<section class="bande-fin fond-renard" id="fin">
+  <div class="conteneur bande-fin-grille">
+    <div><h2 data-anime="lignes">Une question avant d&#39;inscrire votre enfant ?</h2><p>Rencontrons-nous : 30 minutes, gratuit.</p></div>
+    <p><a href="/inscription?formule=rencontre" class="bouton" data-libelle="Inscription">Prendre rendez-vous</a></p>
+    <svg class="bande-feuille" viewBox="0 0 80 80" aria-hidden="true" data-effet="feuille-tombe"><path d="M40 6 C 64 18, 70 46, 40 74 C 10 46, 16 18, 40 6 Z" fill="#F2A479"/><path d="M40 12 V 70" stroke="#B5431A" stroke-width="3"/></svg>
+  </div>
+</section>
+</main>
+<footer class="pied" id="pied">
+  <div class="conteneur pied-grille">
+    <div class="pied-marque">
+      <p class="pied-nom"><img src="/assets/images/logo-clair.svg" alt="" width="40" height="40"><strong>La Nature Nous Élève</strong></p>
+      <p>Ateliers nature en forêt pour les enfants de 6 à 11 ans, à Metzeral, avec Élise Leclercq.</p>
+    </div>
+    <div>
+      <p><strong>Contact</strong></p>
+      <p>68380 Metzeral, vallée de Munster<br><a href="mailto:contact@lanaturenouseleve.fr">contact@lanaturenouseleve.fr</a></p>
+      <p class="pied-reseaux"><a href="https://www.instagram.com/lanaturenouseleve" target="_blank" rel="noopener">Instagram</a><a href="https://www.linkedin.com/in/elise-leclercq68" target="_blank" rel="noopener">LinkedIn</a></p>
+    </div>
+    <nav aria-label="Sommaire">
+      <p><strong>Sommaire</strong></p>
+      <ul><li><a href="/" data-libelle="Accueil">Accueil</a></li><li><a href="/ateliers" data-libelle="Les ateliers" aria-current="page">Les ateliers</a></li><li><a href="/qui-suis-je" data-libelle="Qui suis-je ?">Qui suis-je ?</a></li><li><a href="/photos" data-libelle="Photos">Photos</a></li><li><a href="/inscription" data-libelle="Inscription">Inscription</a></li><li><a href="#haut" data-sans-transition>Retour en haut</a></li></ul>
+    </nav>
+  </div>
+  <div class="conteneur pied-bas"><p>Mentions légales : à compléter · Politique de confidentialité : à compléter</p><p>Maquette : inscriptions et paiements simulés, rien n&#39;est envoyé.</p><p>© 2026 La Nature Nous Élève</p></div>
+</footer>
+<div data-barre-fixe>
+  <a class="bouton bouton--contour" href="mailto:contact@lanaturenouseleve.fr">Écrire</a>
+  <a class="bouton" href="/inscription" data-libelle="Inscription">Inscrire mon enfant</a>
+</div>
+</body>
+</html>

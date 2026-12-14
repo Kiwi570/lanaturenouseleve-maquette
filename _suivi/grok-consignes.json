@@ -1,0 +1,52 @@
+{
+  "client": "La Nature Nous Élève",
+  "activite": "formation",
+  "direction": "Le temps qu'il fait à Metzeral",
+  "date": "2026-12-14T20:08:18.775Z",
+  "images": [
+    {
+      "nom": "grok/outils-explorateur",
+      "fichier": "outils-explorateur.jpg",
+      "page": "Ateliers",
+      "emplacement": "Ateliers · ce que comprend le prix",
+      "role": "carte-service",
+      "format": "3:2",
+      "grok": "1168×784",
+      "priorite": "Conseillée",
+      "gabarit": "scene-metier",
+      "pieges": [
+        "mains en trop",
+        "texte parasite"
+      ],
+      "consigne": "Flat lay seen from above of simple explorer tools on weathered wood: a brass magnifying glass, a small compass, a ball of natural twine, a folding hand saw, a pencil and a closed kraft notebook, a few pine cones, acorns and dry oak leaves, no people, no hands. Landscape composition, aspect ratio 3:2. Warm natural-light editorial photography, 35mm film look, joyful, calm and curious mood, palette of milk white, deep fir green, warm fox orange and soft moss tones, soft late-afternoon natural light, tactile weathered wood, moss, bark, linen, kraft paper, set in a weathered wooden table outdoors on a late autumn afternoon, gentle shallow depth of field, calm, reassuring and friendly, generous empty space. No brand logo on any device, no readable screen, no readable notebook, no teacher or learner face, no diploma, no certificate, no children unless the plan asks for hands only. Only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame. Pages completely blank, blank book spines, abstract unreadable marks, plain unmarked surfaces, dials with tick marks only and no numbers. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "grok/carnet-herbier",
+      "fichier": "carnet-herbier.jpg",
+      "page": "Qui suis-je",
+      "emplacement": "Qui suis-je · formations",
+      "role": "carte-service",
+      "format": "4:5",
+      "grok": "784×1168",
+      "priorite": "Conseillée",
+      "gabarit": "scene-metier",
+      "pieges": [
+        "texte parasite"
+      ],
+      "consigne": "An open blank kraft notebook with pressed fern fronds and pressed autumn leaves taped on its pages, a pencil and a small brass magnifying glass, on rough linen, no people, no hands. Vertical composition, aspect ratio 4:5, main subject well inside the central area with generous margins on every side, so the image can be cropped. Warm natural-light editorial photography, 35mm film look, joyful, calm and curious mood, palette of milk white, deep fir green, warm fox orange and soft moss tones, soft late-afternoon natural light, tactile weathered wood, moss, bark, linen, kraft paper, set in a weathered wooden table outdoors on a late autumn afternoon, gentle shallow depth of field, calm, reassuring and friendly, generous empty space. No brand logo on any device, no readable screen, no readable notebook, no teacher or learner face, no diploma, no certificate, no children unless the plan asks for hands only. Pages completely blank, blank book spines, abstract unreadable marks, plain unmarked surfaces, dials with tick marks only and no numbers. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "grok/gouter",
+      "fichier": "gouter.jpg",
+      "page": "Ateliers",
+      "emplacement": "Ateliers · goûter bio",
+      "role": "carte-service",
+      "format": "3:2",
+      "grok": "1168×784",
+      "priorite": "Facultative",
+      "gabarit": "scene-metier",
+      "pieges": [],
+      "consigne": "A small enamel tin box opened on a mossy stump with two apples, a slice of country bread and a few hazelnuts, a steel thermos beside it, no people, no hands. Landscape composition, aspect ratio 3:2. Warm natural-light editorial photography, 35mm film look, joyful, calm and curious mood, palette of milk white, deep fir green, warm fox orange and soft moss tones, soft late-afternoon natural light, tactile weathered wood, moss, bark, linen, kraft paper, set in a weathered wooden table outdoors on a late autumn afternoon, gentle shallow depth of field, calm, reassuring and friendly, generous empty space. No brand logo on any device, no readable screen, no readable notebook, no teacher or learner face, no diploma, no certificate, no children unless the plan asks for hands only. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    }
+  ]
+}

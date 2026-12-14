@@ -1,0 +1,48 @@
+{
+ "nom": "Le temps qu'il fait à Metzeral",
+ "client": "La Nature Nous Élève",
+ "ambiance": "joyful, calm and curious",
+ "palette": "milk white, deep fir green, warm fox orange and soft moss tones",
+ "lumiere": "soft late-afternoon natural light",
+ "matieres": "weathered wood, moss, bark, linen, kraft paper",
+ "saison": "a late autumn afternoon",
+ "lieu": "a weathered wooden table outdoors",
+ "sujet": "simple nature workshop objects",
+ "lieux_reels": [
+  "Metzeral",
+  "vallée de Munster",
+  "Munster",
+  "rue du Sillacker",
+  "Sillacker",
+  "Lille",
+  "Roubaix",
+  "La Bassée",
+  "Colmar",
+  "Vosges"
+ ],
+ "lieu_du_client": [
+  "barn",
+  "grange",
+  "forest",
+  "forêt",
+  "cabin",
+  "cabane",
+  "clearing",
+  "clairière",
+  "woodland"
+ ],
+ "polices": {
+  "titres": "Young Serif",
+  "texte": "Figtree"
+ },
+ "titres": "unis",
+ "fond": "#FBFBF8",
+ "second_fond": "#1E3A2F",
+ "accent": "#B5431A",
+ "moment": {
+  "famille": "la matière vivante",
+  "avance": "tout seul",
+  "forme": "sur place",
+  "phrase": "Le visiteur voit tomber sur l'ouverture le temps qu'il fait en ce moment à Metzeral (pluie, neige, soleil, vent réel). Il comprend qu'un atelier ne s'annule pas pour la météo et ce que les enfants feraient aujourd'hui : abri à construire, repli dans la grange, poêle à bois s'il gèle. Il peut ensuite réserver un après-midi (14 h – 18 h, 25 €), ou essayer les autres temps."
+ }
+}

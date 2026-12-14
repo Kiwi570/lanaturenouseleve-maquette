@@ -1,0 +1,633 @@
+[
+ {
+  "source": "recu/prendre-hauteur.jpg",
+  "source_mobile": "recu/jouer-apprendre-naturellement.jpg",
+  "nom": "meteo-soleil",
+  "role": "ouverture",
+  "mobile": true,
+  "zone_texte": "gauche",
+  "page": "Accueil",
+  "beaute": 5,
+  "alt": "Des enfants assis sur un banc face aux montagnes, sous un grand ciel bleu"
+ },
+ {
+  "source": "recu/jouer-apprendre-naturellement-31.jpg",
+  "source_mobile": "recu/jouer-apprendre-naturellement-2.jpg",
+  "nom": "meteo-nuages",
+  "role": "ouverture",
+  "mobile": true,
+  "zone_texte": "gauche",
+  "beaute": 4,
+  "alt": "Un pré en pente sous un ciel voilé, un panneau de bois au premier plan et le groupe au loin"
+ },
+ {
+  "source": "recu/jouer-apprendre-naturellement-33.jpg",
+  "source_mobile": "recu/jouer-apprendre-naturellement-6.png",
+  "nom": "meteo-pluie",
+  "role": "ouverture",
+  "mobile": true,
+  "zone_texte": "gauche",
+  "beaute": 4,
+  "alt": "Un sous-bois de grands sapins, un hamac tendu entre deux troncs"
+ },
+ {
+  "source": "recu/marcher-2.jpg",
+  "source_mobile": "recu/jouer-apprendre-naturellement-4.png",
+  "nom": "meteo-neige",
+  "role": "ouverture",
+  "mobile": true,
+  "zone_texte": "gauche",
+  "beaute": 4,
+  "alt": "Des enfants marchent sur un chemin enneigé entre les sapins"
+ },
+ {
+  "source": "recu/faire-feu-2.jpg",
+  "nom": "meteo-gel",
+  "role": "ouverture",
+  "mobile": true,
+  "zone_texte": "gauche",
+  "beaute": 4,
+  "alt": "À la tombée du jour, les enfants se réchauffent autour d'un feu devant la grange"
+ },
+ {
+  "source": "recu/jouer-apprendre-naturellement-8.jpg",
+  "nom": "geste-hauteur",
+  "role": "galerie",
+  "ratio": "4:5",
+  "beaute": 3,
+  "alt": "Des enfants grimpent dans un arbre"
+ },
+ {
+  "source": "recu/prendre-hauteur-3.jpg",
+  "nom": "geste-cabane",
+  "role": "galerie",
+  "ratio": "4:5",
+  "beaute": 3,
+  "alt": "Une cabane de branches entre les troncs, des enfants autour"
+ },
+ {
+  "source": "recu/bricoler-3.jpg",
+  "nom": "geste-bricoler",
+  "role": "galerie",
+  "ratio": "4:5",
+  "beaute": 4,
+  "alt": "Une fillette assemble un petit chevalet de bois dans l'herbe"
+ },
+ {
+  "source": "recu/jouer-apprendre-naturellement-32.jpg",
+  "nom": "geste-orienter",
+  "role": "galerie",
+  "ratio": "4:5",
+  "beaute": 3,
+  "alt": "Une carte de randonnée tenue à la main"
+ },
+ {
+  "source": "recu/observer-2.jpg",
+  "nom": "geste-marcher",
+  "role": "galerie",
+  "ratio": "4:5",
+  "beaute": 3,
+  "alt": "Un enfant en rouge marche sur un sentier de forêt"
+ },
+ {
+  "source": "recu/marcher-3.jpg",
+  "nom": "geste-trouver",
+  "role": "galerie",
+  "ratio": "4:5",
+  "beaute": 3,
+  "alt": "Un enfant penché sur l'ail des ours, une loupe orange à la main"
+ },
+ {
+  "source": "recu/observer-7.jpg",
+  "nom": "geste-observer",
+  "role": "galerie",
+  "ratio": "4:5",
+  "beaute": 4,
+  "alt": "Des enfants accroupis examinent des feuilles d'automne"
+ },
+ {
+  "source": "recu/observer-5.jpg",
+  "nom": "geste-jouer",
+  "role": "galerie",
+  "ratio": "4:5",
+  "beaute": 4,
+  "alt": "Des enfants courent dans un pré au fond de la vallée"
+ },
+ {
+  "source": "recu/faire-feu.jpg",
+  "nom": "geste-feu",
+  "role": "galerie",
+  "ratio": "4:5",
+  "beaute": 4,
+  "alt": "Un feu de bois sous une marmite, entouré de pierres"
+ },
+ {
+  "source": "recu/formulaire-contact.jpg",
+  "nom": "elise-portrait",
+  "role": "portrait",
+  "ratio": "4:5",
+  "beaute": 5,
+  "alt": "Élise Leclercq, souriante, devant une maison de bois"
+ },
+ {
+  "source": "recu/temoignages.png",
+  "nom": "groupe-chiens",
+  "role": "section-fond",
+  "mobile": "4:5",
+  "zone_texte": "bas",
+  "beaute": 4,
+  "alt": "Le groupe d'enfants et d'adultes pose avec trois bergers australiens devant les montagnes"
+ },
+ {
+  "source": "recu/ecole-dehors-3h.jpg",
+  "nom": "ecole-dehors",
+  "role": "carte-service",
+  "ratio": "4:5",
+  "beaute": 3,
+  "alt": "Des enfants jouent dans un pré sous de grands arbres"
+ },
+ {
+  "source": "recu/jouer-apprendre-naturellement-34.jpg",
+  "nom": "carte-cadeau",
+  "role": "produit",
+  "ratio": "original",
+  "beaute": 3,
+  "alt": "La carte cadeau verte de La Nature Nous Élève, pour un atelier nature de 4 heures"
+ },
+ {
+  "source": "recu/marcher-4.jpg",
+  "source_mobile": "recu/jouer-apprendre-naturellement-6.png",
+  "nom": "ateliers-ouverture",
+  "role": "ouverture",
+  "mobile": true,
+  "zone_texte": "droite",
+  "page": "Ateliers",
+  "beaute": 4,
+  "alt": "Élise et des enfants cherchent quelque chose dans l'herbe haute"
+ },
+ {
+  "source": "recu/rencontrons-nous.jpg",
+  "nom": "apres-ecole",
+  "role": "carte-service",
+  "beaute": 3,
+  "alt": "Trois enfants jouent aux cartes sur une table en bois"
+ },
+ {
+  "source": "recu/cours-particuliers-domicile.jpg",
+  "nom": "cours-particuliers",
+  "role": "carte-service",
+  "beaute": 3,
+  "alt": "Un enfant tient une feuille au-dessus des fougères"
+ },
+ {
+  "source": "recu/bricoler-2.jpg",
+  "nom": "apres-midi",
+  "role": "carte-service",
+  "beaute": 3,
+  "alt": "Des enfants rassemblent des branches dans le sous-bois"
+ },
+ {
+  "source": "recu/jouer-apprendre-naturellement-35.png",
+  "nom": "programme-toussaint",
+  "role": "vignette",
+  "ratio": "original",
+  "beaute": 3,
+  "alt": "Affiche du programme des ateliers du 27 au 30 octobre 2026"
+ },
+ {
+  "source": "recu/jouer-apprendre-naturellement-36.png",
+  "nom": "affiche-octobre",
+  "role": "vignette",
+  "ratio": "original",
+  "beaute": 3,
+  "alt": "Affiche des ateliers nature à Metzeral, octobre 2026"
+ },
+ {
+  "source": "recu/suis-je.jpg",
+  "nom": "qui-ouverture",
+  "role": "ouverture",
+  "mobile": true,
+  "zone_texte": "gauche",
+  "page": "Qui suis-je",
+  "beaute": 4,
+  "alt": "Élise Leclercq en doudoune sur un sommet, sous un ciel d'orage",
+  "cadrage": [
+   50,
+   27
+  ]
+ },
+ {
+  "source": "recu/bricoler.jpg",
+  "nom": "chien-sentier",
+  "role": "carte-service",
+  "ratio": "4:5",
+  "beaute": 3,
+  "alt": "Un enfant marche dans le sous-bois, un chien sur le sentier"
+ },
+ {
+  "source": "recu/prendre-hauteur.jpg",
+  "nom": "photos-ouverture",
+  "role": "ouverture",
+  "mobile": true,
+  "zone_texte": "bas",
+  "page": "Photos",
+  "beaute": 5,
+  "alt": "Des enfants assis sur un banc face aux montagnes"
+ },
+ {
+  "source": "recu/jouer-apprendre-naturellement.jpg",
+  "nom": "galerie-01",
+  "role": "galerie",
+  "ratio": "original",
+  "beaute": 4,
+  "alt": "Le groupe monte un pré en file, les montagnes derrière",
+  "geste": "marcher"
+ },
+ {
+  "source": "recu/jouer-apprendre-naturellement-2.jpg",
+  "nom": "galerie-02",
+  "role": "galerie",
+  "ratio": "original",
+  "beaute": 4,
+  "alt": "Un enfant debout sur un rocher au bord d'une rivière",
+  "geste": "observer"
+ },
+ {
+  "source": "recu/jouer-apprendre-naturellement-3.png",
+  "nom": "galerie-03",
+  "role": "galerie",
+  "ratio": "original",
+  "beaute": 3,
+  "alt": "Un enfant accroupi dans le sous-bois",
+  "geste": "trouver"
+ },
+ {
+  "source": "recu/jouer-apprendre-naturellement-4.png",
+  "nom": "galerie-04",
+  "role": "galerie",
+  "ratio": "original",
+  "beaute": 4,
+  "alt": "Une fillette en rose marche sur un chemin enneigé",
+  "geste": "marcher"
+ },
+ {
+  "source": "recu/jouer-apprendre-naturellement-5.png",
+  "nom": "galerie-05",
+  "role": "galerie",
+  "ratio": "original",
+  "beaute": 3,
+  "alt": "Des pieds nus dans un ruisseau, entre les herbes",
+  "geste": "jouer"
+ },
+ {
+  "source": "recu/jouer-apprendre-naturellement-6.png",
+  "nom": "galerie-06",
+  "role": "galerie",
+  "ratio": "original",
+  "beaute": 4,
+  "alt": "Des enfants avec leur sac à dos sur un sentier",
+  "geste": "marcher"
+ },
+ {
+  "source": "recu/jouer-apprendre-naturellement-8.jpg",
+  "nom": "galerie-07",
+  "role": "galerie",
+  "ratio": "original",
+  "beaute": 3,
+  "alt": "Des enfants grimpent dans un arbre",
+  "geste": "hauteur"
+ },
+ {
+  "source": "recu/jouer-apprendre-naturellement-31.jpg",
+  "nom": "galerie-08",
+  "role": "galerie",
+  "ratio": "original",
+  "beaute": 4,
+  "alt": "Un pré en pente, un panneau de bois et le groupe au loin",
+  "geste": "orienter"
+ },
+ {
+  "source": "recu/jouer-apprendre-naturellement-32.jpg",
+  "nom": "galerie-09",
+  "role": "galerie",
+  "ratio": "original",
+  "beaute": 3,
+  "alt": "Une carte de randonnée tenue à la main",
+  "geste": "orienter"
+ },
+ {
+  "source": "recu/jouer-apprendre-naturellement-33.jpg",
+  "nom": "galerie-10",
+  "role": "galerie",
+  "ratio": "original",
+  "beaute": 4,
+  "alt": "Un sous-bois de sapins, un hamac entre deux troncs",
+  "geste": "jouer"
+ },
+ {
+  "source": "recu/prendre-hauteur-2.jpg",
+  "nom": "galerie-11",
+  "role": "galerie",
+  "ratio": "original",
+  "beaute": 3,
+  "alt": "Des enfants grimpent sur des branches",
+  "geste": "hauteur"
+ },
+ {
+  "source": "recu/prendre-hauteur-3.jpg",
+  "nom": "galerie-12",
+  "role": "galerie",
+  "ratio": "original",
+  "beaute": 3,
+  "alt": "Une cabane de branches entre les troncs",
+  "geste": "cabane"
+ },
+ {
+  "source": "recu/prendre-hauteur-4.jpg",
+  "nom": "galerie-13",
+  "role": "galerie",
+  "ratio": "original",
+  "beaute": 2,
+  "alt": "Une cabane de branches dressée contre un arbre",
+  "geste": "cabane"
+ },
+ {
+  "source": "recu/prendre-hauteur-5.jpg",
+  "nom": "galerie-14",
+  "role": "galerie",
+  "ratio": "original",
+  "beaute": 2,
+  "alt": "Les murs d'une cabane faits de branches serrées",
+  "geste": "cabane"
+ },
+ {
+  "source": "recu/prendre-hauteur-6.jpg",
+  "nom": "galerie-15",
+  "role": "galerie",
+  "ratio": "original",
+  "beaute": 2,
+  "alt": "Une cabane de branches sous les sapins",
+  "geste": "cabane"
+ },
+ {
+  "source": "recu/prendre-hauteur-7.jpg",
+  "nom": "galerie-16",
+  "role": "galerie",
+  "ratio": "original",
+  "beaute": 2,
+  "alt": "Une paroi de cabane en branches au-dessus d'un rocher moussu",
+  "geste": "cabane"
+ },
+ {
+  "source": "recu/prendre-hauteur-8.jpg",
+  "nom": "galerie-17",
+  "role": "galerie",
+  "ratio": "original",
+  "beaute": 2,
+  "alt": "Une cabane avec un manteau suspendu et un chien couché",
+  "geste": "cabane"
+ },
+ {
+  "source": "recu/prendre-hauteur-9.jpg",
+  "nom": "galerie-18",
+  "role": "galerie",
+  "ratio": "original",
+  "beaute": 2,
+  "alt": "Une grande cabane de branches et de feuillage",
+  "geste": "cabane"
+ },
+ {
+  "source": "recu/jouer-apprendre-naturellement-7.jpg",
+  "nom": "galerie-19",
+  "role": "galerie",
+  "ratio": "original",
+  "beaute": 2,
+  "alt": "Des enfants rient à la fenêtre de leur cabane",
+  "geste": "cabane"
+ },
+ {
+  "source": "recu/bricoler.jpg",
+  "nom": "galerie-20",
+  "role": "galerie",
+  "ratio": "original",
+  "beaute": 3,
+  "alt": "Un enfant marche dans le sous-bois, un chien sur le sentier",
+  "geste": "bricoler"
+ },
+ {
+  "source": "recu/bricoler-2.jpg",
+  "nom": "galerie-21",
+  "role": "galerie",
+  "ratio": "original",
+  "beaute": 3,
+  "alt": "Des enfants rassemblent des branches",
+  "geste": "bricoler"
+ },
+ {
+  "source": "recu/bricoler-3.jpg",
+  "nom": "galerie-22",
+  "role": "galerie",
+  "ratio": "original",
+  "beaute": 4,
+  "alt": "Une fillette assemble un chevalet de bois",
+  "geste": "bricoler"
+ },
+ {
+  "source": "recu/bricoler-4.jpg",
+  "nom": "galerie-23",
+  "role": "galerie",
+  "ratio": "original",
+  "beaute": 3,
+  "alt": "Deux enfants travaillent des bâtons au sol",
+  "geste": "bricoler"
+ },
+ {
+  "source": "recu/bricoler-5.jpg",
+  "nom": "galerie-24",
+  "role": "galerie",
+  "ratio": "original",
+  "beaute": 3,
+  "alt": "Un enfant dans une forêt de rochers moussus",
+  "geste": "bricoler"
+ },
+ {
+  "source": "recu/bricoler-6.jpg",
+  "nom": "galerie-25",
+  "role": "galerie",
+  "ratio": "original",
+  "beaute": 2,
+  "alt": "Deux enfants en bonnet penchés sur un ouvrage",
+  "geste": "bricoler"
+ },
+ {
+  "source": "recu/marcher-2.jpg",
+  "nom": "galerie-26",
+  "role": "galerie",
+  "ratio": "original",
+  "beaute": 4,
+  "alt": "Des enfants marchent sur un chemin enneigé",
+  "geste": "marcher"
+ },
+ {
+  "source": "recu/marcher-3.jpg",
+  "nom": "galerie-27",
+  "role": "galerie",
+  "ratio": "original",
+  "beaute": 3,
+  "alt": "Un enfant cherche avec une loupe dans l'ail des ours",
+  "geste": "trouver"
+ },
+ {
+  "source": "recu/marcher-4.jpg",
+  "nom": "galerie-28",
+  "role": "galerie",
+  "ratio": "original",
+  "beaute": 4,
+  "alt": "Élise et des enfants explorent l'herbe haute",
+  "geste": "trouver"
+ },
+ {
+  "source": "recu/observer.jpg",
+  "nom": "galerie-29",
+  "role": "galerie",
+  "ratio": "original",
+  "beaute": 3,
+  "alt": "Un jeu de société sur la nature posé sur une table en bois",
+  "geste": "jouer"
+ },
+ {
+  "source": "recu/observer-2.jpg",
+  "nom": "galerie-30",
+  "role": "galerie",
+  "ratio": "original",
+  "beaute": 3,
+  "alt": "Un enfant en rouge sur un sentier",
+  "geste": "observer"
+ },
+ {
+  "source": "recu/observer-4.jpg",
+  "nom": "galerie-31",
+  "role": "galerie",
+  "ratio": "original",
+  "beaute": 3,
+  "alt": "Un enfant assis dans l'herbe avec un livret",
+  "geste": "observer"
+ },
+ {
+  "source": "recu/observer-5.jpg",
+  "nom": "galerie-32",
+  "role": "galerie",
+  "ratio": "original",
+  "beaute": 4,
+  "alt": "Des enfants courent dans un pré",
+  "geste": "jouer"
+ },
+ {
+  "source": "recu/observer-7.jpg",
+  "nom": "galerie-33",
+  "role": "galerie",
+  "ratio": "original",
+  "beaute": 4,
+  "alt": "Des enfants examinent des feuilles d'automne",
+  "geste": "observer"
+ },
+ {
+  "source": "recu/faire-feu.jpg",
+  "nom": "galerie-34",
+  "role": "galerie",
+  "ratio": "original",
+  "beaute": 4,
+  "alt": "Un feu de bois sous une marmite",
+  "geste": "feu"
+ },
+ {
+  "source": "recu/faire-feu-2.jpg",
+  "nom": "galerie-35",
+  "role": "galerie",
+  "ratio": "original",
+  "beaute": 4,
+  "alt": "Les enfants autour du feu devant la grange",
+  "geste": "feu"
+ },
+ {
+  "source": "recu/ecole-dehors-3h.jpg",
+  "nom": "galerie-36",
+  "role": "galerie",
+  "ratio": "original",
+  "beaute": 3,
+  "alt": "Des enfants jouent dans un pré sous les arbres",
+  "geste": "jouer"
+ },
+ {
+  "source": "recu/cours-particuliers-domicile.jpg",
+  "nom": "galerie-37",
+  "role": "galerie",
+  "ratio": "original",
+  "beaute": 3,
+  "alt": "Un enfant tient une feuille au-dessus des fougères",
+  "geste": "observer"
+ },
+ {
+  "source": "recu/rencontrons-nous.jpg",
+  "nom": "galerie-38",
+  "role": "galerie",
+  "ratio": "original",
+  "beaute": 3,
+  "alt": "Des enfants jouent aux cartes",
+  "geste": "jouer"
+ },
+ {
+  "source": "recu/bricoler-3.jpg",
+  "nom": "inscription-ouverture",
+  "role": "ouverture",
+  "mobile": true,
+  "zone_texte": "droite",
+  "page": "Inscription",
+  "beaute": 4,
+  "alt": "Une fillette assemble un chevalet de bois dans l'herbe"
+ },
+ {
+  "source": "recu/jouer-apprendre-naturellement-32.jpg",
+  "nom": "perdu-carte",
+  "role": "404",
+  "mobile": true,
+  "zone_texte": "gauche",
+  "page": "404",
+  "beaute": 3,
+  "alt": "Une carte de randonnée tenue à la main"
+ },
+ {
+  "source": "recu/grok/outils-explorateur.jpg",
+  "nom": "grok/outils-explorateur",
+  "role": "carte-service",
+  "page": "Ateliers",
+  "emplacement": "Ateliers · ce que comprend le prix",
+  "priorite": "Conseillée",
+  "alt": "Loupe, boussole, ficelle et petite scie posées sur du bois",
+  "consigne_scene": "flat lay seen from above of simple explorer tools on weathered wood: a brass magnifying glass, a small compass, a ball of natural twine, a folding hand saw, a pencil and a closed kraft notebook, a few pine cones, acorns and dry oak leaves, no people, no hands",
+  "beaute": 5
+ },
+ {
+  "source": "recu/grok/carnet-herbier.jpg",
+  "nom": "grok/carnet-herbier",
+  "role": "carte-service",
+  "ratio": "4:5",
+  "page": "Qui suis-je",
+  "emplacement": "Qui suis-je · formations",
+  "priorite": "Conseillée",
+  "alt": "Un carnet ouvert avec des feuilles et des fougères séchées",
+  "consigne_scene": "an open blank kraft notebook with pressed fern fronds and pressed autumn leaves taped on its pages, a pencil and a small brass magnifying glass, on rough linen, no people, no hands",
+  "beaute": 5
+ },
+ {
+  "source": "recu/grok/gouter.jpg",
+  "nom": "grok/gouter",
+  "role": "carte-service",
+  "page": "Ateliers",
+  "emplacement": "Ateliers · goûter bio",
+  "priorite": "Facultative",
+  "alt": "Une boîte à goûter avec des pommes et du pain sur une souche moussue",
+  "consigne_scene": "a small enamel tin box opened on a mossy stump with two apples, a slice of country bread and a few hazelnuts, a steel thermos beside it, no people, no hands",
+  "beaute": 4
+ }
+]

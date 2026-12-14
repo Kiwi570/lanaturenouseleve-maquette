@@ -1,0 +1,5129 @@
+{
+  "meteo-soleil": {
+    "nom": "meteo-soleil",
+    "source": "recu/prendre-hauteur.jpg",
+    "role": "ouverture",
+    "alt": "Des enfants assis sur un banc face aux montagnes, sous un grand ciel bleu",
+    "grok": false,
+    "mention": null,
+    "beaute": 5,
+    "empreinte": "fd7f5d94b916bd43",
+    "ratio": "16:9",
+    "largeurs": [
+      640,
+      1280,
+      1920
+    ],
+    "mobile": {
+      "ratio": "9:16",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "50% 54%"
+    },
+    "cadrage": "50% 50%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.41,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.03,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": "gauche",
+    "recadrage": {
+      "left": 0,
+      "top": 353,
+      "width": 2000,
+      "height": 1125,
+      "source": [
+        2000,
+        1500
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "meteo-soleil-640.webp",
+      "meteo-soleil-1280.webp",
+      "meteo-soleil-1920.webp",
+      "meteo-soleil-mobile-640.webp",
+      "meteo-soleil-mobile-1080.webp"
+    ],
+    "poids": {
+      "meteo-soleil-640.webp": 53368,
+      "meteo-soleil-1280.webp": 200002,
+      "meteo-soleil-1920.webp": 293596,
+      "meteo-soleil-mobile-640.webp": 182802,
+      "meteo-soleil-mobile-1080.webp": 374558
+    },
+    "media": "c.media({ nom: 'meteo-soleil', alt: \"Des enfants assis sur un banc face aux montagnes, sous un grand ciel bleu\", cadrageMobile: '50% 54%', sizes: '100vw', priorite: true })"
+  },
+  "meteo-nuages": {
+    "nom": "meteo-nuages",
+    "source": "recu/jouer-apprendre-naturellement-31.jpg",
+    "role": "ouverture",
+    "alt": "Un pré en pente sous un ciel voilé, un panneau de bois au premier plan et le groupe au loin",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "4b3f1cf2556a48c7",
+    "ratio": "16:9",
+    "largeurs": [
+      640,
+      1280,
+      1920
+    ],
+    "mobile": {
+      "ratio": "9:16",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "50% 37%"
+    },
+    "cadrage": "47% 50%",
+    "sujet": {
+      "x": 3.1,
+      "y": 0,
+      "l": 96.9,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.3,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": "gauche",
+    "recadrage": {
+      "left": 0,
+      "top": 83,
+      "width": 2000,
+      "height": 1125,
+      "source": [
+        2000,
+        1500
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "meteo-nuages-640.webp",
+      "meteo-nuages-1280.webp",
+      "meteo-nuages-1920.webp",
+      "meteo-nuages-mobile-640.webp",
+      "meteo-nuages-mobile-1080.webp"
+    ],
+    "poids": {
+      "meteo-nuages-640.webp": 58250,
+      "meteo-nuages-1280.webp": 228246,
+      "meteo-nuages-1920.webp": 309190,
+      "meteo-nuages-mobile-640.webp": 223016,
+      "meteo-nuages-mobile-1080.webp": 397954
+    },
+    "media": "c.media({ nom: 'meteo-nuages', alt: \"Un pré en pente sous un ciel voilé, un panneau de bois au premier plan et le groupe au loin\", cadrage: '47% 50%', cadrageMobile: '50% 37%', sizes: '100vw', priorite: true })"
+  },
+  "meteo-pluie": {
+    "nom": "meteo-pluie",
+    "source": "recu/jouer-apprendre-naturellement-33.jpg",
+    "role": "ouverture",
+    "alt": "Un sous-bois de grands sapins, un hamac tendu entre deux troncs",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "7212060b6a670a59",
+    "ratio": "16:9",
+    "largeurs": [
+      640,
+      1280,
+      1920
+    ],
+    "mobile": {
+      "ratio": "9:16",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "50% 43%"
+    },
+    "cadrage": "54% 50%",
+    "sujet": {
+      "x": 3.1,
+      "y": 0,
+      "l": 93.8,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": "gauche",
+    "recadrage": {
+      "left": 0,
+      "top": 129,
+      "width": 2000,
+      "height": 1125,
+      "source": [
+        2000,
+        1472
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "meteo-pluie-640.webp",
+      "meteo-pluie-1280.webp",
+      "meteo-pluie-1920.webp",
+      "meteo-pluie-mobile-640.webp",
+      "meteo-pluie-mobile-1080.webp"
+    ],
+    "poids": {
+      "meteo-pluie-640.webp": 90548,
+      "meteo-pluie-1280.webp": 303822,
+      "meteo-pluie-1920.webp": 549858,
+      "meteo-pluie-mobile-640.webp": 264594,
+      "meteo-pluie-mobile-1080.webp": 439160
+    },
+    "media": "c.media({ nom: 'meteo-pluie', alt: \"Un sous-bois de grands sapins, un hamac tendu entre deux troncs\", cadrage: '54% 50%', cadrageMobile: '50% 43%', sizes: '100vw', priorite: true })"
+  },
+  "meteo-neige": {
+    "nom": "meteo-neige",
+    "source": "recu/marcher-2.jpg",
+    "role": "ouverture",
+    "alt": "Des enfants marchent sur un chemin enneigé entre les sapins",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "498696531807e9d9",
+    "ratio": "16:9",
+    "largeurs": [
+      640,
+      1280,
+      1920
+    ],
+    "mobile": {
+      "ratio": "9:16",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "50% 48%"
+    },
+    "cadrage": "56% 50%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": "gauche",
+    "recadrage": {
+      "left": 0,
+      "top": 248,
+      "width": 2000,
+      "height": 1125,
+      "source": [
+        2000,
+        1500
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "meteo-neige-640.webp",
+      "meteo-neige-1280.webp",
+      "meteo-neige-1920.webp",
+      "meteo-neige-mobile-640.webp",
+      "meteo-neige-mobile-1080.webp"
+    ],
+    "poids": {
+      "meteo-neige-640.webp": 81690,
+      "meteo-neige-1280.webp": 279404,
+      "meteo-neige-1920.webp": 473582,
+      "meteo-neige-mobile-640.webp": 210954,
+      "meteo-neige-mobile-1080.webp": 359660
+    },
+    "media": "c.media({ nom: 'meteo-neige', alt: \"Des enfants marchent sur un chemin enneigé entre les sapins\", cadrage: '56% 50%', cadrageMobile: '50% 48%', sizes: '100vw', priorite: true })"
+  },
+  "meteo-gel": {
+    "nom": "meteo-gel",
+    "source": "recu/faire-feu-2.jpg",
+    "role": "ouverture",
+    "alt": "À la tombée du jour, les enfants se réchauffent autour d'un feu devant la grange",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "5023a3906752da28",
+    "ratio": "16:9",
+    "largeurs": [
+      640,
+      1280,
+      1920
+    ],
+    "mobile": {
+      "ratio": "9:16",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "50% 38%"
+    },
+    "cadrage": "59% 50%",
+    "sujet": {
+      "x": 15.6,
+      "y": 0,
+      "l": 78.1,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.29,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.27,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.21,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.16,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": "gauche",
+    "recadrage": {
+      "left": 0,
+      "top": 57,
+      "width": 2000,
+      "height": 1125,
+      "source": [
+        2000,
+        1629
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "meteo-gel-640.webp",
+      "meteo-gel-1280.webp",
+      "meteo-gel-1920.webp",
+      "meteo-gel-mobile-640.webp",
+      "meteo-gel-mobile-1080.webp"
+    ],
+    "poids": {
+      "meteo-gel-640.webp": 49626,
+      "meteo-gel-1280.webp": 147680,
+      "meteo-gel-1920.webp": 253572,
+      "meteo-gel-mobile-640.webp": 130794,
+      "meteo-gel-mobile-1080.webp": 245278
+    },
+    "media": "c.media({ nom: 'meteo-gel', alt: \"À la tombée du jour, les enfants se réchauffent autour d'un feu devant la grange\", cadrage: '59% 50%', cadrageMobile: '50% 38%', sizes: '100vw', priorite: true })"
+  },
+  "geste-hauteur": {
+    "nom": "geste-hauteur",
+    "source": "recu/jouer-apprendre-naturellement-8.jpg",
+    "role": "galerie",
+    "alt": "Des enfants grimpent dans un arbre",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "3fe878db0935bc40",
+    "ratio": "4:5",
+    "largeurs": [
+      480,
+      640,
+      960
+    ],
+    "mobile": null,
+    "cadrage": "37% 37%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1500,
+      "height": 1875,
+      "source": [
+        1500,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "geste-hauteur-480.webp",
+      "geste-hauteur-640.webp",
+      "geste-hauteur-960.webp"
+    ],
+    "poids": {
+      "geste-hauteur-480.webp": 82738,
+      "geste-hauteur-640.webp": 139260,
+      "geste-hauteur-960.webp": 282748
+    },
+    "media": "c.media({ nom: 'geste-hauteur', alt: \"Des enfants grimpent dans un arbre\", cadrage: '37% 37%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 5' })"
+  },
+  "geste-cabane": {
+    "nom": "geste-cabane",
+    "source": "recu/prendre-hauteur-3.jpg",
+    "role": "galerie",
+    "alt": "Une cabane de branches entre les troncs, des enfants autour",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "c8a863d2196fd2c6",
+    "ratio": "4:5",
+    "largeurs": [
+      480,
+      640,
+      960
+    ],
+    "mobile": null,
+    "cadrage": "50% 43%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 450,
+      "top": 0,
+      "width": 900,
+      "height": 1125,
+      "source": [
+        2000,
+        1125
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,07 fois (source de 900 px après recadrage)"
+    ],
+    "fichiers": [
+      "geste-cabane-480.webp",
+      "geste-cabane-640.webp",
+      "geste-cabane-960.webp"
+    ],
+    "poids": {
+      "geste-cabane-480.webp": 93370,
+      "geste-cabane-640.webp": 157094,
+      "geste-cabane-960.webp": 276586
+    },
+    "media": "c.media({ nom: 'geste-cabane', alt: \"Une cabane de branches entre les troncs, des enfants autour\", cadrage: '50% 43%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 5' })"
+  },
+  "geste-bricoler": {
+    "nom": "geste-bricoler",
+    "source": "recu/bricoler-3.jpg",
+    "role": "galerie",
+    "alt": "Une fillette assemble un petit chevalet de bois dans l'herbe",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "fd3cffba5af8529a",
+    "ratio": "4:5",
+    "largeurs": [
+      480,
+      640,
+      960
+    ],
+    "mobile": null,
+    "cadrage": "50% 60%",
+    "sujet": {
+      "x": 0,
+      "y": 16.7,
+      "l": 100,
+      "h": 83.3
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.19,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.07,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.03,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 260,
+      "top": 0,
+      "width": 1200,
+      "height": 1500,
+      "source": [
+        2000,
+        1500
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "geste-bricoler-480.webp",
+      "geste-bricoler-640.webp",
+      "geste-bricoler-960.webp"
+    ],
+    "poids": {
+      "geste-bricoler-480.webp": 81180,
+      "geste-bricoler-640.webp": 140980,
+      "geste-bricoler-960.webp": 292522
+    },
+    "media": "c.media({ nom: 'geste-bricoler', alt: \"Une fillette assemble un petit chevalet de bois dans l'herbe\", cadrage: '50% 60%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 5' })"
+  },
+  "geste-orienter": {
+    "nom": "geste-orienter",
+    "source": "recu/jouer-apprendre-naturellement-32.jpg",
+    "role": "galerie",
+    "alt": "Une carte de randonnée tenue à la main",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "4fc2770900c8f267",
+    "ratio": "4:5",
+    "largeurs": [
+      480,
+      640,
+      960
+    ],
+    "mobile": null,
+    "cadrage": "53% 52%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 125,
+      "width": 1500,
+      "height": 1875,
+      "source": [
+        1500,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "geste-orienter-480.webp",
+      "geste-orienter-640.webp",
+      "geste-orienter-960.webp"
+    ],
+    "poids": {
+      "geste-orienter-480.webp": 97026,
+      "geste-orienter-640.webp": 173938,
+      "geste-orienter-960.webp": 299114
+    },
+    "media": "c.media({ nom: 'geste-orienter', alt: \"Une carte de randonnée tenue à la main\", cadrage: '53% 52%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 5' })"
+  },
+  "geste-marcher": {
+    "nom": "geste-marcher",
+    "source": "recu/observer-2.jpg",
+    "role": "galerie",
+    "alt": "Un enfant en rouge marche sur un sentier de forêt",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "ef4a2da0251005d3",
+    "ratio": "4:5",
+    "largeurs": [
+      480,
+      640,
+      960
+    ],
+    "mobile": null,
+    "cadrage": "61% 45%",
+    "sujet": {
+      "x": 4.2,
+      "y": 0,
+      "l": 95.8,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1500,
+      "height": 1875,
+      "source": [
+        1500,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "geste-marcher-480.webp",
+      "geste-marcher-640.webp",
+      "geste-marcher-960.webp"
+    ],
+    "poids": {
+      "geste-marcher-480.webp": 104602,
+      "geste-marcher-640.webp": 171662,
+      "geste-marcher-960.webp": 277342
+    },
+    "media": "c.media({ nom: 'geste-marcher', alt: \"Un enfant en rouge marche sur un sentier de forêt\", cadrage: '61% 45%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 5' })"
+  },
+  "geste-trouver": {
+    "nom": "geste-trouver",
+    "source": "recu/marcher-3.jpg",
+    "role": "galerie",
+    "alt": "Un enfant penché sur l'ail des ours, une loupe orange à la main",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "4d4261a83589f928",
+    "ratio": "4:5",
+    "largeurs": [
+      480,
+      640,
+      960
+    ],
+    "mobile": null,
+    "cadrage": "48% 50%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 95.8,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 43,
+      "width": 1500,
+      "height": 1875,
+      "source": [
+        1500,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "geste-trouver-480.webp",
+      "geste-trouver-640.webp",
+      "geste-trouver-960.webp"
+    ],
+    "poids": {
+      "geste-trouver-480.webp": 60844,
+      "geste-trouver-640.webp": 90416,
+      "geste-trouver-960.webp": 148178
+    },
+    "media": "c.media({ nom: 'geste-trouver', alt: \"Un enfant penché sur l'ail des ours, une loupe orange à la main\", cadrage: '48% 50%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 5' })"
+  },
+  "geste-observer": {
+    "nom": "geste-observer",
+    "source": "recu/observer-7.jpg",
+    "role": "galerie",
+    "alt": "Des enfants accroupis examinent des feuilles d'automne",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "480a8404c26da000",
+    "ratio": "4:5",
+    "largeurs": [
+      480,
+      640,
+      960
+    ],
+    "mobile": null,
+    "cadrage": "50% 50%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 320,
+      "top": 0,
+      "width": 960,
+      "height": 1200,
+      "source": [
+        1600,
+        1200
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "geste-observer-480.webp",
+      "geste-observer-640.webp",
+      "geste-observer-960.webp"
+    ],
+    "poids": {
+      "geste-observer-480.webp": 90790,
+      "geste-observer-640.webp": 137970,
+      "geste-observer-960.webp": 238256
+    },
+    "media": "c.media({ nom: 'geste-observer', alt: \"Des enfants accroupis examinent des feuilles d'automne\", sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 5' })"
+  },
+  "geste-jouer": {
+    "nom": "geste-jouer",
+    "source": "recu/observer-5.jpg",
+    "role": "galerie",
+    "alt": "Des enfants courent dans un pré au fond de la vallée",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "5da3f27298e3b14c",
+    "ratio": "4:5",
+    "largeurs": [
+      480,
+      640,
+      960
+    ],
+    "mobile": null,
+    "cadrage": "44% 55%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 125,
+      "width": 1500,
+      "height": 1875,
+      "source": [
+        1500,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "geste-jouer-480.webp",
+      "geste-jouer-640.webp",
+      "geste-jouer-960.webp"
+    ],
+    "poids": {
+      "geste-jouer-480.webp": 91638,
+      "geste-jouer-640.webp": 164224,
+      "geste-jouer-960.webp": 284988
+    },
+    "media": "c.media({ nom: 'geste-jouer', alt: \"Des enfants courent dans un pré au fond de la vallée\", cadrage: '44% 55%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 5' })"
+  },
+  "geste-feu": {
+    "nom": "geste-feu",
+    "source": "recu/faire-feu.jpg",
+    "role": "galerie",
+    "alt": "Un feu de bois sous une marmite, entouré de pierres",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "28b74be793610dfc",
+    "ratio": "4:5",
+    "largeurs": [
+      480,
+      640,
+      960
+    ],
+    "mobile": null,
+    "cadrage": "50% 54%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 400,
+      "top": 0,
+      "width": 1200,
+      "height": 1500,
+      "source": [
+        2000,
+        1500
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "geste-feu-480.webp",
+      "geste-feu-640.webp",
+      "geste-feu-960.webp"
+    ],
+    "poids": {
+      "geste-feu-480.webp": 88160,
+      "geste-feu-640.webp": 145396,
+      "geste-feu-960.webp": 277806
+    },
+    "media": "c.media({ nom: 'geste-feu', alt: \"Un feu de bois sous une marmite, entouré de pierres\", cadrage: '50% 54%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 5' })"
+  },
+  "elise-portrait": {
+    "nom": "elise-portrait",
+    "source": "recu/formulaire-contact.jpg",
+    "role": "portrait",
+    "alt": "Élise Leclercq, souriante, devant une maison de bois",
+    "grok": false,
+    "mention": null,
+    "beaute": 5,
+    "empreinte": "9a51291d9460a20d",
+    "ratio": "4:5",
+    "largeurs": [
+      480,
+      640,
+      784
+    ],
+    "mobile": null,
+    "cadrage": "50% 41%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.17,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.14,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.1,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.05,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 125,
+      "width": 1500,
+      "height": 1875,
+      "source": [
+        1500,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "elise-portrait-480.webp",
+      "elise-portrait-640.webp",
+      "elise-portrait-784.webp"
+    ],
+    "poids": {
+      "elise-portrait-480.webp": 20390,
+      "elise-portrait-640.webp": 30132,
+      "elise-portrait-784.webp": 39884
+    },
+    "media": "c.media({ nom: 'elise-portrait', alt: \"Élise Leclercq, souriante, devant une maison de bois\", cadrage: '50% 41%', sizes: '(max-width: 760px) 100vw, 40vw', ratio: '4 / 5' })"
+  },
+  "groupe-chiens": {
+    "nom": "groupe-chiens",
+    "source": "recu/temoignages.png",
+    "role": "section-fond",
+    "alt": "Le groupe d'enfants et d'adultes pose avec trois bergers australiens devant les montagnes",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "595cf52572aaa8da",
+    "ratio": "16:9",
+    "largeurs": [
+      640,
+      1280,
+      1920
+    ],
+    "mobile": {
+      "ratio": "4:5",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "50% 44%"
+    },
+    "cadrage": "47% 36%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.14,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": "bas",
+    "recadrage": {
+      "left": 0,
+      "top": 255,
+      "width": 2000,
+      "height": 1125,
+      "source": [
+        2000,
+        1500
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "groupe-chiens-640.webp",
+      "groupe-chiens-1280.webp",
+      "groupe-chiens-1920.webp",
+      "groupe-chiens-mobile-640.webp",
+      "groupe-chiens-mobile-1080.webp"
+    ],
+    "poids": {
+      "groupe-chiens-640.webp": 56104,
+      "groupe-chiens-1280.webp": 183584,
+      "groupe-chiens-1920.webp": 276532,
+      "groupe-chiens-mobile-640.webp": 93524,
+      "groupe-chiens-mobile-1080.webp": 213358
+    },
+    "media": "c.media({ nom: 'groupe-chiens', alt: \"Le groupe d'enfants et d'adultes pose avec trois bergers australiens devant les montagnes\", cadrage: '47% 36%', cadrageMobile: '50% 44%', sizes: '100vw' })"
+  },
+  "ecole-dehors": {
+    "nom": "ecole-dehors",
+    "source": "recu/ecole-dehors-3h.jpg",
+    "role": "carte-service",
+    "alt": "Des enfants jouent dans un pré sous de grands arbres",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "46aba4e90cc5d89c",
+    "ratio": "4:5",
+    "largeurs": [
+      480,
+      640,
+      1168
+    ],
+    "mobile": null,
+    "cadrage": "36% 21%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 79.2,
+      "h": 83.3
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.42,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.32,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1500,
+      "height": 1875,
+      "source": [
+        1500,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "ecole-dehors-480.webp",
+      "ecole-dehors-640.webp",
+      "ecole-dehors-1168.webp"
+    ],
+    "poids": {
+      "ecole-dehors-480.webp": 90634,
+      "ecole-dehors-640.webp": 159790,
+      "ecole-dehors-1168.webp": 314420
+    },
+    "media": "c.media({ nom: 'ecole-dehors', alt: \"Des enfants jouent dans un pré sous de grands arbres\", cadrage: '36% 21%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '4 / 5' })"
+  },
+  "carte-cadeau": {
+    "nom": "carte-cadeau",
+    "source": "recu/jouer-apprendre-naturellement-34.jpg",
+    "role": "produit",
+    "alt": "La carte cadeau verte de La Nature Nous Élève, pour un atelier nature de 4 heures",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "47cf8570bb2c360b",
+    "ratio": "original",
+    "largeurs": [
+      480,
+      640,
+      800
+    ],
+    "mobile": null,
+    "cadrage": "49% 52%",
+    "sujet": {
+      "x": 6.3,
+      "y": 0,
+      "l": 93.7,
+      "h": 95.2
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.03,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.03,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 2000,
+      "height": 1284,
+      "source": [
+        2000,
+        1284
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "carte-cadeau-480.webp",
+      "carte-cadeau-640.webp",
+      "carte-cadeau-800.webp"
+    ],
+    "poids": {
+      "carte-cadeau-480.webp": 23506,
+      "carte-cadeau-640.webp": 46476,
+      "carte-cadeau-800.webp": 72886
+    },
+    "media": "c.media({ nom: 'carte-cadeau', alt: \"La carte cadeau verte de La Nature Nous Élève, pour un atelier nature de 4 heures\", cadrage: '49% 52%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: 'original' })"
+  },
+  "ateliers-ouverture": {
+    "nom": "ateliers-ouverture",
+    "source": "recu/marcher-4.jpg",
+    "role": "ouverture",
+    "alt": "Élise et des enfants cherchent quelque chose dans l'herbe haute",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "6d6bb576350e7e9e",
+    "ratio": "16:9",
+    "largeurs": [
+      640,
+      1280,
+      1920
+    ],
+    "mobile": {
+      "ratio": "9:16",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "50% 43%"
+    },
+    "cadrage": "52% 50%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": "droite",
+    "recadrage": {
+      "left": 0,
+      "top": 173,
+      "width": 2000,
+      "height": 1125,
+      "source": [
+        2000,
+        1500
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "ateliers-ouverture-640.webp",
+      "ateliers-ouverture-1280.webp",
+      "ateliers-ouverture-1920.webp",
+      "ateliers-ouverture-mobile-640.webp",
+      "ateliers-ouverture-mobile-1080.webp"
+    ],
+    "poids": {
+      "ateliers-ouverture-640.webp": 71362,
+      "ateliers-ouverture-1280.webp": 279558,
+      "ateliers-ouverture-1920.webp": 383248,
+      "ateliers-ouverture-mobile-640.webp": 264594,
+      "ateliers-ouverture-mobile-1080.webp": 439160
+    },
+    "media": "c.media({ nom: 'ateliers-ouverture', alt: \"Élise et des enfants cherchent quelque chose dans l'herbe haute\", cadrage: '52% 50%', cadrageMobile: '50% 43%', sizes: '100vw', priorite: true })"
+  },
+  "apres-ecole": {
+    "nom": "apres-ecole",
+    "source": "recu/rencontrons-nous.jpg",
+    "role": "carte-service",
+    "alt": "Trois enfants jouent aux cartes sur une table en bois",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "9f26b8436b5143c5",
+    "ratio": "3:2",
+    "largeurs": [
+      480,
+      640,
+      1168
+    ],
+    "mobile": null,
+    "cadrage": "51% 50%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 98.5
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.2,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 2000,
+      "height": 1333,
+      "source": [
+        2000,
+        1500
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "apres-ecole-480.webp",
+      "apres-ecole-640.webp",
+      "apres-ecole-1168.webp"
+    ],
+    "poids": {
+      "apres-ecole-480.webp": 25118,
+      "apres-ecole-640.webp": 40386,
+      "apres-ecole-1168.webp": 104344
+    },
+    "media": "c.media({ nom: 'apres-ecole', alt: \"Trois enfants jouent aux cartes sur une table en bois\", cadrage: '51% 50%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '3 / 2' })"
+  },
+  "cours-particuliers": {
+    "nom": "cours-particuliers",
+    "source": "recu/cours-particuliers-domicile.jpg",
+    "role": "carte-service",
+    "alt": "Un enfant tient une feuille au-dessus des fougères",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "7daee734765ded35",
+    "ratio": "3:2",
+    "largeurs": [
+      480,
+      640,
+      1168
+    ],
+    "mobile": null,
+    "cadrage": "40% 52%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 95.8,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.26,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 1000,
+      "width": 1500,
+      "height": 1000,
+      "source": [
+        1500,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "cours-particuliers-480.webp",
+      "cours-particuliers-640.webp",
+      "cours-particuliers-1168.webp"
+    ],
+    "poids": {
+      "cours-particuliers-480.webp": 35532,
+      "cours-particuliers-640.webp": 56116,
+      "cours-particuliers-1168.webp": 134962
+    },
+    "media": "c.media({ nom: 'cours-particuliers', alt: \"Un enfant tient une feuille au-dessus des fougères\", cadrage: '40% 52%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '3 / 2' })"
+  },
+  "apres-midi": {
+    "nom": "apres-midi",
+    "source": "recu/bricoler-2.jpg",
+    "role": "carte-service",
+    "alt": "Des enfants rassemblent des branches dans le sous-bois",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "5a7a9288b2e471ee",
+    "ratio": "3:2",
+    "largeurs": [
+      480,
+      640,
+      1168
+    ],
+    "mobile": null,
+    "cadrage": "49% 62%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 96.9,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 167,
+      "width": 2000,
+      "height": 1333,
+      "source": [
+        2000,
+        1500
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "apres-midi-480.webp",
+      "apres-midi-640.webp",
+      "apres-midi-1168.webp"
+    ],
+    "poids": {
+      "apres-midi-480.webp": 68118,
+      "apres-midi-640.webp": 122774,
+      "apres-midi-1168.webp": 303382
+    },
+    "media": "c.media({ nom: 'apres-midi', alt: \"Des enfants rassemblent des branches dans le sous-bois\", cadrage: '49% 62%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '3 / 2' })"
+  },
+  "programme-toussaint": {
+    "nom": "programme-toussaint",
+    "source": "recu/jouer-apprendre-naturellement-35.png",
+    "role": "vignette",
+    "alt": "Affiche du programme des ateliers du 27 au 30 octobre 2026",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "7e69f972ee4f6973",
+    "ratio": "original",
+    "largeurs": [
+      480,
+      640,
+      1280
+    ],
+    "mobile": null,
+    "cadrage": "49% 51%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.04,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.01,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.01,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1414,
+      "height": 2000,
+      "source": [
+        1414,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "programme-toussaint-480.webp",
+      "programme-toussaint-640.webp",
+      "programme-toussaint-1280.webp"
+    ],
+    "poids": {
+      "programme-toussaint-480.webp": 27910,
+      "programme-toussaint-640.webp": 39224,
+      "programme-toussaint-1280.webp": 87776
+    },
+    "media": "c.media({ nom: 'programme-toussaint', alt: \"Affiche du programme des ateliers du 27 au 30 octobre 2026\", cadrage: '49% 51%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: 'original' })"
+  },
+  "affiche-octobre": {
+    "nom": "affiche-octobre",
+    "source": "recu/jouer-apprendre-naturellement-36.png",
+    "role": "vignette",
+    "alt": "Affiche des ateliers nature à Metzeral, octobre 2026",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "6c3a0d5fb509be9e",
+    "ratio": "original",
+    "largeurs": [
+      480,
+      640,
+      1280
+    ],
+    "mobile": null,
+    "cadrage": "48% 52%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 95.7,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "clair"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1414,
+      "height": 2000,
+      "source": [
+        1414,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "affiche-octobre-480.webp",
+      "affiche-octobre-640.webp",
+      "affiche-octobre-1280.webp"
+    ],
+    "poids": {
+      "affiche-octobre-480.webp": 71290,
+      "affiche-octobre-640.webp": 108564,
+      "affiche-octobre-1280.webp": 273048
+    },
+    "media": "c.media({ nom: 'affiche-octobre', alt: \"Affiche des ateliers nature à Metzeral, octobre 2026\", cadrage: '48% 52%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: 'original' })"
+  },
+  "qui-ouverture": {
+    "nom": "qui-ouverture",
+    "source": "recu/suis-je.jpg",
+    "role": "ouverture",
+    "alt": "Élise Leclercq en doudoune sur un sommet, sous un ciel d'orage",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "971908663258a051",
+    "ratio": "16:9",
+    "largeurs": [
+      640,
+      1280,
+      1920
+    ],
+    "mobile": {
+      "ratio": "9:16",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "50% 27%"
+    },
+    "cadrage": "50% 50%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 95.7,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.16,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": "gauche",
+    "recadrage": {
+      "left": 0,
+      "top": 141,
+      "width": 1418,
+      "height": 798,
+      "source": [
+        1418,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,35 fois (source de 1418 px après recadrage)",
+      "recadrage fort : 40 % de l'image gardée"
+    ],
+    "fichiers": [
+      "qui-ouverture-640.webp",
+      "qui-ouverture-1280.webp",
+      "qui-ouverture-1920.webp",
+      "qui-ouverture-mobile-640.webp",
+      "qui-ouverture-mobile-1080.webp"
+    ],
+    "poids": {
+      "qui-ouverture-640.webp": 16684,
+      "qui-ouverture-1280.webp": 41424,
+      "qui-ouverture-1920.webp": 69716,
+      "qui-ouverture-mobile-640.webp": 85366,
+      "qui-ouverture-mobile-1080.webp": 169718
+    },
+    "media": "c.media({ nom: 'qui-ouverture', alt: \"Élise Leclercq en doudoune sur un sommet, sous un ciel d'orage\", cadrageMobile: '50% 27%', sizes: '100vw', priorite: true })"
+  },
+  "chien-sentier": {
+    "nom": "chien-sentier",
+    "source": "recu/bricoler.jpg",
+    "role": "carte-service",
+    "alt": "Un enfant marche dans le sous-bois, un chien sur le sentier",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "64765c9214ee5dc1",
+    "ratio": "4:5",
+    "largeurs": [
+      480,
+      640,
+      1168
+    ],
+    "mobile": null,
+    "cadrage": "65% 36%",
+    "sujet": {
+      "x": 12.5,
+      "y": 0,
+      "l": 87.5,
+      "h": 93.3
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.13,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.13,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.01,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1500,
+      "height": 1875,
+      "source": [
+        1500,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "chien-sentier-480.webp",
+      "chien-sentier-640.webp",
+      "chien-sentier-1168.webp"
+    ],
+    "poids": {
+      "chien-sentier-480.webp": 52368,
+      "chien-sentier-640.webp": 75310,
+      "chien-sentier-1168.webp": 154654
+    },
+    "media": "c.media({ nom: 'chien-sentier', alt: \"Un enfant marche dans le sous-bois, un chien sur le sentier\", cadrage: '65% 36%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '4 / 5' })"
+  },
+  "photos-ouverture": {
+    "nom": "photos-ouverture",
+    "source": "recu/prendre-hauteur.jpg",
+    "role": "ouverture",
+    "alt": "Des enfants assis sur un banc face aux montagnes",
+    "grok": false,
+    "mention": null,
+    "beaute": 5,
+    "empreinte": "5661b5ea94e1af16",
+    "ratio": "16:9",
+    "largeurs": [
+      640,
+      1280,
+      1920
+    ],
+    "mobile": {
+      "ratio": "9:16",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "50% 61%"
+    },
+    "cadrage": "50% 48%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.41,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.03,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": "bas",
+    "recadrage": {
+      "left": 0,
+      "top": 375,
+      "width": 2000,
+      "height": 1125,
+      "source": [
+        2000,
+        1500
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "photos-ouverture-640.webp",
+      "photos-ouverture-1280.webp",
+      "photos-ouverture-1920.webp",
+      "photos-ouverture-mobile-640.webp",
+      "photos-ouverture-mobile-1080.webp"
+    ],
+    "poids": {
+      "photos-ouverture-640.webp": 54734,
+      "photos-ouverture-1280.webp": 204802,
+      "photos-ouverture-1920.webp": 302270,
+      "photos-ouverture-mobile-640.webp": 96558,
+      "photos-ouverture-mobile-1080.webp": 192546
+    },
+    "media": "c.media({ nom: 'photos-ouverture', alt: \"Des enfants assis sur un banc face aux montagnes\", cadrage: '50% 48%', cadrageMobile: '50% 61%', sizes: '100vw', priorite: true })"
+  },
+  "galerie-01": {
+    "nom": "galerie-01",
+    "source": "recu/jouer-apprendre-naturellement.jpg",
+    "role": "galerie",
+    "alt": "Le groupe monte un pré en file, les montagnes derrière",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "e5c8cc3ecde00d55",
+    "ratio": "original",
+    "largeurs": [
+      480,
+      640,
+      960
+    ],
+    "mobile": null,
+    "cadrage": "52% 54%",
+    "sujet": {
+      "x": 0,
+      "y": 3.1,
+      "l": 100,
+      "h": 96.9
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.48,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.16,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.07,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1500,
+      "height": 2000,
+      "source": [
+        1500,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "galerie-01-480.webp",
+      "galerie-01-640.webp",
+      "galerie-01-960.webp"
+    ],
+    "poids": {
+      "galerie-01-480.webp": 66196,
+      "galerie-01-640.webp": 124502,
+      "galerie-01-960.webp": 293450
+    },
+    "media": "c.media({ nom: 'galerie-01', alt: \"Le groupe monte un pré en file, les montagnes derrière\", cadrage: '52% 54%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: 'original' })"
+  },
+  "galerie-02": {
+    "nom": "galerie-02",
+    "source": "recu/jouer-apprendre-naturellement-2.jpg",
+    "role": "galerie",
+    "alt": "Un enfant debout sur un rocher au bord d'une rivière",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "7770e0a26cf2d148",
+    "ratio": "original",
+    "largeurs": [
+      480,
+      640,
+      960
+    ],
+    "mobile": null,
+    "cadrage": "53% 37%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1500,
+      "height": 2000,
+      "source": [
+        1500,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "galerie-02-480.webp",
+      "galerie-02-640.webp",
+      "galerie-02-960.webp"
+    ],
+    "poids": {
+      "galerie-02-480.webp": 95384,
+      "galerie-02-640.webp": 169508,
+      "galerie-02-960.webp": 295556
+    },
+    "media": "c.media({ nom: 'galerie-02', alt: \"Un enfant debout sur un rocher au bord d'une rivière\", cadrage: '53% 37%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: 'original' })"
+  },
+  "galerie-03": {
+    "nom": "galerie-03",
+    "source": "recu/jouer-apprendre-naturellement-3.png",
+    "role": "galerie",
+    "alt": "Un enfant accroupi dans le sous-bois",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "fbb02799338ad5e7",
+    "ratio": "original",
+    "largeurs": [
+      480,
+      640,
+      960
+    ],
+    "mobile": null,
+    "cadrage": "52% 69%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1500,
+      "height": 2000,
+      "source": [
+        1500,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "galerie-03-480.webp",
+      "galerie-03-640.webp",
+      "galerie-03-960.webp"
+    ],
+    "poids": {
+      "galerie-03-480.webp": 126000,
+      "galerie-03-640.webp": 219490,
+      "galerie-03-960.webp": 318702
+    },
+    "media": "c.media({ nom: 'galerie-03', alt: \"Un enfant accroupi dans le sous-bois\", cadrage: '52% 69%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: 'original' })"
+  },
+  "galerie-04": {
+    "nom": "galerie-04",
+    "source": "recu/jouer-apprendre-naturellement-4.png",
+    "role": "galerie",
+    "alt": "Une fillette en rose marche sur un chemin enneigé",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "9d1b05a0bce6d49b",
+    "ratio": "original",
+    "largeurs": [
+      480,
+      640,
+      960
+    ],
+    "mobile": null,
+    "cadrage": "48% 48%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 96.9
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1500,
+      "height": 2000,
+      "source": [
+        1500,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "galerie-04-480.webp",
+      "galerie-04-640.webp",
+      "galerie-04-960.webp"
+    ],
+    "poids": {
+      "galerie-04-480.webp": 96702,
+      "galerie-04-640.webp": 170234,
+      "galerie-04-960.webp": 291120
+    },
+    "media": "c.media({ nom: 'galerie-04', alt: \"Une fillette en rose marche sur un chemin enneigé\", cadrage: '48% 48%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: 'original' })"
+  },
+  "galerie-05": {
+    "nom": "galerie-05",
+    "source": "recu/jouer-apprendre-naturellement-5.png",
+    "role": "galerie",
+    "alt": "Des pieds nus dans un ruisseau, entre les herbes",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "14cffa22da9dadfd",
+    "ratio": "original",
+    "largeurs": [
+      480,
+      640,
+      960
+    ],
+    "mobile": null,
+    "cadrage": "53% 50%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1500,
+      "height": 2000,
+      "source": [
+        1500,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "galerie-05-480.webp",
+      "galerie-05-640.webp",
+      "galerie-05-960.webp"
+    ],
+    "poids": {
+      "galerie-05-480.webp": 127682,
+      "galerie-05-640.webp": 220322,
+      "galerie-05-960.webp": 337894
+    },
+    "media": "c.media({ nom: 'galerie-05', alt: \"Des pieds nus dans un ruisseau, entre les herbes\", cadrage: '53% 50%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: 'original' })"
+  },
+  "galerie-06": {
+    "nom": "galerie-06",
+    "source": "recu/jouer-apprendre-naturellement-6.png",
+    "role": "galerie",
+    "alt": "Des enfants avec leur sac à dos sur un sentier",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "d59a382deb86b24a",
+    "ratio": "original",
+    "largeurs": [
+      480,
+      640,
+      960
+    ],
+    "mobile": null,
+    "cadrage": "51% 43%",
+    "sujet": {
+      "x": 20.8,
+      "y": 0,
+      "l": 79.2,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.1,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.02,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1500,
+      "height": 2000,
+      "source": [
+        1500,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "galerie-06-480.webp",
+      "galerie-06-640.webp",
+      "galerie-06-960.webp"
+    ],
+    "poids": {
+      "galerie-06-480.webp": 122852,
+      "galerie-06-640.webp": 209348,
+      "galerie-06-960.webp": 305890
+    },
+    "media": "c.media({ nom: 'galerie-06', alt: \"Des enfants avec leur sac à dos sur un sentier\", cadrage: '51% 43%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: 'original' })"
+  },
+  "galerie-07": {
+    "nom": "galerie-07",
+    "source": "recu/jouer-apprendre-naturellement-8.jpg",
+    "role": "galerie",
+    "alt": "Des enfants grimpent dans un arbre",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "e9412ad7007dae0a",
+    "ratio": "original",
+    "largeurs": [
+      480,
+      640,
+      960
+    ],
+    "mobile": null,
+    "cadrage": "37% 35%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 93.8
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1500,
+      "height": 2000,
+      "source": [
+        1500,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "galerie-07-480.webp",
+      "galerie-07-640.webp",
+      "galerie-07-960.webp"
+    ],
+    "poids": {
+      "galerie-07-480.webp": 87610,
+      "galerie-07-640.webp": 149258,
+      "galerie-07-960.webp": 302590
+    },
+    "media": "c.media({ nom: 'galerie-07', alt: \"Des enfants grimpent dans un arbre\", cadrage: '37% 35%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: 'original' })"
+  },
+  "galerie-08": {
+    "nom": "galerie-08",
+    "source": "recu/jouer-apprendre-naturellement-31.jpg",
+    "role": "galerie",
+    "alt": "Un pré en pente, un panneau de bois et le groupe au loin",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "4073c4c39cfa3ebd",
+    "ratio": "original",
+    "largeurs": [
+      480,
+      640,
+      960
+    ],
+    "mobile": null,
+    "cadrage": "47% 43%",
+    "sujet": {
+      "x": 3.1,
+      "y": 0,
+      "l": 96.9,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.3,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 2000,
+      "height": 1500,
+      "source": [
+        2000,
+        1500
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "galerie-08-480.webp",
+      "galerie-08-640.webp",
+      "galerie-08-960.webp"
+    ],
+    "poids": {
+      "galerie-08-480.webp": 46680,
+      "galerie-08-640.webp": 85368,
+      "galerie-08-960.webp": 195496
+    },
+    "media": "c.media({ nom: 'galerie-08', alt: \"Un pré en pente, un panneau de bois et le groupe au loin\", cadrage: '47% 43%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: 'original' })"
+  },
+  "galerie-09": {
+    "nom": "galerie-09",
+    "source": "recu/jouer-apprendre-naturellement-32.jpg",
+    "role": "galerie",
+    "alt": "Une carte de randonnée tenue à la main",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "1fa8ddfd562715fa",
+    "ratio": "original",
+    "largeurs": [
+      480,
+      640,
+      960
+    ],
+    "mobile": null,
+    "cadrage": "53% 55%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1500,
+      "height": 2000,
+      "source": [
+        1500,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "galerie-09-480.webp",
+      "galerie-09-640.webp",
+      "galerie-09-960.webp"
+    ],
+    "poids": {
+      "galerie-09-480.webp": 101042,
+      "galerie-09-640.webp": 178680,
+      "galerie-09-960.webp": 287666
+    },
+    "media": "c.media({ nom: 'galerie-09', alt: \"Une carte de randonnée tenue à la main\", cadrage: '53% 55%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: 'original' })"
+  },
+  "galerie-10": {
+    "nom": "galerie-10",
+    "source": "recu/jouer-apprendre-naturellement-33.jpg",
+    "role": "galerie",
+    "alt": "Un sous-bois de sapins, un hamac entre deux troncs",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "d8ecf5ed0e7f46e3",
+    "ratio": "original",
+    "largeurs": [
+      480,
+      640,
+      960
+    ],
+    "mobile": null,
+    "cadrage": "54% 47%",
+    "sujet": {
+      "x": 3.1,
+      "y": 0,
+      "l": 93.8,
+      "h": 95.8
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 2000,
+      "height": 1472,
+      "source": [
+        2000,
+        1472
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "galerie-10-480.webp",
+      "galerie-10-640.webp",
+      "galerie-10-960.webp"
+    ],
+    "poids": {
+      "galerie-10-480.webp": 64462,
+      "galerie-10-640.webp": 122430,
+      "galerie-10-960.webp": 281822
+    },
+    "media": "c.media({ nom: 'galerie-10', alt: \"Un sous-bois de sapins, un hamac entre deux troncs\", cadrage: '54% 47%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: 'original' })"
+  },
+  "galerie-11": {
+    "nom": "galerie-11",
+    "source": "recu/prendre-hauteur-2.jpg",
+    "role": "galerie",
+    "alt": "Des enfants grimpent sur des branches",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "99c8b0269874e99b",
+    "ratio": "original",
+    "largeurs": [
+      480,
+      640,
+      960
+    ],
+    "mobile": null,
+    "cadrage": "43% 49%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1500,
+      "height": 2000,
+      "source": [
+        1500,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "galerie-11-480.webp",
+      "galerie-11-640.webp",
+      "galerie-11-960.webp"
+    ],
+    "poids": {
+      "galerie-11-480.webp": 106060,
+      "galerie-11-640.webp": 184204,
+      "galerie-11-960.webp": 292406
+    },
+    "media": "c.media({ nom: 'galerie-11', alt: \"Des enfants grimpent sur des branches\", cadrage: '43% 49%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: 'original' })"
+  },
+  "galerie-12": {
+    "nom": "galerie-12",
+    "source": "recu/prendre-hauteur-3.jpg",
+    "role": "galerie",
+    "alt": "Une cabane de branches entre les troncs",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "500d1ec005f504eb",
+    "ratio": "original",
+    "largeurs": [
+      480,
+      640,
+      960
+    ],
+    "mobile": null,
+    "cadrage": "45% 43%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 2000,
+      "height": 1125,
+      "source": [
+        2000,
+        1125
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "galerie-12-480.webp",
+      "galerie-12-640.webp",
+      "galerie-12-960.webp"
+    ],
+    "poids": {
+      "galerie-12-480.webp": 44498,
+      "galerie-12-640.webp": 79836,
+      "galerie-12-960.webp": 174564
+    },
+    "media": "c.media({ nom: 'galerie-12', alt: \"Une cabane de branches entre les troncs\", cadrage: '45% 43%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: 'original' })"
+  },
+  "galerie-13": {
+    "nom": "galerie-13",
+    "source": "recu/prendre-hauteur-4.jpg",
+    "role": "galerie",
+    "alt": "Une cabane de branches dressée contre un arbre",
+    "grok": false,
+    "mention": null,
+    "beaute": 2,
+    "empreinte": "b29f97548a150505",
+    "ratio": "original",
+    "largeurs": [
+      480,
+      640,
+      960
+    ],
+    "mobile": null,
+    "cadrage": "60% 42%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 768,
+      "height": 1024,
+      "source": [
+        768,
+        1024
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "768 px de large"
+    ],
+    "avertissements": [
+      "agrandie 1,25 fois (source de 768 px après recadrage)"
+    ],
+    "fichiers": [
+      "galerie-13-480.webp",
+      "galerie-13-640.webp",
+      "galerie-13-960.webp"
+    ],
+    "poids": {
+      "galerie-13-480.webp": 89034,
+      "galerie-13-640.webp": 141900,
+      "galerie-13-960.webp": 228304
+    },
+    "media": "c.media({ nom: 'galerie-13', alt: \"Une cabane de branches dressée contre un arbre\", cadrage: '60% 42%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: 'original' })"
+  },
+  "galerie-14": {
+    "nom": "galerie-14",
+    "source": "recu/prendre-hauteur-5.jpg",
+    "role": "galerie",
+    "alt": "Les murs d'une cabane faits de branches serrées",
+    "grok": false,
+    "mention": null,
+    "beaute": 2,
+    "empreinte": "1306fb27d85d7d65",
+    "ratio": "original",
+    "largeurs": [
+      480,
+      640,
+      960
+    ],
+    "mobile": null,
+    "cadrage": "45% 49%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 768,
+      "height": 1024,
+      "source": [
+        768,
+        1024
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "768 px de large"
+    ],
+    "avertissements": [
+      "agrandie 1,25 fois (source de 768 px après recadrage)"
+    ],
+    "fichiers": [
+      "galerie-14-480.webp",
+      "galerie-14-640.webp",
+      "galerie-14-960.webp"
+    ],
+    "poids": {
+      "galerie-14-480.webp": 128944,
+      "galerie-14-640.webp": 219606,
+      "galerie-14-960.webp": 305858
+    },
+    "media": "c.media({ nom: 'galerie-14', alt: \"Les murs d'une cabane faits de branches serrées\", cadrage: '45% 49%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: 'original' })"
+  },
+  "galerie-15": {
+    "nom": "galerie-15",
+    "source": "recu/prendre-hauteur-6.jpg",
+    "role": "galerie",
+    "alt": "Une cabane de branches sous les sapins",
+    "grok": false,
+    "mention": null,
+    "beaute": 2,
+    "empreinte": "03c1746bcf6f9497",
+    "ratio": "original",
+    "largeurs": [
+      480,
+      640,
+      960
+    ],
+    "mobile": null,
+    "cadrage": "48% 46%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 96.9
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 768,
+      "height": 1024,
+      "source": [
+        768,
+        1024
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "768 px de large"
+    ],
+    "avertissements": [
+      "agrandie 1,25 fois (source de 768 px après recadrage)"
+    ],
+    "fichiers": [
+      "galerie-15-480.webp",
+      "galerie-15-640.webp",
+      "galerie-15-960.webp"
+    ],
+    "poids": {
+      "galerie-15-480.webp": 124904,
+      "galerie-15-640.webp": 217658,
+      "galerie-15-960.webp": 293202
+    },
+    "media": "c.media({ nom: 'galerie-15', alt: \"Une cabane de branches sous les sapins\", cadrage: '48% 46%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: 'original' })"
+  },
+  "galerie-16": {
+    "nom": "galerie-16",
+    "source": "recu/prendre-hauteur-7.jpg",
+    "role": "galerie",
+    "alt": "Une paroi de cabane en branches au-dessus d'un rocher moussu",
+    "grok": false,
+    "mention": null,
+    "beaute": 2,
+    "empreinte": "dc23517ad05adfb7",
+    "ratio": "original",
+    "largeurs": [
+      480,
+      640,
+      960
+    ],
+    "mobile": null,
+    "cadrage": "51% 36%",
+    "sujet": {
+      "x": 4.2,
+      "y": 0,
+      "l": 95.8,
+      "h": 96.9
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 768,
+      "height": 1024,
+      "source": [
+        768,
+        1024
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "768 px de large"
+    ],
+    "avertissements": [
+      "agrandie 1,25 fois (source de 768 px après recadrage)"
+    ],
+    "fichiers": [
+      "galerie-16-480.webp",
+      "galerie-16-640.webp",
+      "galerie-16-960.webp"
+    ],
+    "poids": {
+      "galerie-16-480.webp": 121658,
+      "galerie-16-640.webp": 210584,
+      "galerie-16-960.webp": 300070
+    },
+    "media": "c.media({ nom: 'galerie-16', alt: \"Une paroi de cabane en branches au-dessus d'un rocher moussu\", cadrage: '51% 36%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: 'original' })"
+  },
+  "galerie-17": {
+    "nom": "galerie-17",
+    "source": "recu/prendre-hauteur-8.jpg",
+    "role": "galerie",
+    "alt": "Une cabane avec un manteau suspendu et un chien couché",
+    "grok": false,
+    "mention": null,
+    "beaute": 2,
+    "empreinte": "65b243d86c8730ca",
+    "ratio": "original",
+    "largeurs": [
+      480,
+      640,
+      960
+    ],
+    "mobile": null,
+    "cadrage": "59% 42%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1024,
+      "height": 768,
+      "source": [
+        1024,
+        768
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "1024 px de large"
+    ],
+    "avertissements": [],
+    "fichiers": [
+      "galerie-17-480.webp",
+      "galerie-17-640.webp",
+      "galerie-17-960.webp"
+    ],
+    "poids": {
+      "galerie-17-480.webp": 64964,
+      "galerie-17-640.webp": 113950,
+      "galerie-17-960.webp": 245146
+    },
+    "media": "c.media({ nom: 'galerie-17', alt: \"Une cabane avec un manteau suspendu et un chien couché\", cadrage: '59% 42%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: 'original' })"
+  },
+  "galerie-18": {
+    "nom": "galerie-18",
+    "source": "recu/prendre-hauteur-9.jpg",
+    "role": "galerie",
+    "alt": "Une grande cabane de branches et de feuillage",
+    "grok": false,
+    "mention": null,
+    "beaute": 2,
+    "empreinte": "ced1c8dce042a022",
+    "ratio": "original",
+    "largeurs": [
+      480,
+      640,
+      960
+    ],
+    "mobile": null,
+    "cadrage": "48% 46%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1024,
+      "height": 768,
+      "source": [
+        1024,
+        768
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "1024 px de large"
+    ],
+    "avertissements": [],
+    "fichiers": [
+      "galerie-18-480.webp",
+      "galerie-18-640.webp",
+      "galerie-18-960.webp"
+    ],
+    "poids": {
+      "galerie-18-480.webp": 74590,
+      "galerie-18-640.webp": 129484,
+      "galerie-18-960.webp": 272660
+    },
+    "media": "c.media({ nom: 'galerie-18', alt: \"Une grande cabane de branches et de feuillage\", cadrage: '48% 46%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: 'original' })"
+  },
+  "galerie-19": {
+    "nom": "galerie-19",
+    "source": "recu/jouer-apprendre-naturellement-7.jpg",
+    "role": "galerie",
+    "alt": "Des enfants rient à la fenêtre de leur cabane",
+    "grok": false,
+    "mention": null,
+    "beaute": 2,
+    "empreinte": "f6f3f8fb1d3a0048",
+    "ratio": "original",
+    "largeurs": [
+      480,
+      640,
+      960
+    ],
+    "mobile": null,
+    "cadrage": "52% 50%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 768,
+      "height": 1024,
+      "source": [
+        768,
+        1024
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "768 px de large"
+    ],
+    "avertissements": [
+      "agrandie 1,25 fois (source de 768 px après recadrage)"
+    ],
+    "fichiers": [
+      "galerie-19-480.webp",
+      "galerie-19-640.webp",
+      "galerie-19-960.webp"
+    ],
+    "poids": {
+      "galerie-19-480.webp": 120774,
+      "galerie-19-640.webp": 201658,
+      "galerie-19-960.webp": 289610
+    },
+    "media": "c.media({ nom: 'galerie-19', alt: \"Des enfants rient à la fenêtre de leur cabane\", cadrage: '52% 50%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: 'original' })"
+  },
+  "galerie-20": {
+    "nom": "galerie-20",
+    "source": "recu/bricoler.jpg",
+    "role": "galerie",
+    "alt": "Un enfant marche dans le sous-bois, un chien sur le sentier",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "33d72092e99e3cb7",
+    "ratio": "original",
+    "largeurs": [
+      480,
+      640,
+      960
+    ],
+    "mobile": null,
+    "cadrage": "65% 34%",
+    "sujet": {
+      "x": 12.5,
+      "y": 0,
+      "l": 87.5,
+      "h": 87.5
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.13,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.13,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.01,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1500,
+      "height": 2000,
+      "source": [
+        1500,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "galerie-20-480.webp",
+      "galerie-20-640.webp",
+      "galerie-20-960.webp"
+    ],
+    "poids": {
+      "galerie-20-480.webp": 53804,
+      "galerie-20-640.webp": 77664,
+      "galerie-20-960.webp": 127318
+    },
+    "media": "c.media({ nom: 'galerie-20', alt: \"Un enfant marche dans le sous-bois, un chien sur le sentier\", cadrage: '65% 34%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: 'original' })"
+  },
+  "galerie-21": {
+    "nom": "galerie-21",
+    "source": "recu/bricoler-2.jpg",
+    "role": "galerie",
+    "alt": "Des enfants rassemblent des branches",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "ad98051174c25bbb",
+    "ratio": "original",
+    "largeurs": [
+      480,
+      640,
+      960
+    ],
+    "mobile": null,
+    "cadrage": "49% 66%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 96.9,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 2000,
+      "height": 1500,
+      "source": [
+        2000,
+        1500
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "galerie-21-480.webp",
+      "galerie-21-640.webp",
+      "galerie-21-960.webp"
+    ],
+    "poids": {
+      "galerie-21-480.webp": 76162,
+      "galerie-21-640.webp": 139066,
+      "galerie-21-960.webp": 269912
+    },
+    "media": "c.media({ nom: 'galerie-21', alt: \"Des enfants rassemblent des branches\", cadrage: '49% 66%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: 'original' })"
+  },
+  "galerie-22": {
+    "nom": "galerie-22",
+    "source": "recu/bricoler-3.jpg",
+    "role": "galerie",
+    "alt": "Une fillette assemble un chevalet de bois",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "738e2828365cf383",
+    "ratio": "original",
+    "largeurs": [
+      480,
+      640,
+      960
+    ],
+    "mobile": null,
+    "cadrage": "43% 60%",
+    "sujet": {
+      "x": 12.5,
+      "y": 16.7,
+      "l": 84.4,
+      "h": 83.3
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.19,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.07,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.03,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 2000,
+      "height": 1500,
+      "source": [
+        2000,
+        1500
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "galerie-22-480.webp",
+      "galerie-22-640.webp",
+      "galerie-22-960.webp"
+    ],
+    "poids": {
+      "galerie-22-480.webp": 54368,
+      "galerie-22-640.webp": 99566,
+      "galerie-22-960.webp": 227248
+    },
+    "media": "c.media({ nom: 'galerie-22', alt: \"Une fillette assemble un chevalet de bois\", cadrage: '43% 60%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: 'original' })"
+  },
+  "galerie-23": {
+    "nom": "galerie-23",
+    "source": "recu/bricoler-4.jpg",
+    "role": "galerie",
+    "alt": "Deux enfants travaillent des bâtons au sol",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "b778c7e6cd1d5c50",
+    "ratio": "original",
+    "largeurs": [
+      480,
+      640,
+      960
+    ],
+    "mobile": null,
+    "cadrage": "53% 50%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1500,
+      "height": 2000,
+      "source": [
+        1500,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "galerie-23-480.webp",
+      "galerie-23-640.webp",
+      "galerie-23-960.webp"
+    ],
+    "poids": {
+      "galerie-23-480.webp": 91836,
+      "galerie-23-640.webp": 151098,
+      "galerie-23-960.webp": 288218
+    },
+    "media": "c.media({ nom: 'galerie-23', alt: \"Deux enfants travaillent des bâtons au sol\", cadrage: '53% 50%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: 'original' })"
+  },
+  "galerie-24": {
+    "nom": "galerie-24",
+    "source": "recu/bricoler-5.jpg",
+    "role": "galerie",
+    "alt": "Un enfant dans une forêt de rochers moussus",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "26e960b714c6bc09",
+    "ratio": "original",
+    "largeurs": [
+      480,
+      640,
+      960
+    ],
+    "mobile": null,
+    "cadrage": "44% 54%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1500,
+      "height": 2000,
+      "source": [
+        1500,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "galerie-24-480.webp",
+      "galerie-24-640.webp",
+      "galerie-24-960.webp"
+    ],
+    "poids": {
+      "galerie-24-480.webp": 103972,
+      "galerie-24-640.webp": 171374,
+      "galerie-24-960.webp": 271352
+    },
+    "media": "c.media({ nom: 'galerie-24', alt: \"Un enfant dans une forêt de rochers moussus\", cadrage: '44% 54%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: 'original' })"
+  },
+  "galerie-25": {
+    "nom": "galerie-25",
+    "source": "recu/bricoler-6.jpg",
+    "role": "galerie",
+    "alt": "Deux enfants en bonnet penchés sur un ouvrage",
+    "grok": false,
+    "mention": null,
+    "beaute": 2,
+    "empreinte": "dfb09f5a6febbb30",
+    "ratio": "original",
+    "largeurs": [
+      480,
+      640,
+      960
+    ],
+    "mobile": null,
+    "cadrage": "43% 48%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.14,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 768,
+      "height": 1024,
+      "source": [
+        768,
+        1024
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "768 px de large"
+    ],
+    "avertissements": [
+      "agrandie 1,25 fois (source de 768 px après recadrage)"
+    ],
+    "fichiers": [
+      "galerie-25-480.webp",
+      "galerie-25-640.webp",
+      "galerie-25-960.webp"
+    ],
+    "poids": {
+      "galerie-25-480.webp": 76432,
+      "galerie-25-640.webp": 124644,
+      "galerie-25-960.webp": 207218
+    },
+    "media": "c.media({ nom: 'galerie-25', alt: \"Deux enfants en bonnet penchés sur un ouvrage\", cadrage: '43% 48%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: 'original' })"
+  },
+  "galerie-26": {
+    "nom": "galerie-26",
+    "source": "recu/marcher-2.jpg",
+    "role": "galerie",
+    "alt": "Des enfants marchent sur un chemin enneigé",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "20ad418813e406ae",
+    "ratio": "original",
+    "largeurs": [
+      480,
+      640,
+      960
+    ],
+    "mobile": null,
+    "cadrage": "56% 54%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 2000,
+      "height": 1500,
+      "source": [
+        2000,
+        1500
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "galerie-26-480.webp",
+      "galerie-26-640.webp",
+      "galerie-26-960.webp"
+    ],
+    "poids": {
+      "galerie-26-480.webp": 59504,
+      "galerie-26-640.webp": 109272,
+      "galerie-26-960.webp": 245514
+    },
+    "media": "c.media({ nom: 'galerie-26', alt: \"Des enfants marchent sur un chemin enneigé\", cadrage: '56% 54%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: 'original' })"
+  },
+  "galerie-27": {
+    "nom": "galerie-27",
+    "source": "recu/marcher-3.jpg",
+    "role": "galerie",
+    "alt": "Un enfant cherche avec une loupe dans l'ail des ours",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "c8b7f79de6f15ef9",
+    "ratio": "original",
+    "largeurs": [
+      480,
+      640,
+      960
+    ],
+    "mobile": null,
+    "cadrage": "48% 49%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 95.8,
+      "h": 96.9
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1500,
+      "height": 2000,
+      "source": [
+        1500,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "galerie-27-480.webp",
+      "galerie-27-640.webp",
+      "galerie-27-960.webp"
+    ],
+    "poids": {
+      "galerie-27-480.webp": 63910,
+      "galerie-27-640.webp": 92888,
+      "galerie-27-960.webp": 155374
+    },
+    "media": "c.media({ nom: 'galerie-27', alt: \"Un enfant cherche avec une loupe dans l'ail des ours\", cadrage: '48% 49%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: 'original' })"
+  },
+  "galerie-28": {
+    "nom": "galerie-28",
+    "source": "recu/marcher-4.jpg",
+    "role": "galerie",
+    "alt": "Élise et des enfants explorent l'herbe haute",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "67d1383932c7b1b4",
+    "ratio": "original",
+    "largeurs": [
+      480,
+      640,
+      960
+    ],
+    "mobile": null,
+    "cadrage": "52% 49%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 95.8
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 2000,
+      "height": 1500,
+      "source": [
+        2000,
+        1500
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "galerie-28-480.webp",
+      "galerie-28-640.webp",
+      "galerie-28-960.webp"
+    ],
+    "poids": {
+      "galerie-28-480.webp": 53780,
+      "galerie-28-640.webp": 98276,
+      "galerie-28-960.webp": 221854
+    },
+    "media": "c.media({ nom: 'galerie-28', alt: \"Élise et des enfants explorent l'herbe haute\", cadrage: '52% 49%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: 'original' })"
+  },
+  "galerie-29": {
+    "nom": "galerie-29",
+    "source": "recu/observer.jpg",
+    "role": "galerie",
+    "alt": "Un jeu de société sur la nature posé sur une table en bois",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "2f4f59d2ceb07502",
+    "ratio": "original",
+    "largeurs": [
+      480,
+      640,
+      960
+    ],
+    "mobile": null,
+    "cadrage": "49% 51%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1500,
+      "height": 2000,
+      "source": [
+        1500,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "galerie-29-480.webp",
+      "galerie-29-640.webp",
+      "galerie-29-960.webp"
+    ],
+    "poids": {
+      "galerie-29-480.webp": 107176,
+      "galerie-29-640.webp": 185934,
+      "galerie-29-960.webp": 298508
+    },
+    "media": "c.media({ nom: 'galerie-29', alt: \"Un jeu de société sur la nature posé sur une table en bois\", cadrage: '49% 51%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: 'original' })"
+  },
+  "galerie-30": {
+    "nom": "galerie-30",
+    "source": "recu/observer-2.jpg",
+    "role": "galerie",
+    "alt": "Un enfant en rouge sur un sentier",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "1c5fe3fd8ada4be6",
+    "ratio": "original",
+    "largeurs": [
+      480,
+      640,
+      960
+    ],
+    "mobile": null,
+    "cadrage": "61% 42%",
+    "sujet": {
+      "x": 4.2,
+      "y": 0,
+      "l": 95.8,
+      "h": 96.9
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1500,
+      "height": 2000,
+      "source": [
+        1500,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "galerie-30-480.webp",
+      "galerie-30-640.webp",
+      "galerie-30-960.webp"
+    ],
+    "poids": {
+      "galerie-30-480.webp": 106636,
+      "galerie-30-640.webp": 180438,
+      "galerie-30-960.webp": 286944
+    },
+    "media": "c.media({ nom: 'galerie-30', alt: \"Un enfant en rouge sur un sentier\", cadrage: '61% 42%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: 'original' })"
+  },
+  "galerie-31": {
+    "nom": "galerie-31",
+    "source": "recu/observer-4.jpg",
+    "role": "galerie",
+    "alt": "Un enfant assis dans l'herbe avec un livret",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "09696332cc86d784",
+    "ratio": "original",
+    "largeurs": [
+      480,
+      640,
+      960
+    ],
+    "mobile": null,
+    "cadrage": "44% 65%",
+    "sujet": {
+      "x": 0,
+      "y": 15.6,
+      "l": 100,
+      "h": 84.4
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.12,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.12,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1500,
+      "height": 2000,
+      "source": [
+        1500,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "galerie-31-480.webp",
+      "galerie-31-640.webp",
+      "galerie-31-960.webp"
+    ],
+    "poids": {
+      "galerie-31-480.webp": 72720,
+      "galerie-31-640.webp": 126336,
+      "galerie-31-960.webp": 264040
+    },
+    "media": "c.media({ nom: 'galerie-31', alt: \"Un enfant assis dans l'herbe avec un livret\", cadrage: '44% 65%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: 'original' })"
+  },
+  "galerie-32": {
+    "nom": "galerie-32",
+    "source": "recu/observer-5.jpg",
+    "role": "galerie",
+    "alt": "Des enfants courent dans un pré",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "321ac2b39bd0ac50",
+    "ratio": "original",
+    "largeurs": [
+      480,
+      640,
+      960
+    ],
+    "mobile": null,
+    "cadrage": "44% 58%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1500,
+      "height": 2000,
+      "source": [
+        1500,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "galerie-32-480.webp",
+      "galerie-32-640.webp",
+      "galerie-32-960.webp"
+    ],
+    "poids": {
+      "galerie-32-480.webp": 97650,
+      "galerie-32-640.webp": 177418,
+      "galerie-32-960.webp": 287592
+    },
+    "media": "c.media({ nom: 'galerie-32', alt: \"Des enfants courent dans un pré\", cadrage: '44% 58%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: 'original' })"
+  },
+  "galerie-33": {
+    "nom": "galerie-33",
+    "source": "recu/observer-7.jpg",
+    "role": "galerie",
+    "alt": "Des enfants examinent des feuilles d'automne",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "5535c0f89177ae73",
+    "ratio": "original",
+    "largeurs": [
+      480,
+      640,
+      960
+    ],
+    "mobile": null,
+    "cadrage": "50% 50%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1600,
+      "height": 1200,
+      "source": [
+        1600,
+        1200
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "galerie-33-480.webp",
+      "galerie-33-640.webp",
+      "galerie-33-960.webp"
+    ],
+    "poids": {
+      "galerie-33-480.webp": 63230,
+      "galerie-33-640.webp": 101390,
+      "galerie-33-960.webp": 189788
+    },
+    "media": "c.media({ nom: 'galerie-33', alt: \"Des enfants examinent des feuilles d'automne\", sizes: '(max-width: 760px) 100vw, 50vw', ratio: 'original' })"
+  },
+  "galerie-34": {
+    "nom": "galerie-34",
+    "source": "recu/faire-feu.jpg",
+    "role": "galerie",
+    "alt": "Un feu de bois sous une marmite",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "a034609b142cb963",
+    "ratio": "original",
+    "largeurs": [
+      480,
+      640,
+      960
+    ],
+    "mobile": null,
+    "cadrage": "50% 54%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 2000,
+      "height": 1500,
+      "source": [
+        2000,
+        1500
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "galerie-34-480.webp",
+      "galerie-34-640.webp",
+      "galerie-34-960.webp"
+    ],
+    "poids": {
+      "galerie-34-480.webp": 53904,
+      "galerie-34-640.webp": 93782,
+      "galerie-34-960.webp": 196138
+    },
+    "media": "c.media({ nom: 'galerie-34', alt: \"Un feu de bois sous une marmite\", cadrage: '50% 54%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: 'original' })"
+  },
+  "galerie-35": {
+    "nom": "galerie-35",
+    "source": "recu/faire-feu-2.jpg",
+    "role": "galerie",
+    "alt": "Les enfants autour du feu devant la grange",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "a7bf7995ef430747",
+    "ratio": "original",
+    "largeurs": [
+      480,
+      640,
+      960
+    ],
+    "mobile": null,
+    "cadrage": "59% 38%",
+    "sujet": {
+      "x": 15.6,
+      "y": 0,
+      "l": 78.1,
+      "h": 73.1
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.29,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.27,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.21,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.16,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 2000,
+      "height": 1629,
+      "source": [
+        2000,
+        1629
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "galerie-35-480.webp",
+      "galerie-35-640.webp",
+      "galerie-35-960.webp"
+    ],
+    "poids": {
+      "galerie-35-480.webp": 42760,
+      "galerie-35-640.webp": 71836,
+      "galerie-35-960.webp": 137074
+    },
+    "media": "c.media({ nom: 'galerie-35', alt: \"Les enfants autour du feu devant la grange\", cadrage: '59% 38%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: 'original' })"
+  },
+  "galerie-36": {
+    "nom": "galerie-36",
+    "source": "recu/ecole-dehors-3h.jpg",
+    "role": "galerie",
+    "alt": "Des enfants jouent dans un pré sous les arbres",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "cd1d56af4a6234d4",
+    "ratio": "original",
+    "largeurs": [
+      480,
+      640,
+      960
+    ],
+    "mobile": null,
+    "cadrage": "36% 20%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 79.2,
+      "h": 78.1
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.42,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.32,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1500,
+      "height": 2000,
+      "source": [
+        1500,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "galerie-36-480.webp",
+      "galerie-36-640.webp",
+      "galerie-36-960.webp"
+    ],
+    "poids": {
+      "galerie-36-480.webp": 96014,
+      "galerie-36-640.webp": 169726,
+      "galerie-36-960.webp": 301006
+    },
+    "media": "c.media({ nom: 'galerie-36', alt: \"Des enfants jouent dans un pré sous les arbres\", cadrage: '36% 20%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: 'original' })"
+  },
+  "galerie-37": {
+    "nom": "galerie-37",
+    "source": "recu/cours-particuliers-domicile.jpg",
+    "role": "galerie",
+    "alt": "Un enfant tient une feuille au-dessus des fougères",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "f8898fa3acb2595d",
+    "ratio": "original",
+    "largeurs": [
+      480,
+      640,
+      960
+    ],
+    "mobile": null,
+    "cadrage": "40% 76%",
+    "sujet": {
+      "x": 0,
+      "y": 28.1,
+      "l": 95.8,
+      "h": 71.9
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.26,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1500,
+      "height": 2000,
+      "source": [
+        1500,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "galerie-37-480.webp",
+      "galerie-37-640.webp",
+      "galerie-37-960.webp"
+    ],
+    "poids": {
+      "galerie-37-480.webp": 74240,
+      "galerie-37-640.webp": 119594,
+      "galerie-37-960.webp": 228680
+    },
+    "media": "c.media({ nom: 'galerie-37', alt: \"Un enfant tient une feuille au-dessus des fougères\", cadrage: '40% 76%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: 'original' })"
+  },
+  "galerie-38": {
+    "nom": "galerie-38",
+    "source": "recu/rencontrons-nous.jpg",
+    "role": "galerie",
+    "alt": "Des enfants jouent aux cartes",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "f5d9afe01a059a7e",
+    "ratio": "original",
+    "largeurs": [
+      480,
+      640,
+      960
+    ],
+    "mobile": null,
+    "cadrage": "51% 44%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 87.5
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.2,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 2000,
+      "height": 1500,
+      "source": [
+        2000,
+        1500
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "galerie-38-480.webp",
+      "galerie-38-640.webp",
+      "galerie-38-960.webp"
+    ],
+    "poids": {
+      "galerie-38-480.webp": 27414,
+      "galerie-38-640.webp": 43262,
+      "galerie-38-960.webp": 84038
+    },
+    "media": "c.media({ nom: 'galerie-38', alt: \"Des enfants jouent aux cartes\", cadrage: '51% 44%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: 'original' })"
+  },
+  "inscription-ouverture": {
+    "nom": "inscription-ouverture",
+    "source": "recu/bricoler-3.jpg",
+    "role": "ouverture",
+    "alt": "Une fillette assemble un chevalet de bois dans l'herbe",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "d8085318b11f4129",
+    "ratio": "16:9",
+    "largeurs": [
+      640,
+      1280,
+      1920
+    ],
+    "mobile": {
+      "ratio": "9:16",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "50% 60%"
+    },
+    "cadrage": "43% 50%",
+    "sujet": {
+      "x": 12.5,
+      "y": 0,
+      "l": 84.4,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.19,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.07,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.03,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": "droite",
+    "recadrage": {
+      "left": 0,
+      "top": 338,
+      "width": 2000,
+      "height": 1125,
+      "source": [
+        2000,
+        1500
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "inscription-ouverture-640.webp",
+      "inscription-ouverture-1280.webp",
+      "inscription-ouverture-1920.webp",
+      "inscription-ouverture-mobile-640.webp",
+      "inscription-ouverture-mobile-1080.webp"
+    ],
+    "poids": {
+      "inscription-ouverture-640.webp": 73410,
+      "inscription-ouverture-1280.webp": 286960,
+      "inscription-ouverture-1920.webp": 390704,
+      "inscription-ouverture-mobile-640.webp": 177902,
+      "inscription-ouverture-mobile-1080.webp": 283618
+    },
+    "media": "c.media({ nom: 'inscription-ouverture', alt: \"Une fillette assemble un chevalet de bois dans l'herbe\", cadrage: '43% 50%', cadrageMobile: '50% 60%', sizes: '100vw', priorite: true })"
+  },
+  "perdu-carte": {
+    "nom": "perdu-carte",
+    "source": "recu/jouer-apprendre-naturellement-32.jpg",
+    "role": "404",
+    "alt": "Une carte de randonnée tenue à la main",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "01fdb5a1eccbad49",
+    "ratio": "16:9",
+    "largeurs": [
+      640,
+      1280,
+      1600
+    ],
+    "mobile": {
+      "ratio": "9:16",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "50% 55%"
+    },
+    "cadrage": "53% 50%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": "gauche",
+    "recadrage": {
+      "left": 0,
+      "top": 678,
+      "width": 1500,
+      "height": 844,
+      "source": [
+        1500,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,07 fois (source de 1500 px après recadrage)",
+      "recadrage fort : 42 % de l'image gardée"
+    ],
+    "fichiers": [
+      "perdu-carte-640.webp",
+      "perdu-carte-1280.webp",
+      "perdu-carte-1600.webp",
+      "perdu-carte-mobile-640.webp",
+      "perdu-carte-mobile-1080.webp"
+    ],
+    "poids": {
+      "perdu-carte-640.webp": 89180,
+      "perdu-carte-1280.webp": 265506,
+      "perdu-carte-1600.webp": 298462,
+      "perdu-carte-mobile-640.webp": 235346,
+      "perdu-carte-mobile-1080.webp": 390570
+    },
+    "media": "c.media({ nom: 'perdu-carte', alt: \"Une carte de randonnée tenue à la main\", cadrage: '53% 50%', cadrageMobile: '50% 55%', sizes: '100vw', ratio: '16 / 9' })"
+  },
+  "grok/outils-explorateur": {
+    "nom": "grok/outils-explorateur",
+    "source": "recu/grok/outils-explorateur.jpg",
+    "role": "carte-service",
+    "alt": "Loupe, boussole, ficelle et petite scie posées sur du bois",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 5,
+    "empreinte": "b9c2537dc0095207",
+    "ratio": "3:2",
+    "largeurs": [
+      480,
+      640,
+      1168
+    ],
+    "mobile": null,
+    "cadrage": "44% 45%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 95.5
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1728,
+      "height": 1152,
+      "source": [
+        1728,
+        1152
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "grok/outils-explorateur-480.webp",
+      "grok/outils-explorateur-640.webp",
+      "grok/outils-explorateur-1168.webp"
+    ],
+    "poids": {
+      "grok/outils-explorateur-480.webp": 46458,
+      "grok/outils-explorateur-640.webp": 83794,
+      "grok/outils-explorateur-1168.webp": 262538
+    },
+    "media": "c.media({ nom: 'grok/outils-explorateur', alt: \"Loupe, boussole, ficelle et petite scie posées sur du bois\", cadrage: '44% 45%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '3 / 2' })"
+  },
+  "grok/carnet-herbier": {
+    "nom": "grok/carnet-herbier",
+    "source": "recu/grok/carnet-herbier.jpg",
+    "role": "carte-service",
+    "alt": "Un carnet ouvert avec des feuilles et des fougères séchées",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 5,
+    "empreinte": "6e87229254816656",
+    "ratio": "4:5",
+    "largeurs": [
+      480,
+      640,
+      1168
+    ],
+    "mobile": null,
+    "cadrage": "48% 50%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 95.5,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 179,
+      "width": 1152,
+      "height": 1440,
+      "source": [
+        1152,
+        1728
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "grok/carnet-herbier-480.webp",
+      "grok/carnet-herbier-640.webp",
+      "grok/carnet-herbier-1168.webp"
+    ],
+    "poids": {
+      "grok/carnet-herbier-480.webp": 57868,
+      "grok/carnet-herbier-640.webp": 95662,
+      "grok/carnet-herbier-1168.webp": 220734
+    },
+    "media": "c.media({ nom: 'grok/carnet-herbier', alt: \"Un carnet ouvert avec des feuilles et des fougères séchées\", cadrage: '48% 50%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '4 / 5' })"
+  },
+  "grok/gouter": {
+    "nom": "grok/gouter",
+    "source": "recu/grok/gouter.jpg",
+    "role": "carte-service",
+    "alt": "Une boîte à goûter avec des pommes et du pain sur une souche moussue",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "7b81ebb0aadb4cca",
+    "ratio": "3:2",
+    "largeurs": [
+      480,
+      640,
+      1168
+    ],
+    "mobile": null,
+    "cadrage": "33% 44%",
+    "sujet": {
+      "x": 9.4,
+      "y": 18.2,
+      "l": 71.9,
+      "h": 54.5
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.37,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.24,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.23,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.06,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1728,
+      "height": 1152,
+      "source": [
+        1728,
+        1152
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "grok/gouter-480.webp",
+      "grok/gouter-640.webp",
+      "grok/gouter-1168.webp"
+    ],
+    "poids": {
+      "grok/gouter-480.webp": 29130,
+      "grok/gouter-640.webp": 47514,
+      "grok/gouter-1168.webp": 122780
+    },
+    "media": "c.media({ nom: 'grok/gouter', alt: \"Une boîte à goûter avec des pommes et du pain sur une souche moussue\", cadrage: '33% 44%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '3 / 2' })"
+  }
+}

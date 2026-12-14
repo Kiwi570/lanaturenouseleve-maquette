@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="fr" data-v="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Qui suis-je ? Élise Leclercq · La Nature Nous Élève</title>
+<meta name="description" content="Élise Leclercq, professeure des écoles, biologiste et animatrice Passeur de nature, a créé les ateliers en 2024 dans la vallée de Munster.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://lanaturenouseleve-maquette.vercel.app/qui-suis-je">
+<style>:root{--fond:#FBFBF8;--texte:#1B2620;--voile-fond:#1E3A2F;--ouverture-fond:#1E3A2F;--menu-fond:#1E3A2F}:root { --entete-h: 72px; --barres-h: 0px; } html { background: var(--fond); color: var(--texte); scrollbar-gutter: stable; } body { margin: 0; background: var(--fond); } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime] { opacity: 0; } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime].vu { opacity: 1; } [data-voile] { position: fixed; inset: 0; z-index: 900; background: var(--voile-fond); transform: translateY(100%); visibility: hidden; pointer-events: none; } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) [data-voile] { transform: none; visibility: visible; } html.secours [data-voile] { visibility: hidden !important; } .ouverture-panneau { position: fixed; inset: 0; z-index: 850; display: none; place-content: center; justify-items: center; background: var(--ouverture-fond, var(--voile-fond)); color: var(--fond); text-align: center; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) .ouverture-panneau { display: grid; } html.defilement-bloque, html.defilement-bloque body, html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie), html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) body, html[data-arrivee="voile"]:not(.voile-leve):not(.secours), html[data-arrivee="voile"]:not(.voile-leve):not(.secours) body { overflow: hidden; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) { background-color: var(--ouverture-fond, var(--voile-fond)); } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) { background-color: var(--voile-fond); }</style>
+<script>(function () {
+var d = document.documentElement, ss = null, ls = null;
+try { ss = window.sessionStorage; ls = window.localStorage; } catch (e) {}
+d.classList.add('js');
+var nav = performance.getEntriesByType ? performance.getEntriesByType('navigation')[0] : null;
+var type = nav ? nav.type : 'navigate';
+var depart = null;
+try { depart = JSON.parse(ss.getItem('socle:depart') || 'null'); ss.removeItem('socle:depart'); } catch (e) {}
+if (depart && !(Date.now() - depart.t < 15000)) depart = null;
+var mode = type === 'back_forward' ? 'retour' : type === 'reload' ? 'intro' : depart ? 'voile' : 'intro';
+d.setAttribute('data-arrivee', mode);
+if (mode === 'voile' && depart.couleur) d.style.setProperty('--voile-fond', depart.couleur);
+if (type === 'reload' && 'scrollRestoration' in history) {
+history.scrollRestoration = 'manual';
+}
+try {
+var choisie = ls && ls.getItem('socle:langue');
+var langue = (d.lang || '').slice(0, 2);
+if (choisie && choisie !== langue && type === 'navigate' && !depart) {
+var alt = document.querySelector('link[rel="alternate"][hreflang="' + choisie + '"]');
+if (alt) location.replace(new URL(alt.href).pathname + location.search + location.hash);
+}
+} catch (e) {}
+setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('secours'); }, 2000);
+})();</script>
+<link rel="preload" href="/assets/polices/young-serif.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/polices/figtree.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/socle.css?v=1">
+<link rel="stylesheet" href="/assets/css/site.css?v=1">
+<style>@font-face{font-family:'Young Serif';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Figtree';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Young Serif secours';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Figtree secours';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}</style>
+<link rel="modulepreload" href="/assets/js/site.js?v=1">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<script src="/assets/vendor/gsap.min.js" defer></script>
+<script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
+<script src="/assets/vendor/SplitText.min.js" defer></script>
+<script type="module" src="/assets/js/site.js?v=1"></script>
+<meta name="theme-color" content="#FBFBF8">
+<link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="La Nature Nous Élève">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Qui suis-je ? Élise Leclercq · La Nature Nous Élève">
+<meta property="og:description" content="Élise Leclercq, professeure des écoles, biologiste et animatrice Passeur de nature, a créé les ateliers en 2024 dans la vallée de Munster.">
+<meta property="og:url" content="https://lanaturenouseleve-maquette.vercel.app/qui-suis-je">
+<meta property="og:image" content="https://lanaturenouseleve-maquette.vercel.app/assets/partage/qui-suis-je-fr.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Portrait d&#39;Élise Leclercq en montagne">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"LocalBusiness","name":"La Nature Nous Élève","url":"https://lanaturenouseleve-maquette.vercel.app/","email":"contact@lanaturenouseleve.fr","founder":{"@type":"Person","name":"Élise Leclercq"},"address":{"@type":"PostalAddress","addressLocality":"Metzeral","postalCode":"68380","addressCountry":"FR"},"description":"Ateliers nature en forêt pour les enfants de 6 à 11 ans à Metzeral, avec Élise Leclercq, professeure des écoles.","sameAs":["https://www.instagram.com/lanaturenouseleve","https://www.linkedin.com/in/elise-leclercq68"]}</script>
+</head>
+<body id="haut">
+<div data-voile data-forme="rideau" aria-hidden="true"><div class="voile-contenu"><img src="/assets/images/logo-clair.svg" alt="" width="56" height="56"><span data-voile-libelle>Qui suis-je ?</span></div></div>
+<div class="ouverture-panneau" data-ouverture aria-hidden="true">
+  <img class="ouverture-logo" src="/assets/images/logo-clair.svg" alt="" width="64" height="64" data-ouverture-objet>
+  <p class="ouverture-nom">La Nature Nous Élève</p>
+  <span class="ouverture-trait"></span>
+  <p class="ouverture-ligne">Jouer et apprendre, naturellement</p>
+</div>
+<a class="evitement" href="#contenu">Aller au contenu</a>
+<header data-entete>
+  <div class="entete-rangee">
+    <a class="entete-logo" href="/" aria-label="La Nature Nous Élève" data-libelle="Accueil">
+      <img src="/assets/images/logo.svg" alt="" width="36" height="36"><span>La Nature Nous Élève</span>
+    </a>
+    <nav data-nav aria-label="Navigation principale">
+      <ul><li><a href="/ateliers" data-libelle="Les ateliers">Les ateliers</a></li><li><a href="/qui-suis-je" data-libelle="Qui suis-je ?" aria-current="page">Qui suis-je ?</a></li><li><a href="/photos" data-libelle="Photos">Photos</a></li><li><a href="/inscription" data-libelle="Inscription">Inscription</a></li></ul>
+    </nav>
+    <div class="entete-actions">
+      <a class="bouton" href="/inscription" data-libelle="Inscription">Inscrire mon enfant</a>
+      <button type="button" data-menu-bouton aria-controls="menu" aria-expanded="false" data-libelle-ouvrir="Menu" data-libelle-fermer="Fermer"><span data-libelle-bouton>Menu</span></button>
+      <a class="menu-sansjs" href="#menu" data-menu-lien>Menu</a>
+    </div>
+  </div>
+</header>
+<script>/* Avant le premier affichage : rangées de la navigation (même règle que ajusterNav dans assets/js/socle/entete.js)
+   et hauteur réelle de l'en-tête, pour que rien ne saute quand le JavaScript du site prend la main. */
+(function () {
+  var h = document.documentElement, u = document.querySelector('[data-nav] ul'), e = document.querySelector('[data-entete]');
+  if (u) {
+    var deborde = function () { return u.scrollWidth > u.clientWidth + 1; }, c = deborde();
+    if (c && window.matchMedia('(min-width: 900px)').matches) {
+      h.classList.add('nav-deux-rangees'); c = deborde();
+      if (c) { h.classList.add('nav-deux-lignes'); var a = u.querySelector('a'); c = !a || u.getBoundingClientRect().height > a.getBoundingClientRect().height * 2.5; }
+      if (c) h.classList.remove('nav-deux-rangees', 'nav-deux-lignes');
+    }
+    if (c) h.classList.add('nav-compacte');
+  }
+  if (e) h.style.setProperty('--entete-h', Math.round(e.getBoundingClientRect().height) + 'px');
+})();</script>
+<span id="menu-ferme" aria-hidden="true"></span>
+<div id="menu" data-menu role="dialog" aria-modal="true" aria-label="Menu">
+  <p class="menu-sansjs-fermer"><a href="#menu-ferme">Fermer</a></p>
+  <ul><li style="--i:0"><a href="/" class="menu-lien" data-libelle="Accueil">Accueil</a></li><li style="--i:1"><a href="/ateliers" class="menu-lien" data-libelle="Les ateliers">Les ateliers</a></li><li style="--i:2"><a href="/qui-suis-je" class="menu-lien" data-libelle="Qui suis-je ?" aria-current="page">Qui suis-je ?</a></li><li style="--i:3"><a href="/photos" class="menu-lien" data-libelle="Photos">Photos</a></li><li style="--i:4"><a href="/inscription" class="menu-lien" data-libelle="Inscription">Inscription</a></li></ul>
+  <p class="menu-contact"><a class="bouton" href="/inscription" data-libelle="Inscription">Inscrire mon enfant</a><a class="menu-mail" href="mailto:contact@lanaturenouseleve.fr">contact@lanaturenouseleve.fr</a></p>
+</div>
+<main id="contenu" tabindex="-1">
+<section class="qui-tete" id="debut" data-page-ouverture>
+  <div class="conteneur qui-tete-haut">
+    <h1 class="qui-titre" data-iris-centre><span class="mot-ouverture qui-mot">Élise</span> <span class="mot-ouverture qui-mot">Leclercq</span></h1>
+    <div class="qui-tete-cote">
+      <p class="masque-ecran-bas">Professeure des écoles, biologiste, maman de quatre enfants, et convaincue que la nature aide à grandir.</p>
+      <p class="qui-actions"><a class="bouton" href="mailto:contact@lanaturenouseleve.fr" data-action-principale>Lui écrire</a><span class="qui-info" data-info-cle>Ateliers créés en 2024 · vallée de Munster</span></p>
+    </div>
+  </div>
+  <figure class="media qui-bandeau" data-prioritaire data-fx="parallaxe" style="--cadrage:50% 50%;--cadrage-mobile:50% 27%">
+  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/qui-ouverture-mobile-640.webp 640w, /assets/images/qui-ouverture-mobile-1080.webp 1080w" sizes="100vw">
+    <img src="/assets/images/qui-ouverture-1280.webp" srcset="/assets/images/qui-ouverture-640.webp 640w, /assets/images/qui-ouverture-1280.webp 1280w, /assets/images/qui-ouverture-1920.webp 1920w" sizes="100vw" alt="Élise Leclercq en doudoune sur un sommet" width="1280" height="720" fetchpriority="high" loading="eager" decoding="sync">
+  </picture>
+</figure>
+</section>
+<section class="qui-parcours conteneur" id="parcours">
+  <h2 data-anime="lignes">Un sentier jusqu&#39;à la forêt</h2>
+  <div class="sentier">
+    <svg class="sentier-trace" viewBox="0 0 40 1000" preserveAspectRatio="none" aria-hidden="true" data-fx="trace" data-effet="sentier"><path d="M20 0 C 36 120, 4 220, 20 340 S 36 560, 20 680 S 4 880, 20 1000" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round"/></svg>
+    <ol class="sentier-etapes">
+      <li class="etape" data-anime>
+        <span class="empreinte" aria-hidden="true"></span>
+        <p class="etape-quand">Enfance</p>
+        <p class="etape-quoi">Née à Lille, elle découvre la nature avec le scoutisme.</p>
+      </li><li class="etape" data-anime>
+        <span class="empreinte" aria-hidden="true"></span>
+        <p class="etape-quand">1999 – 2007</p>
+        <p class="etape-quoi">Licence de biologie, maîtrise de génie de l&#39;environnement, puis concours de professeure des écoles.</p>
+      </li><li class="etape" data-anime>
+        <span class="empreinte" aria-hidden="true"></span>
+        <p class="etape-quand">En classe</p>
+        <p class="etape-quoi">Elle enseigne à Roubaix, La Bassée et Colmar, de la petite section au CM2.</p>
+      </li><li class="etape" data-anime>
+        <span class="empreinte" aria-hidden="true"></span>
+        <p class="etape-quand">2017</p>
+        <p class="etape-quoi">Installation dans la vallée de Munster.</p>
+      </li><li class="etape" data-anime>
+        <span class="empreinte" aria-hidden="true"></span>
+        <p class="etape-quand">2022</p>
+        <p class="etape-quoi">L&#39;école à la maison avec trois de ses enfants ; formation d&#39;animatrice « Passeur de nature » (2022 – 2023).</p>
+      </li><li class="etape" data-anime>
+        <span class="empreinte" aria-hidden="true"></span>
+        <p class="etape-quand">2024</p>
+        <p class="etape-quoi">Création des ateliers La Nature Nous Élève.</p>
+      </li>
+    </ol>
+  </div>
+</section>
+<section class="qui-valeurs" id="valeurs">
+  <div class="conteneur qui-valeurs-grille">
+    <div>
+      <h2 data-anime="lignes">La nature aide à grandir</h2>
+      <p data-anime="mots">Les ateliers partent de trois convictions.</p>
+      <ul class="valeurs" data-anime="cascade">
+        <li><h3>La curiosité</h3><p>Les enfants sont naturellement curieux : dehors, chaque question trouve un terrain.</p></li><li><h3>Le bien-être</h3><p>Des sorties régulières en plein air font du bien au corps comme à la tête.</p></li><li><h3>Le jeu et l&#39;émerveillement</h3><p>On apprend en jouant, et en s&#39;émerveillant devant le vivant.</p></li>
+      </ul>
+    </div>
+    <figure class="media qui-carnet" data-grok data-fx="vitesse" style="--cadrage:50% 50%;aspect-ratio:4 / 5">
+  <picture>
+    <img src="/assets/images/grok/carnet-herbier-1168.webp" srcset="/assets/images/grok/carnet-herbier-480.webp 480w, /assets/images/grok/carnet-herbier-640.webp 640w, /assets/images/grok/carnet-herbier-1168.webp 1168w" sizes="(max-width: 760px) 90vw, 36vw" alt="Un carnet ouvert avec des fougères et des feuilles séchées" width="1168" height="1460" loading="lazy" decoding="async">
+  </picture><figcaption class="mention-ia">Illustration générée</figcaption>
+</figure>
+  </div>
+</section>
+<section class="qui-citations fond-sapin" id="citations">
+  <div class="conteneur">
+    <h2 class="surtitre-clair" data-anime="lignes">Ce qui la guide</h2>
+    <div class="citations">
+      <figure class="citation"><blockquote><p data-anime="mots">Si nous voulons la paix, il faudra éduquer de manière totalement différente les prochaines générations.</p></blockquote><figcaption>Marshall Rosenberg</figcaption></figure><figure class="citation"><blockquote><p data-anime="mots">L&#39;éducation est l&#39;arme la plus puissante que l&#39;on puisse utiliser pour changer le monde.</p></blockquote><figcaption>Nelson Mandela</figcaption></figure>
+    </div>
+    <svg class="citations-feuilles" viewBox="0 0 600 120" aria-hidden="true" data-effet="feuilles-vent"><g class="fv fv-1"><path d="M60 60 C 80 30, 120 30, 130 60 C 110 84, 80 86, 60 60Z" fill="#E07A3F"/></g><g class="fv fv-2"><path d="M300 50 C 318 24, 352 26, 360 52 C 342 74, 316 74, 300 50Z" fill="#D9B24C"/></g><g class="fv fv-3"><path d="M500 70 C 520 40, 560 42, 568 70 C 548 94, 520 94, 500 70Z" fill="#9C4A22"/></g></svg>
+  </div>
+</section>
+<section class="qui-bientot conteneur" id="bientot">
+  <div class="bientot-grille">
+    <div>
+      <h2 data-anime="lignes">Bientôt</h2>
+      <p>En préparation pour les prochains mois :</p>
+      <ul class="bientot-liste" data-anime="cascade"><li>L&#39;organisation d&#39;anniversaires</li><li>Des week-ends « nature » en famille</li><li>L&#39;accueil de nouveaux animaux</li></ul>
+      <p class="bientot-chiens">Les enfants connaissent déjà Ozanna, Praline, Tana et la petite Baya, des bergers australiens.</p>
+      <figure class="citation citation--petite"><blockquote><p>Pour ce qui est de l&#39;avenir, il ne s&#39;agit pas de le prévoir, mais de le rendre possible.</p></blockquote><figcaption>Antoine de Saint-Exupéry</figcaption></figure>
+    </div>
+    <div class="bientot-photo">
+      <figure class="media " data-anime="rideau" style="--cadrage:65% 36%;aspect-ratio:4 / 5">
+  <picture>
+    <img src="/assets/images/chien-sentier-1168.webp" srcset="/assets/images/chien-sentier-480.webp 480w, /assets/images/chien-sentier-640.webp 640w, /assets/images/chien-sentier-1168.webp 1168w" sizes="(max-width: 760px) 90vw, 36vw" alt="Un enfant marche dans le sous-bois, un chien sur le sentier" width="1168" height="1460" loading="lazy" decoding="async">
+  </picture>
+</figure>
+      <span class="pattes" aria-hidden="true" data-effet="pattes"><i></i><i></i><i></i><i></i></span>
+    </div>
+  </div>
+</section>
+<section class="qui-fin conteneur" id="fin">
+  <div class="carte-fin">
+    <h2 data-anime="lignes">Une question pour Élise ?</h2>
+    <p>Elle répond par e-mail, et propose un premier rendez-vous de 30 minutes, gratuit.</p>
+    <p class="fin-actions"><a href="/inscription?formule=rencontre" class="bouton" data-libelle="Inscription">Prendre rendez-vous</a><a class="bouton bouton--contour" href="mailto:contact@lanaturenouseleve.fr">contact@lanaturenouseleve.fr</a></p>
+  </div>
+</section>
+</main>
+<footer class="pied" id="pied">
+  <div class="conteneur pied-grille">
+    <div class="pied-marque">
+      <p class="pied-nom"><img src="/assets/images/logo-clair.svg" alt="" width="40" height="40"><strong>La Nature Nous Élève</strong></p>
+      <p>Ateliers nature en forêt pour les enfants de 6 à 11 ans, à Metzeral, avec Élise Leclercq.</p>
+    </div>
+    <div>
+      <p><strong>Contact</strong></p>
+      <p>68380 Metzeral, vallée de Munster<br><a href="mailto:contact@lanaturenouseleve.fr">contact@lanaturenouseleve.fr</a></p>
+      <p class="pied-reseaux"><a href="https://www.instagram.com/lanaturenouseleve" target="_blank" rel="noopener">Instagram</a><a href="https://www.linkedin.com/in/elise-leclercq68" target="_blank" rel="noopener">LinkedIn</a></p>
+    </div>
+    <nav aria-label="Sommaire">
+      <p><strong>Sommaire</strong></p>
+      <ul><li><a href="/" data-libelle="Accueil">Accueil</a></li><li><a href="/ateliers" data-libelle="Les ateliers">Les ateliers</a></li><li><a href="/qui-suis-je" data-libelle="Qui suis-je ?" aria-current="page">Qui suis-je ?</a></li><li><a href="/photos" data-libelle="Photos">Photos</a></li><li><a href="/inscription" data-libelle="Inscription">Inscription</a></li><li><a href="#haut" data-sans-transition>Retour en haut</a></li></ul>
+    </nav>
+  </div>
+  <div class="conteneur pied-bas"><p>Mentions légales : à compléter · Politique de confidentialité : à compléter</p><p>Maquette : inscriptions et paiements simulés, rien n&#39;est envoyé.</p><p>© 2026 La Nature Nous Élève</p></div>
+</footer>
+<div data-barre-fixe>
+  <a class="bouton bouton--contour" href="mailto:contact@lanaturenouseleve.fr">Écrire</a>
+  <a class="bouton" href="/inscription" data-libelle="Inscription">Inscrire mon enfant</a>
+</div>
+</body>
+</html>

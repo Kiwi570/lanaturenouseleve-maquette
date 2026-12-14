@@ -1,0 +1,11 @@
+{
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "name": "La Nature Nous Élève",
+  "url": "https://lanaturenouseleve-maquette.vercel.app/",
+  "email": "contact@lanaturenouseleve.fr",
+  "founder": { "@type": "Person", "name": "Élise Leclercq" },
+  "address": { "@type": "PostalAddress", "addressLocality": "Metzeral", "postalCode": "68380", "addressCountry": "FR" },
+  "description": { "fr": "Ateliers nature en forêt pour les enfants de 6 à 11 ans à Metzeral, avec Élise Leclercq, professeure des écoles." },
+  "sameAs": ["https://www.instagram.com/lanaturenouseleve", "https://www.linkedin.com/in/elise-leclercq68"]
+}

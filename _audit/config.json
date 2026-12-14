@@ -1,0 +1,7 @@
+{
+  "siteActuel": "www.lanaturenouseleve.fr",
+  "pagesTypes": ["/", "/ateliers", "/qui-suis-je", "/photos", "/inscription"],
+  "effets": ["meteo-respire", "meteo-carte", "trait-crayon", "signature", "corde", "notes-pincees", "coches", "enveloppe", "onde-carte"],
+  "lieuxReels": ["Metzeral", "vallée de Munster", "Munster", "rue du Sillacker", "Lille", "Roubaix", "La Bassée", "Colmar"],
+  "momentGestes": ["[data-meteo-choix=\"pluie\"]", "[data-meteo-choix=\"soleil\"]", "[data-meteo-choix=\"gel\"]"]
+}

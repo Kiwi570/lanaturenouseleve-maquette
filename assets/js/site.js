@@ -1,7 +1,7 @@
 /* La Nature Nous Élève : effets propres au client. Le socle gère l'ouverture, le voile, l'en-tête, les mesures et la
    bibliothèque d'effets. Chaque effet propre porte data-effet="nom-du-plan". */
-import { demarrer, boucle, versObjet, quand } from './socle/index.js?v=2';
-import { initPages } from './pages.js?v=2';
+import { demarrer, boucle, versObjet, quand } from './socle/index.js?v=3';
+import { initPages } from './pages.js?v=3';
 
 const gsap = window.gsap;
 const ST = () => window.ScrollTrigger;
@@ -19,7 +19,7 @@ function tempsDepuis(code, temp) {
   if (code <= 1) return 'soleil';
   return 'nuages';
 }
-const saison = (m) => (m < 2 || m === 11 ? "d'hiver" : m < 5 ? 'de printemps' : m < 8 ? "d'été" : "d'automne");
+const saison = (m) => (m < 2 || m === 11 ? 'd’hiver' : m < 5 ? 'de printemps' : m < 8 ? 'd’été' : 'd’automne');
 
 async function meteoReelle() {
   /* En test automatisé (audit, films), pas d'appel extérieur : la page joue la saison. */
@@ -125,7 +125,7 @@ const particules = (() => {
   };
   const nouveau = (debut) => {
     const p = { x: Math.random() * w, y: debut ? Math.random() * h : -20, s: Math.random() };
-    if (type === 'pluie') { p.v = 900 + p.s * 600; p.l = 14 + p.s * 18; }
+    if (type === 'pluie') { p.v = 900 + p.s * 600; p.l = 18 + p.s * 22; }
     if (type === 'neige') { p.v = 40 + p.s * 70; p.r = (w < 760 ? 1.2 : 1.6) + p.s * (w < 760 ? 2.8 : 3.6); p.ph = Math.random() * 6; }
     if (type === 'soleil' || type === 'nuages') { p.v = 40 + p.s * 50; p.r = 7 + p.s * 8; p.rot = Math.random() * 6; p.vr = (Math.random() - 0.5) * 2; p.c = COUL_FEUILLES[(Math.random() * COUL_FEUILLES.length) | 0]; p.ph = Math.random() * 6; }
     if (type === 'gel') { p.y = debut ? h * (0.5 + Math.random() * 0.5) : h + 10; p.v = 40 + p.s * 80; p.r = 1 + p.s * 2.2; p.vie = 0; p.ph = Math.random() * 6; }
@@ -162,6 +162,16 @@ const particules = (() => {
         ctx.fillStyle = g; ctx.beginPath(); ctx.moveTo(0, 0); ctx.lineTo(-R * 0.06, R); ctx.lineTo(R * 0.06, R); ctx.closePath(); ctx.fill();
       }
       ctx.restore();
+    } else if (type === 'pluie') {
+      ctx.fillStyle = 'rgba(40,60,78,0.22)'; ctx.fillRect(0, 0, w, h);
+    } else if (type === 'nuages') {
+      /* Bancs de brume qui glissent lentement. */
+      for (let k = 0; k < 3; k++) {
+        const x = ((t * (14 + k * 6) + k * w * 0.4) % (w * 1.6)) - w * 0.3, y = h * (0.25 + k * 0.22);
+        const g = ctx.createRadialGradient(x, y, 0, x, y, w * 0.35);
+        g.addColorStop(0, 'rgba(235,240,242,0.20)'); g.addColorStop(1, 'rgba(235,240,242,0)');
+        ctx.fillStyle = g; ctx.fillRect(0, 0, w, h);
+      }
     } else if (type === 'gel') {
       /* Lueur chaude du feu qui vacille en bas de l'écran. */
       const f = 0.55 + 0.25 * Math.sin(t * 7) + 0.12 * Math.sin(t * 13.3);
@@ -174,7 +184,7 @@ const particules = (() => {
       if (type === 'pluie') {
         const vx = vent.x * 260;
         p.x += vx * dt; p.y += p.v * dt;
-        ctx.strokeStyle = `rgba(220,232,240,${0.25 + p.s * 0.35})`; ctx.lineWidth = 1 + p.s;
+        ctx.strokeStyle = `rgba(225,236,244,${0.4 + p.s * 0.4})`; ctx.lineWidth = 1.2 + p.s * 1.2;
         ctx.beginPath(); ctx.moveTo(p.x, p.y); ctx.lineTo(p.x - vx * p.l / p.v, p.y - p.l); ctx.stroke();
       } else if (type === 'neige') {
         p.x += (vent.x * 50 + Math.sin(t * 1.2 + p.ph) * 18) * dt; p.y += p.v * dt;
@@ -260,7 +270,15 @@ demarrer({
   jouer() {
     if (!gsap) return null;
     const tl = gsap.timeline({ defaults: { ease: 'power3.out' } });
-    tl.fromTo('.ouverture-trait', { scaleX: 0 }, { scaleX: 1, duration: 0.55 })
+    const panneau = document.querySelector('[data-ouverture]');
+    if (panneau) {
+      /* Les deux sapins du logo poussent, le soleil se lève, le nom monte. */
+      tl.fromTo(panneau, { '--pousse': 0 }, { '--pousse': 1, duration: 0.5, ease: 'back.out(1.8)' }, 0.05)
+        .fromTo(panneau, { '--pousse2': 0 }, { '--pousse2': 1, duration: 0.45, ease: 'back.out(1.8)' }, 0.2)
+        .fromTo(panneau, { '--leve': 0 }, { '--leve': 1, duration: 0.5, ease: 'power2.out' }, 0.3)
+        .fromTo(panneau, { '--nom': 0 }, { '--nom': 1, duration: 0.5, ease: 'power3.out' }, 0.15);
+    }
+    tl.fromTo('.ouverture-trait', { scaleX: 0 }, { scaleX: 1, duration: 0.5 }, 0.35)
       .to('.ouverture-nom, .ouverture-ligne, .ouverture-trait', { opacity: 0, duration: 0.3 }, 0.8);
     versObjet(tl, { a: 1.0 });
     jouerOuverture(tl, 1.5);

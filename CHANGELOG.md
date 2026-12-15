@@ -2,6 +2,20 @@
 
 Chaque version ajoute sa partie en tête de ce fichier, construite en comparant l'archive précédente et la nouvelle, jamais de mémoire.
 
+## v3 — deuxième revue complète (15 décembre 2026)
+
+Comparé fichier par fichier à l'archive v2.
+
+- Intro : les deux sapins du logo poussent, le soleil se lève et le nom monte avant que le logo rejoigne le titre (logo dessiné en SVG dans le gabarit commun, animé par variables CSS).
+- Moment météo : la pluie se voit vraiment (gouttes plus longues et plus nettes, voile froid sur la photo) ; bancs de brume qui glissent par temps couvert.
+- Photos : la visionneuse affiche le numéro de la photo, le total et le geste (« 4 / 38 · Marcher »).
+- Inscription : après l'envoi simulé, un encadré « Merci ! » rappelle la demande (formule, nombre d'enfants, date, total) avec un soleil qui s'ouvre, et propose de faire une autre demande.
+- 404 : une boussole posée sur la carte cherche le nord sans le trouver.
+- Menu du téléphone et pied de page : crête des Vosges dessinée, comme sous l'ouverture de l'accueil.
+- Accueil, retour arrière : la carte météo affiche dès la première image le texte de la saison et la bonne photo (plus de « On regarde le ciel… » qui saute).
+- Accueil : le bouton « Inscrire mon enfant » du haut ne suit plus la souris (l'audit le voyait dériver sous une souris immobile).
+- Numéro de version ?v=3 dans toutes les pages et tous les imports.
+
 ## v2 — revue complète et finitions (15 décembre 2026)
 
 Comparé fichier par fichier à l'archive v1.

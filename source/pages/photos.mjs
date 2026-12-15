@@ -39,12 +39,12 @@ export default (c) => {
 </section>
 
 <div class="visionneuse" data-visionneuse-fenetre data-recouvrement role="dialog" aria-modal="true" aria-label="${c.s('photos.visionneuse')}" hidden>
-  <figure class="vis-cadre"><figcaption data-vis-legende></figcaption></figure>
+  <figure class="vis-cadre"><figcaption><span class="vis-compte"><b data-vis-n>1</b> / ${plan.length}<span data-vis-geste></span></span><span data-vis-legende></span></figcaption></figure>
   <button type="button" class="vis-bouton vis-prec" data-vis-prec aria-label="${c.s('photos.precedente')}">←</button>
   <button type="button" class="vis-bouton vis-suiv" data-vis-suiv aria-label="${c.s('photos.suivante')}">→</button>
   <button type="button" class="vis-bouton vis-fermer" data-vis-fermer>${c.t('photos.fermer')}</button>
 </div>
-<template data-galerie-sources>${brut(JSON.stringify(plan.map((x) => ({ src: `/assets/images/${x.nom}-${Math.max(...x.largeurs)}.webp`, alt: x.alt }))).replace(/</g, '\\u003c'))}</template>
+<template data-galerie-sources>${brut(JSON.stringify(plan.map((x) => ({ src: `/assets/images/${x.nom}-${Math.max(...x.largeurs)}.webp`, alt: x.alt, g: gestes[x.nom] ? c.s(`gestes.${gestes[x.nom]}`) : '' }))).replace(/</g, '\\u003c'))}</template>
 
 <section class="ph-fin" id="fin">
   <div class="conteneur ph-fin-carte">

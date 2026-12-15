@@ -21,14 +21,13 @@ export default (c) => {
   <div class="meteo-photos" data-effet="meteo-respire">
     ${TEMPS.map((t) => html`<div class="meteo-photo" data-temps-photo="${t}">${c.media({ nom: `meteo-${t}`, alt: img(`meteo-${t}`).alt, cadrage: img(`meteo-${t}`).cadrage, cadrageMobile: img(`meteo-${t}`).mobile?.cadrage, sizes: '100vw' })}</div>`)}
   </div>
-  <script>${brut(`(function(){var s=document.currentScript.closest('[data-meteo]'),m=new Date().getMonth(),q=(location.search.match(/[?&]meteo=(\\w+)/)||[])[1],t=['soleil','nuages','pluie','neige','gel'].indexOf(q)>-1?q:(m<2||m===11?'neige':m<5?'soleil':m<8?'soleil':'nuages');s.setAttribute('data-temps',t);var i=s.querySelector('[data-temps-photo="'+t+'"] img');if(i){i.loading='eager';i.setAttribute('fetchpriority','high');}})();`)}</script>
   <canvas class="meteo-toile" data-meteo-toile aria-hidden="true" data-audit-ignorer></canvas>
   <div class="meteo-cadre">
     <div class="meteo-texte">
       <h1 class="meteo-titre" id="meteo-titre" data-iris-centre><span class="meteo-ligne">${c.t('meteo.titre1')}</span> <span class="meteo-ligne">${c.t('meteo.titre2')}</span></h1>
       <p class="meteo-intro masque-ecran-bas">${c.t('meteo.texte')}</p>
       <p class="meteo-actions">
-        ${c.lien('inscription', { params: 'formule=apres-midi', classe: 'bouton', texte: c.t('meteo.action'), attrs: 'data-action-principale data-survol="magnetique"' })}
+        ${c.lien('inscription', { params: 'formule=apres-midi', classe: 'bouton', texte: c.t('meteo.action'), attrs: 'data-action-principale' })}
         <span class="meteo-info" data-info-cle>${c.t('meteo.info')}</span>
       </p>
     </div>
@@ -47,6 +46,7 @@ export default (c) => {
   </div>
   <svg class="meteo-crete" viewBox="0 0 1440 90" preserveAspectRatio="none" aria-hidden="true" data-audit-ignorer><path d="M0 90 L0 52 L110 30 L210 50 L330 18 L460 46 L590 22 L720 52 L860 24 L990 48 L1110 14 L1240 42 L1350 28 L1440 44 L1440 90Z"/></svg>
   <template data-meteo-textes>${brut(JSON.stringify(Object.fromEntries(['faitSoleil', 'faitNuages', 'faitPluie', 'faitNeige', 'faitGel', 'repli', 'carteTitre', 'soleil', 'nuages', 'pluie', 'neige', 'gel'].map((k) => [k, c.s(`meteo.${k}`)]))).replace(/</g, '\\u003c'))}</template>
+  <script>${brut(`(function(){var s=document.currentScript.closest('[data-meteo]'),m=new Date().getMonth(),q=(location.search.match(/[?&]meteo=(\\w+)/)||[])[1],t=['soleil','nuages','pluie','neige','gel'].indexOf(q)>-1?q:(m<2||m===11?'neige':m<8?'soleil':'nuages');s.setAttribute('data-temps',t);var i=s.querySelector('[data-temps-photo="'+t+'"] img');if(i){i.loading='eager';i.setAttribute('fetchpriority','high');i.decoding='sync';}try{var T=JSON.parse(s.querySelector('[data-meteo-textes]').innerHTML),F={soleil:T.faitSoleil,nuages:T.faitNuages,pluie:T.faitPluie,neige:T.faitNeige,gel:T.faitGel},a=m<2||m===11?"d\u2019hiver":m<5?"de printemps":m<8?"d\u2019\u00e9t\u00e9":"d\u2019automne";s.querySelector('[data-meteo-fait]').textContent=F[t];s.querySelector('[data-meteo-ciel]').textContent=q?T.repli:T.repli+' '+a;[].forEach.call(s.querySelectorAll('[data-meteo-choix]'),function(b){b.setAttribute('aria-pressed',String(b.getAttribute('data-meteo-choix')===t));});}catch(e){}})();`)}</script>
 </section>
 
 <section class="gestes conteneur" id="gestes">

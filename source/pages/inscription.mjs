@@ -61,8 +61,15 @@ export default (c) => {
           <button type="button" class="bouton" data-etape-suiv hidden>${c.t('inscription.suivant')}</button>
           <button type="submit" class="bouton" data-etape-envoi>${c.t('inscription.envoyer')}</button>
         </div>
-        <p class="ins-message" data-message-envoi aria-live="polite"></p>
+        <p class="ins-message" data-message-envoi data-texte="${c.s('inscription.simule')}" aria-live="polite"></p>
       </form>
+      <div class="ins-merci" data-merci hidden tabindex="-1">
+        <svg class="merci-soleil" viewBox="0 0 64 64" aria-hidden="true" data-effet="merci-soleil"><g class="merci-rayons" stroke="#E07A3F" stroke-width="4" stroke-linecap="round"><path d="M32 4v8M32 52v8M4 32h8M52 32h8M12 12l6 6M46 46l6 6M12 52l6-6M46 18l6-6"/></g><circle cx="32" cy="32" r="11" fill="#E07A3F"/></svg>
+        <h3>${c.t('inscription.ok')}</h3>
+        <p class="ins-merci-resume" data-merci-resume></p>
+        <p>${c.t('inscription.merciTexte')}</p>
+        <button type="button" class="bouton bouton--contour" data-recommencer>${c.t('inscription.recommencer')}</button>
+      </div>
     </div>
     <aside class="ins-recap" aria-label="${c.s('inscription.recap')}">
       <h3>${c.t('inscription.recap')}</h3>
@@ -71,7 +78,7 @@ export default (c) => {
       <p class="ins-recap-reduc" data-recap-reduc hidden>${c.t('inscription.reduction')} : −10 %</p>
       <p class="ins-total"><span>${c.t('inscription.total')}</span><b data-recap-total data-prix>25 €</b></p>
       <p class="ins-simule">${c.t('inscription.simule')}</p>
-      <template data-recap-textes>${brut(JSON.stringify({ gratuit: c.s('inscription.gratuit'), demande: c.s('inscription.surDemande'), reduction: c.s('inscription.reduction') }))}</template>
+      <template data-recap-textes>${brut(JSON.stringify({ gratuit: c.s('inscription.gratuit'), demande: c.s('inscription.surDemande'), reduction: c.s('inscription.reduction'), dateConvenir: c.s('inscription.dateConvenir'), enfant: c.s('inscription.enfant'), enfants: c.s('inscription.enfants') }))}</template>
     </aside>
   </div>
 </section>

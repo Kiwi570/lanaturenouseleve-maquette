@@ -621,3 +621,31 @@ html.js:not(.secours)[data-arrivee="voile"] [data-page-ouverture]:not(.ouverte) 
   .ph-filtres { flex-wrap: nowrap; overflow-x: auto; margin-inline: calc(-1 * var(--gouttiere)); padding: 2px var(--gouttiere) 8px; scroll-padding-inline: var(--gouttiere); }
   .ph-filtre { flex: none; }
 }
+
+/* ===== v3 : intro qui pousse, crêtes, visionneuse, merci, 404 ===== */
+.ouverture-logo { display: inline-block; width: 72px; height: 72px; }
+.ouverture-logo svg { width: 100%; height: 100%; overflow: visible; }
+.ol-sapin1, .ol-sapin2 { transform-box: fill-box; transform-origin: 50% 100%; }
+.ol-sapin1 { transform: scaleY(var(--pousse, 1)); }
+.ol-sapin2 { transform: scaleY(var(--pousse2, 1)); }
+.ol-soleil { transform: translateY(calc((1 - var(--leve, 1)) * 18px)); opacity: var(--leve, 1); }
+.ouverture-nom { transform: translateY(calc((1 - var(--nom, 1)) * 16px)); opacity: var(--nom, 1); }
+html.js:not(.secours)[data-arrivee="intro"] [data-ouverture] { --pousse: 0; --pousse2: 0; --leve: 0; --nom: 0; }
+.menu-crete { position: absolute; left: 0; right: 0; bottom: 0; width: 100%; height: 56px; fill: #2C5143; pointer-events: none; }
+[data-menu] { padding-bottom: 72px; }
+.pied { position: relative; }
+.pied-crete { position: absolute; left: 0; right: 0; top: -38px; width: 100%; height: 40px; fill: var(--sapin); pointer-events: none; }
+.fin + .pied .pied-crete, .fond-sapin + .pied .pied-crete { display: none; }
+.vis-cadre figcaption { display: grid; gap: 4px; justify-items: center; }
+.vis-compte { font-weight: 700; color: #F2A479; font-variant-numeric: tabular-nums; }
+.vis-compte span:not(:empty)::before { content: ' · '; }
+.ins-form-zone.envoye :is(.ins-etape, .ins-nav, .ins-progres-zone, .ins-etape-lue, .ins-form > p:not([data-message-envoi])) { display: none; }
+.ins-merci { background: var(--mousse); border-radius: 22px; padding: clamp(22px, 3vw, 36px); margin-top: 8px; }
+.ins-merci[hidden] { display: none; }
+.ins-merci h3 { font-size: clamp(1.6rem, 1.2rem + 1.4vw, 2.4rem); margin-bottom: .3em; }
+.ins-merci-resume { font-weight: 700; color: var(--sapin); }
+.merci-soleil { width: 64px; height: 64px; margin-bottom: 8px; overflow: visible; }
+.merci-rayons { transform-box: view-box; transform-origin: 32px 32px; }
+.perdu { position: relative; justify-self: center; }
+.boussole--perdue { left: -40px; bottom: 12%; }
+@media (max-width: 760px) { .boussole--perdue { left: auto; right: 12px; bottom: -30px; width: 84px; height: 84px; } }

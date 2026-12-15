@@ -250,7 +250,7 @@
           "etape": "livraison v2",
           "budget": 5,
           "debut": "2026-12-15T00:16:28+01:00",
-          "fin": "",
+          "fin": "2026-12-15T00:16:53+01:00",
           "horloge": true
         }
       ],
@@ -311,6 +311,125 @@
             "texte sous 12 px": 1,
             "texte coupé": 1,
             "contraste sur image": 1
+          }
+        }
+      },
+      "effetsRetires": [],
+      "notes": ""
+    },
+    {
+      "version": 3,
+      "skill": "v11.2.4",
+      "perimetre": [],
+      "etapes": [
+        {
+          "etape": "revue de la v2",
+          "budget": 20,
+          "debut": "2026-12-15T00:42:02+01:00",
+          "fin": "2026-12-15T00:45:07+01:00",
+          "horloge": true
+        },
+        {
+          "etape": "améliorations v3",
+          "budget": 30,
+          "debut": "2026-12-15T00:45:07+01:00",
+          "fin": "2026-12-15T00:47:21+01:00",
+          "horloge": true
+        },
+        {
+          "etape": "audit complet v3",
+          "budget": 45,
+          "debut": "2026-12-15T00:47:21+01:00",
+          "fin": "2026-12-15T01:15:57+01:00",
+          "horloge": true
+        },
+        {
+          "etape": "livraison",
+          "budget": 0,
+          "debut": "2026-12-15T01:15:57+01:00",
+          "fin": "",
+          "horloge": true
+        }
+      ],
+      "attentes": [],
+      "allersRetours": 0,
+      "modules": [],
+      "moment": {
+        "famille": "",
+        "phrase": "",
+        "forme": "",
+        "avance": "",
+        "minutes": 0
+      },
+      "wouhaou": null,
+      "audit": {
+        "niveau": "",
+        "echecsPremierPassage": 1,
+        "passes": 4,
+        "minutesDePasses": 23,
+        "relances": 0,
+        "corrections": [],
+        "passesNotees": [
+          {
+            "id": "20261215-004722-complet",
+            "niveau": "complet",
+            "pages": "toutes",
+            "etapes": "toutes",
+            "debut": "2026-12-15T00:47:22+01:00",
+            "fin": "2026-12-15T01:07:05+01:00",
+            "minutes": 19.7,
+            "echecs": 1,
+            "aRegarder": 16,
+            "statut": "échecs",
+            "parControle": {
+              "effet qui dérive sous la souris immobile": 1
+            }
+          },
+          {
+            "id": "20261215-010717-complet-cible-partiel",
+            "niveau": "complet",
+            "pages": "/",
+            "etapes": "fichiers,mouvement",
+            "debut": "2026-12-15T01:07:17+01:00",
+            "fin": "2026-12-15T01:07:37+01:00",
+            "minutes": 0.3,
+            "echecs": 0,
+            "aRegarder": 1,
+            "statut": "complet",
+            "parControle": {}
+          },
+          {
+            "id": "20261215-010837-complet-cible-partiel",
+            "niveau": "complet",
+            "pages": "/",
+            "etapes": "fichiers,mesures,films,mouvement",
+            "debut": "2026-12-15T01:08:37+01:00",
+            "fin": "2026-12-15T01:10:43+01:00",
+            "minutes": 2.1,
+            "echecs": 0,
+            "aRegarder": 5,
+            "statut": "complet",
+            "parControle": {}
+          },
+          {
+            "id": "20261215-011131-complet-cible-partiel",
+            "niveau": "complet",
+            "pages": "/",
+            "etapes": "films",
+            "debut": "2026-12-15T01:11:31+01:00",
+            "fin": "2026-12-15T01:12:08+01:00",
+            "minutes": 0.6,
+            "echecs": 0,
+            "aRegarder": 1,
+            "statut": "complet",
+            "parControle": {}
+          }
+        ],
+        "premierPassage": {
+          "id": "20261215-004722-complet",
+          "echecs": 1,
+          "parControle": {
+            "effet qui dérive sous la souris immobile": 1
           }
         }
       },

@@ -85,6 +85,7 @@ function entete(c) {
 <div id="menu" data-menu role="dialog" aria-modal="true" aria-label="${c.s('commun.menu')}">
   <p class="menu-sansjs-fermer"><a href="#menu-ferme">${c.t('commun.fermer')}</a></p>
   <ul>${navigation(c).map((k, i) => html`<li style="--i:${i}">${c.lien(k, { classe: 'menu-lien' })}</li>`)}</ul>
+  <svg class="menu-crete" viewBox="0 0 1440 60" preserveAspectRatio="none" aria-hidden="true" data-audit-ignorer><path d="M0 60 L0 34 L110 18 L210 32 L330 10 L460 30 L590 14 L720 34 L860 16 L990 32 L1110 8 L1240 28 L1350 18 L1440 30 L1440 60Z"/></svg>
   <p class="menu-contact"><a class="bouton" href="${c.url('inscription')}" data-libelle="${c.libelle('inscription')}">${c.t('commun.actionEntete')}</a><a class="menu-mail" href="mailto:${c.site.contact.email}">${c.site.contact.email}</a></p>
   ${autreLangue.map((a) => html`<p><a class="entete-langue" href="${a.url}" hreflang="${a.l}" lang="${a.l}" data-langue="${a.l}">${c.s('commun.langueAutre')}</a></p>`)}
 </div>`;
@@ -92,6 +93,7 @@ function entete(c) {
 
 function pied(c) {
   return html`<footer class="pied" id="pied">
+  <svg class="pied-crete" viewBox="0 0 1440 60" preserveAspectRatio="none" aria-hidden="true" data-audit-ignorer><path d="M0 60 L0 34 L110 18 L210 32 L330 10 L460 30 L590 14 L720 34 L860 16 L990 32 L1110 8 L1240 28 L1350 18 L1440 30 L1440 60Z"/></svg>
   <div class="conteneur pied-grille">
     <div class="pied-marque">
       <p class="pied-nom"><img src="/assets/images/logo-clair.svg" alt="" width="40" height="40"><strong>${c.site.nom}</strong></p>
@@ -135,7 +137,7 @@ ${tete(c)}
 <body id="haut">
 ${voile(c)}
 <div class="ouverture-panneau" data-ouverture aria-hidden="true">
-  <img class="ouverture-logo" src="/assets/images/logo-clair.svg" alt="" width="64" height="64" data-ouverture-objet>
+  <span class="ouverture-logo" data-ouverture-objet><svg viewBox="0 0 64 64" width="72" height="72" aria-hidden="true" focusable="false"><circle class="ol-soleil" cx="44" cy="17" r="7" fill="#E07A3F"/><path class="ol-sapin1" d="M24 9 L37 31 H31 L40 46 H27 V55 H21 V46 H8 L17 31 H11 Z" fill="#FBFBF8"/><path class="ol-sapin2" d="M45 30 L53 44 H49 L55 54 H35 L41 44 H37 Z" fill="#FBFBF8" opacity=".78"/></svg></span>
   <p class="ouverture-nom">${c.site.nom}</p>
   <span class="ouverture-trait"></span>
   <p class="ouverture-ligne">${c.t('commun.introLigne')}</p>

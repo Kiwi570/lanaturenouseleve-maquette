@@ -1,6 +1,6 @@
 /* Pages intérieures : ouvertures, petites animations propres à chaque page, filtres et visionneuse des photos,
    demande d'inscription en étapes avec récapitulatif chiffré. Chaque effet propre porte data-effet="nom-du-plan". */
-import { boucle, suivre, lacher } from './socle/index.js?v=2';
+import { boucle, suivre, lacher } from './socle/index.js?v=3';
 
 const gsap = window.gsap;
 const ST = () => window.ScrollTrigger;
@@ -111,7 +111,7 @@ function photos() {
   const fen = $('[data-visionneuse-fenetre]');
   let sources = [];
   try { sources = JSON.parse($('[data-galerie-sources]').innerHTML); } catch { /* rien */ }
-  const cadre = $('.vis-cadre', fen), leg = $('[data-vis-legende]', fen);
+  const cadre = $('.vis-cadre', fen), leg = $('[data-vis-legende]', fen), visN = $('[data-vis-n]', fen), visG = $('[data-vis-geste]', fen);
   let im = null;
   let i = 0, retour = null;
   const visibles = () => items.map((it, k) => (it.hidden ? -1 : k)).filter((k) => k >= 0);
@@ -119,6 +119,8 @@ function photos() {
     i = k; const s = sources[k]; if (!s) return;
     if (!im) { im = document.createElement('img'); cadre.prepend(im); }
     im.src = s.src; im.alt = s.alt; leg.textContent = s.alt;
+    if (visN) visN.textContent = String(k + 1);
+    if (visG) visG.textContent = s.g || '';
     gsap.fromTo(im, { opacity: 0, scale: 0.96 }, { opacity: 1, scale: 1, duration: 0.35 });
   };
   const ouvrir = (k, bouton) => {
@@ -203,6 +205,34 @@ function inscription() {
   calculer();
 
   const feuille = $('[data-effet="envol-feuille"]');
+  const merci = $('[data-merci]'), resume = $('[data-merci-resume]');
+  const TX = (() => { try { return JSON.parse($('[data-recap-textes]').innerHTML); } catch { return {}; } })();
+  form.addEventListener('submit', () => {
+    setTimeout(() => {
+      const envoi = form.querySelector('[type="submit"]');
+      if (!envoi || !envoi.disabled || !merci) return;
+      const r = form.querySelector('[name="formule"]:checked');
+      const nb = parseInt(form.nombre.value, 10) || 1;
+      const quand = form.date.value ? new Date(form.date.value + 'T12:00').toLocaleDateString('fr-FR', { weekday: 'long', day: 'numeric', month: 'long' }) : (TX.dateConvenir || '');
+      resume.textContent = [r ? r.nextElementSibling.textContent.trim() : '', `${nb} ${nb > 1 ? TX.enfants : TX.enfant}`, quand, fTotal.textContent].filter(Boolean).join(' · ');
+      zone.classList.add('envoye');
+      merci.hidden = false;
+      merci.focus({ preventScroll: true });
+      const rayons = merci.querySelector('.merci-rayons');
+      if (gsap && rayons) gsap.fromTo(rayons, { rotate: -90, scale: 0.4, transformOrigin: '50% 50%' }, { rotate: 0, scale: 1, transformOrigin: '50% 50%', duration: 1.2, ease: 'elastic.out(1, 0.5)' });
+      window.ScrollTrigger && window.ScrollTrigger.refresh();
+    }, 80);
+  });
+  const recommencer = $('[data-recommencer]');
+  if (recommencer) recommencer.addEventListener('click', () => {
+    form.reset();
+    const envoi = form.querySelector('[type="submit"]');
+    if (envoi) { envoi.disabled = false; envoi.removeAttribute('aria-disabled'); }
+    const msg = form.querySelector('[data-message-envoi]'); if (msg) msg.textContent = '';
+    merci.hidden = true; zone.classList.remove('envoye');
+    if (feuille) { delete feuille.dataset.partie; gsap && gsap.set(feuille, { clearProps: 'opacity,transform' }); }
+    aller(0); calculer();
+  });
   form.addEventListener('submit', () => {
     setTimeout(() => {
       if (!form.querySelector('[aria-invalid="true"]') && feuille && gsap) {
@@ -214,6 +244,13 @@ function inscription() {
   if (feuille && gsap) boucle(feuille, (dt, t) => { if (!feuille.dataset.partie) feuille.style.rotate = `${Math.sin(t * 2.2) * 12}deg`; });
 }
 
+function perdu() {
+  const aig = $('[data-effet="boussole-perdue"]');
+  if (!aig) return;
+  /* L'aiguille cherche le nord sans le trouver. */
+  boucle(aig, (dt, t) => { aig.style.transform = `rotate(${Math.sin(t * 1.3) * 140 + Math.sin(t * 3.7) * 30}deg)`; });
+}
+
 export function initPages() {
   if (!gsap || !ST()) return;
   onde();
@@ -222,4 +259,5 @@ export function initPages() {
   qui();
   photos();
   inscription();
+  perdu();
 }

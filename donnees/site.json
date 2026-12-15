@@ -2,7 +2,7 @@
   "nom": "La Nature Nous Élève",
   "adresse": "https://lanaturenouseleve-maquette.vercel.app",
   "siteActuel": "www.lanaturenouseleve.fr",
-  "version": 2,
+  "version": 3,
   "langues": ["fr"],
   "navigation": ["accueil", "ateliers", "qui-suis-je", "photos", "inscription"],
   "actionEntete": { "page": "inscription", "ancre": "" },

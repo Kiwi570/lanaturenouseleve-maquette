@@ -1,17 +1,15 @@
 {
- "id": "20261215-001300-complet-cible-partiel",
- "date": "2026-12-14T23:15:52.273Z",
- "date_locale": "2026-12-15T00:15:52+01:00",
+ "id": "20261215-011131-complet-cible-partiel",
+ "date": "2026-12-15T00:12:08.292Z",
+ "date_locale": "2026-12-15T01:12:08+01:00",
  "niveau": "complet",
- "pages": "/,/qui-suis-je",
+ "pages": "/",
  "etapes": [
-  "fichiers",
-  "mesures",
-  "mouvement"
+  "films"
  ],
- "version": "2",
+ "version": "3",
  "echecs": 0,
- "aRegarder": 5,
+ "aRegarder": 1,
  "nonLances": 0,
  "manquants": 0,
  "statut": "complet"

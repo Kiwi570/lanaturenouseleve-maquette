@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="fr" data-v="2">
+<html lang="fr" data-v="3">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -35,15 +35,15 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 })();</script>
 <link rel="preload" href="/assets/polices/young-serif.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/polices/figtree.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/css/socle.css?v=2">
-<link rel="stylesheet" href="/assets/css/site.css?v=2">
+<link rel="stylesheet" href="/assets/css/socle.css?v=3">
+<link rel="stylesheet" href="/assets/css/site.css?v=3">
 <style>@font-face{font-family:'Young Serif';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Figtree';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Caveat';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Young Serif secours';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Figtree secours';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}</style>
-<link rel="modulepreload" href="/assets/js/site.js?v=2">
-<link rel="modulepreload" href="/assets/js/socle/index.js?v=2">
+<link rel="modulepreload" href="/assets/js/site.js?v=3">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=3">
 <script src="/assets/vendor/gsap.min.js" defer></script>
 <script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
 <script src="/assets/vendor/SplitText.min.js" defer></script>
-<script type="module" src="/assets/js/site.js?v=2"></script>
+<script type="module" src="/assets/js/site.js?v=3"></script>
 <meta name="theme-color" content="#FBFBF8">
 <link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
@@ -63,7 +63,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 <body id="haut">
 <div data-voile data-forme="rideau" aria-hidden="true"><div class="voile-contenu"><img src="/assets/images/logo-clair.svg" alt="" width="56" height="56"><span data-voile-libelle>Accueil</span></div></div>
 <div class="ouverture-panneau" data-ouverture aria-hidden="true">
-  <img class="ouverture-logo" src="/assets/images/logo-clair.svg" alt="" width="64" height="64" data-ouverture-objet>
+  <span class="ouverture-logo" data-ouverture-objet><svg viewBox="0 0 64 64" width="72" height="72" aria-hidden="true" focusable="false"><circle class="ol-soleil" cx="44" cy="17" r="7" fill="#E07A3F"/><path class="ol-sapin1" d="M24 9 L37 31 H31 L40 46 H27 V55 H21 V46 H8 L17 31 H11 Z" fill="#FBFBF8"/><path class="ol-sapin2" d="M45 30 L53 44 H49 L55 54 H35 L41 44 H37 Z" fill="#FBFBF8" opacity=".78"/></svg></span>
   <p class="ouverture-nom">La Nature Nous Élève</p>
   <span class="ouverture-trait"></span>
   <p class="ouverture-ligne">Jouer et apprendre, naturellement</p>
@@ -103,6 +103,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 <div id="menu" data-menu role="dialog" aria-modal="true" aria-label="Menu">
   <p class="menu-sansjs-fermer"><a href="#menu-ferme">Fermer</a></p>
   <ul><li style="--i:0"><a href="/" class="menu-lien" data-libelle="Accueil" aria-current="page">Accueil</a></li><li style="--i:1"><a href="/ateliers" class="menu-lien" data-libelle="Les ateliers">Les ateliers</a></li><li style="--i:2"><a href="/qui-suis-je" class="menu-lien" data-libelle="Qui suis-je ?">Qui suis-je ?</a></li><li style="--i:3"><a href="/photos" class="menu-lien" data-libelle="Photos">Photos</a></li><li style="--i:4"><a href="/inscription" class="menu-lien" data-libelle="Inscription">Inscription</a></li></ul>
+  <svg class="menu-crete" viewBox="0 0 1440 60" preserveAspectRatio="none" aria-hidden="true" data-audit-ignorer><path d="M0 60 L0 34 L110 18 L210 32 L330 10 L460 30 L590 14 L720 34 L860 16 L990 32 L1110 8 L1240 28 L1350 18 L1440 30 L1440 60Z"/></svg>
   <p class="menu-contact"><a class="bouton" href="/inscription" data-libelle="Inscription">Inscrire mon enfant</a><a class="menu-mail" href="mailto:contact@lanaturenouseleve.fr">contact@lanaturenouseleve.fr</a></p>
 </div>
 <main id="contenu" tabindex="-1">
@@ -130,14 +131,13 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
   </picture>
 </figure></div>
   </div>
-  <script>(function(){var s=document.currentScript.closest('[data-meteo]'),m=new Date().getMonth(),q=(location.search.match(/[?&]meteo=(\w+)/)||[])[1],t=['soleil','nuages','pluie','neige','gel'].indexOf(q)>-1?q:(m<2||m===11?'neige':m<5?'soleil':m<8?'soleil':'nuages');s.setAttribute('data-temps',t);var i=s.querySelector('[data-temps-photo="'+t+'"] img');if(i){i.loading='eager';i.setAttribute('fetchpriority','high');}})();</script>
   <canvas class="meteo-toile" data-meteo-toile aria-hidden="true" data-audit-ignorer></canvas>
   <div class="meteo-cadre">
     <div class="meteo-texte">
       <h1 class="meteo-titre" id="meteo-titre" data-iris-centre><span class="meteo-ligne">jouer et apprendre,</span> <span class="meteo-ligne">naturellement</span></h1>
       <p class="meteo-intro masque-ecran-bas">Des ateliers en forêt pour les enfants de 6 à 11 ans, à Metzeral, avec Élise Leclercq, professeure des écoles.</p>
       <p class="meteo-actions">
-        <a href="/inscription?formule=apres-midi" class="bouton" data-libelle="Inscription" data-action-principale data-survol="magnetique">Inscrire mon enfant</a>
+        <a href="/inscription?formule=apres-midi" class="bouton" data-libelle="Inscription" data-action-principale>Inscrire mon enfant</a>
         <span class="meteo-info" data-info-cle>Après-midi 14 h – 18 h · 25 €</span>
       </p>
     </div>
@@ -156,6 +156,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
   </div>
   <svg class="meteo-crete" viewBox="0 0 1440 90" preserveAspectRatio="none" aria-hidden="true" data-audit-ignorer><path d="M0 90 L0 52 L110 30 L210 50 L330 18 L460 46 L590 22 L720 52 L860 24 L990 48 L1110 14 L1240 42 L1350 28 L1440 44 L1440 90Z"/></svg>
   <template data-meteo-textes>{"faitSoleil":"Sortie en forêt, construction de cabane, bricolage et exploration.","faitNuages":"Sortie en forêt, découverte du vivant, jeux et bricolage dehors.","faitPluie":"On sort quand même : on construit un abri, ou l'on se replie dans la grange.","faitNeige":"Sortie dans la neige bien couverts, abri à construire, et la grange pour se réchauffer.","faitGel":"Grand froid : le poêle à bois chauffe la grange entre deux sorties.","repli":"Imaginons un après-midi","carteTitre":"Metzeral, en ce moment","soleil":"Soleil","nuages":"Nuages","pluie":"Pluie","neige":"Neige","gel":"Grand froid"}</template>
+  <script>(function(){var s=document.currentScript.closest('[data-meteo]'),m=new Date().getMonth(),q=(location.search.match(/[?&]meteo=(\w+)/)||[])[1],t=['soleil','nuages','pluie','neige','gel'].indexOf(q)>-1?q:(m<2||m===11?'neige':m<8?'soleil':'nuages');s.setAttribute('data-temps',t);var i=s.querySelector('[data-temps-photo="'+t+'"] img');if(i){i.loading='eager';i.setAttribute('fetchpriority','high');i.decoding='sync';}try{var T=JSON.parse(s.querySelector('[data-meteo-textes]').innerHTML),F={soleil:T.faitSoleil,nuages:T.faitNuages,pluie:T.faitPluie,neige:T.faitNeige,gel:T.faitGel},a=m<2||m===11?"d’hiver":m<5?"de printemps":m<8?"d’été":"d’automne";s.querySelector('[data-meteo-fait]').textContent=F[t];s.querySelector('[data-meteo-ciel]').textContent=q?T.repli:T.repli+' '+a;[].forEach.call(s.querySelectorAll('[data-meteo-choix]'),function(b){b.setAttribute('aria-pressed',String(b.getAttribute('data-meteo-choix')===t));});}catch(e){}})();</script>
 </section>
 <section class="gestes conteneur" id="gestes">
   <div class="gestes-tete">
@@ -398,6 +399,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 </section>
 </main>
 <footer class="pied" id="pied">
+  <svg class="pied-crete" viewBox="0 0 1440 60" preserveAspectRatio="none" aria-hidden="true" data-audit-ignorer><path d="M0 60 L0 34 L110 18 L210 32 L330 10 L460 30 L590 14 L720 34 L860 16 L990 32 L1110 8 L1240 28 L1350 18 L1440 30 L1440 60Z"/></svg>
   <div class="conteneur pied-grille">
     <div class="pied-marque">
       <p class="pied-nom"><img src="/assets/images/logo-clair.svg" alt="" width="40" height="40"><strong>La Nature Nous Élève</strong></p>

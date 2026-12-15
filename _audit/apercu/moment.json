@@ -6,9 +6,9 @@
   "longueur": 1,
   "epingle": null,
   "change": null,
-  "seul": 43,
+  "seul": 44,
   "main": 86,
-  "arret": 33,
+  "arret": 30,
   "gestes": {
    "balayage": true,
    "boutons": 3,
@@ -28,7 +28,7 @@
   "change": null,
   "seul": 31,
   "main": 85,
-  "arret": 20,
+  "arret": 16,
   "gestes": {
    "balayage": true,
    "boutons": 3,
@@ -46,9 +46,9 @@
   "longueur": 1.8,
   "epingle": null,
   "change": null,
-  "seul": 17,
+  "seul": 18,
   "main": 85,
-  "arret": 20,
+  "arret": 19,
   "gestes": {
    "balayage": true,
    "boutons": 3,

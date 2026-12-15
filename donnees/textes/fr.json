@@ -375,7 +375,12 @@
     "contactTexte": "Pour une question, une classe ou une carte cadeau, Élise répond par e-mail.",
     "lieuTitre": "Metzeral, vallée de Munster",
     "lieuTexte": "Le lieu exact du rendez-vous est donné à l'inscription.",
-    "reseaux": "Suivre les ateliers"
+    "reseaux": "Suivre les ateliers",
+    "merciTexte": "Sur le site final, Élise reçoit votre demande par e-mail et vous répond pour confirmer la date.",
+    "recommencer": "Faire une autre demande",
+    "dateConvenir": "date à convenir",
+    "enfant": "enfant",
+    "enfants": "enfants"
   },
   "introuvable": {
     "titre": "Même avec une carte, on se perd parfois",
